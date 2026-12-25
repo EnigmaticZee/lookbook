@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Lookbook</title><meta name="theme-color" content="#0a0d0f">
+<style>
+@font-face{font-family:Oswald;src:url(a/Oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:Plex;src:url(a/IBMPlexSans.woff2) format("woff2");font-weight:100 700;font-display:swap}
+:root{--night:#0a0d0f;--paper:#f1e9d8;--mist:#a9b4b3;--lamp:#f0a03c;--teal:#1c3a3d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--night);color:var(--paper);font:400 17px/1.5 Plex,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,.name{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase}
+.stage{height:100vh;height:100svh;min-height:560px;position:relative;overflow:hidden;display:flex;gap:3px}
+.look{flex:1 1 0;min-width:0;position:relative;overflow:hidden;border:0;padding:0;background:#000;cursor:pointer;color:inherit;font:inherit;transition:flex-grow .7s cubic-bezier(.2,.8,.2,1)}
+.look[aria-pressed=true]{flex-grow:2.6}
+.look video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:brightness(.5) saturate(.75);transition:filter .7s}
+.look[aria-pressed=true] video{filter:none}
+.look:hover video{filter:brightness(.8)}.look[aria-pressed=true]:hover video{filter:none}
+.look:focus-visible{outline:3px solid var(--lamp);outline-offset:-3px}
+.name{position:absolute;top:26px;left:24px;font-weight:500;font-size:19px;letter-spacing:.03em;white-space:nowrap;text-shadow:0 1px 10px #000,0 0 3px #000}
+.look[aria-pressed=true] .name{color:var(--lamp)}
+.foot{position:absolute;inset:auto 0 0;padding:150px 24px 26px;pointer-events:none;background:linear-gradient(transparent,rgba(10,13,15,.8) 48%,var(--night))}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap}
+h1{font-weight:700;font-size:clamp(76px,15.5vw,260px);line-height:.84;letter-spacing:-.025em;margin-left:-.035em}
+.info{width:330px;max-width:100%;min-height:132px;padding-bottom:6px}
+.info p{color:var(--paper);text-wrap:pretty}
+.price{font-family:Oswald,sans-serif;font-weight:500;font-size:32px;line-height:1.2;margin-top:8px}
+.price span{font:400 15px Plex,sans-serif;color:var(--mist);margin-left:8px}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:3px}
+.room{position:relative;display:block;height:min(66vh,620px);min-height:380px;overflow:hidden;color:inherit;text-decoration:none}
+.room img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.room:hover img{transform:scale(1.035)}
+.room div{position:absolute;inset:auto 0 0;padding:120px 24px 26px;background:linear-gradient(transparent,rgba(10,13,15,.92) 62%)}
+.room h2{font-weight:600;font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.01em;margin-bottom:10px}
+.room p{max-width:42ch;text-wrap:pretty}
+.room:hover h2,.room:focus-visible h2{color:var(--lamp)}.room:focus-visible{outline:3px solid var(--lamp);outline-offset:-3px}
+@media(max-width:760px){
+.stage{height:92svh}.look[aria-pressed=true]{flex-grow:4.2}
+.name{top:20px;left:50%;writing-mode:vertical-rl;transform:translateX(-50%);font-size:17px}
+.look[aria-pressed=true] .name{writing-mode:initial;left:16px;transform:none;font-size:21px}
+.foot{padding:120px 16px 20px}h1{font-size:21.4vw}.row{gap:14px}.info{width:100%;min-height:124px}
+.rooms{grid-template-columns:1fr}.room{height:440px}.room div{padding:120px 16px 22px}}
+@media(prefers-reduced-motion:reduce){.look,.look video,.room img{transition:none}}
+</style></head><body>
+<main>
+<section class="stage" aria-label="The same walk in four looks">
+<button class="look" aria-pressed="false" data-t="Strong black ink shadows and simple rooms. Where it started." data-p="C$11.25"><video src="a/ink.mp4" poster="a/ink.jpg" muted loop playsinline autoplay></video><span class="name">Ink</span></button>
+<button class="look" aria-pressed="true" data-t="Every place is full of real, worn things, in warm light. In use now." data-p="C$10.76"><video src="a/upgraded.mp4" poster="a/upgraded.jpg" muted loop playsinline autoplay></video><span class="name">Upgraded</span></button>
+<button class="look" aria-pressed="false" data-t="The Annex’s pictures and finish, with cheaper, steadier motion." data-p="C$13.47"><video src="a/cheaper.mp4" poster="a/cheaper.jpg" muted loop playsinline autoplay></video><span class="name">Cheaper Annex</span></button>
+<button class="look" aria-pressed="false" data-t="The top tier. Made the way The Annex itself is made." data-p="C$16.89"><video src="a/annex.mp4" poster="a/annex.jpg" muted loop playsinline autoplay></video><span class="name">Annex</span></button>
+<div class="foot"><div class="row"><h1>Lookbook</h1><div class="info" aria-live="polite"><p></p><div class="price"></div></div></div></div>
+</section>
+<nav class="rooms" aria-label="Pages">
+<a class="room" href="looks.html"><img src="a/kitchen.jpg" alt=""><div><h2>Compare the looks</h2><p>Pictures, motion, voices and the cost of an episode, side by side.</p></div></a>
+<a class="room" href="benchmark.html"><img src="a/speaking.jpg" alt=""><div><h2>See the benchmark</h2><p>Every tool tested on the same shots, with its price and what went wrong.</p></div></a>
+</nav>
+</main>
+<script>
+const L=[...document.querySelectorAll('.look')],V=L.map(l=>l.firstElementChild),I=document.querySelector('.info');
+const pick=l=>{L.forEach(x=>x.setAttribute('aria-pressed',x===l));I.children[0].textContent=l.dataset.t;I.children[1].innerHTML=l.dataset.p+'<span>an episode</span>'};
+L.forEach(l=>{l.onclick=()=>pick(l);l.onpointerenter=e=>{if(e.pointerType==='mouse')pick(l)};l.onfocus=()=>pick(l)});pick(L[1]);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)V.forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+else{V.forEach(v=>v.play().catch(()=>{}));setInterval(()=>V.slice(1).forEach(v=>{const d=Math.abs(v.currentTime-V[0].currentTime);if(d>.15&&d<3.5&&!V[0].paused)v.currentTime=V[0].currentTime}),2500)}
+</script></body></html>
