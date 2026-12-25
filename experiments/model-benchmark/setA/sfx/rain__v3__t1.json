@@ -1,0 +1,17 @@
+{
+  "file": "rain__v3__t1.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/sound-effects/v3",
+  "request": {
+    "text": "Steady rain on a kitchen window at night, heard from inside a quiet room, no thunder, no voices, no music",
+    "duration_seconds": 8
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.016,
+  "date": "2026-12-25T14:03:17",
+  "seconds": 3.7,
+  "budget": "model-benchmark",
+  "note": "rain__v3__t1",
+  "request_id": "01a2ae95-f7a8-7342-85c7-702f1a349460"
+}

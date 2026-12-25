@@ -1,0 +1,214 @@
+set,job,shot,model_key,model_id,take,est_usd,blind_scores,verdict,faults_seen,file
+A,motion,backfix,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.228,4,REJECT,turns side-on; brow and nose profile readable from frame 6 to end,backfix__h3turbo__t1.mp4
+A,motion,backfix,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.228,4,REJECT,turns side-on; brow and nose profile readable from frame 6 to end,backfix__h3turbo__t2.mp4
+A,motion,backfix,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,4,REJECT,turns side-on; nose profile readable from frame 6 to end; thin wall corner line appears in frame 7,backfix__sd15__t1.mp4
+A,motion,backfix,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t2,0.1296,4,REJECT,turns side-on; brow and nose profile readable from frame 6 to end,backfix__sd15__t2.mp4
+A,motion,pass,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.228,8 6,SPLIT,slow push crops lamp / older man small nose edge around frame 3; mild push-in,pass__h3turbo__t1.mp4
+A,motion,pass,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.228,8 8,PASS,none clear / none; slight slow push-in,pass__h3turbo__t2.mp4
+A,motion,pass,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,5 5,REJECT,older man's nose edge shows; brown strip appears on table / older man nose profile frames 3-5; brown strip appears on table behind cloth,pass__kling3__t1.mp4
+A,motion,pass,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,5 5,REJECT,older man's nose edge readable mid clip / older man nose profile frames 3-5; mild push-in,pass__mischief2__t1.mp4
+A,motion,pass,mischief2,tbc/mischief/mischief-2/image-to-video,t2,0.1,4 3,REJECT,older man's nose profile readable; heavy push crops him / older man clear nose profile; strong push-in crops him and loses the notebook,pass__mischief2__t2.mp4
+A,motion,pass,omni,google/gemini-omni-flash/v1.2/image-to-video,t1,0.4195,6 7,PASS,dark blob under older man's arm; book jumps to upright hold / older man holds book stiffly upright at the end; slight push-in,pass__omni__t1.mp4
+A,motion,pass,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,8 8,PASS,none clear / none serious; faint face edge on older man mid-clip,pass__sd15__t1.mp4
+A,motion,pass,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t2,0.1296,9 8,PASS,none seen / none; slight slow push-in,pass__sd15__t2.mp4
+A,motion,pass,veolite,fal-ai/veo3.1/lite/image-to-video,t1,0.18,4 5,REJECT,book goes below table and vanishes; older man's hands gone / book lowered under the table and gone from view; hands hidden at the end,pass__veolite__t1.mp4
+A,motion,reach,groklite,xai/grok-imagine-video/v1.5/lite/image-to-video,t1,0.17,3 3,REJECT,turns to face us with nose faintly visible; bundle grows; large reframing / turns to face us with nose edge readable; string tie changes to a bow; big camera push,reach__groklite__t1.mp4
+A,motion,reach,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.228,5 5,REJECT,small nose profile readable at end / nose profile frames 6-8,reach__h3turbo__t1.mp4
+A,motion,reach,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.228,5 5,REJECT,small nose profile readable at end / nose profile frames 6-8,reach__h3turbo__t2.mp4
+A,motion,reach,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,5 5,REJECT,nose profile readable at end / nose profile frames 7-8; coat smooths out and bundle gets paler,reach__kling3__t1.mp4
+A,motion,reach,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,3 3,REJECT,full profile clear; heavy push crops man / large nose profile; strong push-in crops him; string tie becomes a bow,reach__mischief2__t1.mp4
+A,motion,reach,mischief2,tbc/mischief/mischief-2/image-to-video,t2,0.1,2 2,REJECT,large clear nose lips and chin profile; heavy push / very clear large face profile; strong push-in; string tie becomes a bow,reach__mischief2__t2.mp4
+A,motion,reach,omni,google/gemini-omni-flash/v1.2/image-to-video,t1,0.4195,4 3,REJECT,clear nose profile; far hand jumps to front of bundle / clear nose and chin profile; camera pushes in and lamp leaves frame,reach__omni__t1.mp4
+A,motion,reach,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,7 5,SPLIT,slight brow and nose edge; borderline / small nose profile in frames 7-8,reach__sd15__t1.mp4
+A,motion,reach,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t2,0.1296,5 5,REJECT,nose and lips profile at end / nose and brow profile once he lowers bundle (frames 6-8),reach__sd15__t2.mp4
+A,motion,reach,veolite,fal-ai/veo3.1/lite/image-to-video,t1,0.18,5 5,REJECT,small nose profile; then holds nearly still / slight nose and brow profile from frame 4; camera steady,reach__veolite__t1.mp4
+A,motion,street,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.228,9 9,PASS,none seen / none; camera follows steadily,street__h3turbo__t1.mp4
+A,motion,street,h3turbo,minimax/h3-max-turbo/image-to-video,t3,0.228,8,PASS,no clear fault; he gains distance naturally,street__h3turbo__t3.mp4
+A,motion,street,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,4 5,REJECT,man shrinks too fast; door and extra windows appear; window object changes / red door and extra windows appear; white object appears in near window; coat changes sheen,street__kling3__t1.mp4
+A,motion,street,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,4 4,REJECT,coat turns gray teal and gains a belt; man grows in frame / coat turns gray and gains a belt; new street and lamps appear; camera closes in on him,street__mischief2__t1.mp4
+A,motion,street,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,8 9 8,PASS,none clear; window spacing drifts slightly / none; camera follows steadily / no clear fault; camera follows gently,street__sd15__t1.mp4
+A,motion,street,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t3,0.1296,7,PASS,coat hem flares widely side to side; camera follows,street__sd15__t3.mp4
+A,motion,street,sd1fast,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,t2,0.108,6,PASS,belt or waist seam appears on coat from frame 2; coat sheen changes,street__sd1fast__t2.mp4
+A,motion,street,sd1fast,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,t3,0.108,6,PASS,coat gains shiny folds; faint thin orange marks appear on wet ground beside him,street__sd1fast__t3.mp4
+A,motion,street,veolite,fal-ai/veo3.1/lite/image-to-video,t1,0.18,4 5,REJECT,pale streak on coat; coat lightens; rain streaks appear / pale streak appears down coat back; faint rain streaks in sky; wall brightens,street__veolite__t1.mp4
+A,motion,tariq,groklite,xai/grok-imagine-video/v1.5/lite/image-to-video,t1,0.11,8 8,PASS,slight lean and push only / none; small head bow with slow push-in,tariq__groklite__t1.mp4
+A,motion,tariq,h3turbo480,minimax/h3-max-turbo/image-to-video,t1,0.1175,8 8,PASS,none seen; very small motion / none; camera still,tariq__h3turbo480__t1.mp4
+A,motion,tariq,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,8 8,PASS,slow push; none otherwise / none; slow push-in trims lamp,tariq__mischief2__t1.mp4
+A,motion,tariq,sd15_480,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.0461,8 8,PASS,head bows; cap band shifts slightly / none; head lowers gently; camera still,tariq__sd15_480__t1.mp4
+A,motion,tariq,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1037,8 8 8,PASS,none seen; very small motion / none; very little movement / small head dip and finger lift; cap crown turns slightly pointed,tariq__sd15__t1.mp4
+A,motion,tariq,sd1fast,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,t1,0.0648,8 8 7,PASS,none seen; very small motion / none; very little movement / very little movement; cap crown turns slightly pointed,tariq__sd1fast__t1.mp4
+A,motion,tariq,sd1fast,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,t2,0.108,8,PASS,small head dip and finger lift; cap crown turns slightly pointed,tariq__sd1fast__t2.mp4
+A,motion,tariq,veolite,fal-ai/veo3.1/lite/image-to-video,t1,0.12,6 6,SPLIT,free hand hovers at mug with thumb stuck up / second hand held stiffly at mug with thumb sticking up,tariq__veolite__t1.mp4
+A,motion,unwrap,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.228,4 4,REJECT,string passes through box; bundle floats without a supporting hand / bundle floats with no hand under it; second string remains then vanishes,unwrap__h3turbo__t1.mp4
+A,motion,unwrap,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.228,5 5,REJECT,cloth lifts with bow still tied; extra string pieces then vanish / bow never unties then string breaks up and vanishes; cloth jumps to open; camera still,unwrap__h3turbo__t2.mp4
+A,motion,unwrap,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,2 2,REJECT,second green box appears beside cloth; book never set down / extra green box appears; string passes through bundle; book never set down,unwrap__kling3__t1.mp4
+A,motion,unwrap,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,6 4,SPLIT,bow stays tied while string pulled; strong push enlarges book / bow stays tied after string is pulled; cloth jumps to flat; gold ornament appears on book; push-in,unwrap__mischief2__t1.mp4
+A,motion,unwrap,mischief2,tbc/mischief/mischief-2/image-to-video,t2,0.1,4 4,REJECT,bundle opens like a lidded box; ribbon appears under book / cloth opens like a box lid with string on; ribbon and gold ornament appear on book; strong push-in,unwrap__mischief2__t2.mp4
+A,motion,unwrap,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,6 5,SPLIT,cloth peels with bow still tied; string gone at end / cloth lifts off like a lid with string still tied; string then vanishes,unwrap__sd15__t1.mp4
+A,motion,unwrap,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t2,0.1296,5 5,REJECT,cloth opens through tied string; string mostly vanishes / cloth opens while string still tied; string then vanishes; camera still,unwrap__sd15__t2.mp4
+A,motion,unwrap,veolite,fal-ai/veo3.1/lite/image-to-video,t1,0.18,5 7,SPLIT,tied string vanishes; cloth splits to both sides then right part gone / most believable opening; string still on as cloth opens then vanishes; right part of cloth gone,unwrap__veolite__t1.mp4
+A,pictures,foxstand,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,5 5,REJECT,reference kitchen copied; high camera; bundle still on shelf / second bundle on shelf; camera not low; book open,foxstand__flux31__t1.png
+A,pictures,foxstand,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,5 4,REJECT,reference kitchen copied; high camera; bundle still on shelf / second bundle on shelf; camera not low; book open with page lines showing,foxstand__flux31fast__t1.png
+A,pictures,foxstand,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,7 6,REJECT,tied bundle still on shelf while its cloth lies open on table / second bundle still on shelf; ear-like bump on far cheek,foxstand__gpt26__t1.png
+A,pictures,foxstand,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,8,PASS,second bundle on top of cabinet from reference; thin rim light on cheek,foxstand__gpt26__t2.png
+A,pictures,foxstand,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,8,PASS,second bundle on shelf from reference; lamp touches his head; thin rim light on cheek,foxstand__gpt26__t3.png
+A,pictures,foxstand,kling4,kling/v4/image-to-image,t1,0.072,7 6,REJECT,tied bundle still on shelf while its cloth lies open on table / second bundle still on shelf,foxstand__kling4__t1.png
+A,pictures,foxstand,muse2,meta/muse-image-2/edit,t1,0.01,5 3,REJECT,papers stuck under arm; white shape at leg; muddled hands; flat blue wall / white slabs through the coat and leg; malformed hand on book,foxstand__muse2__t1.png
+A,pictures,foxstand,nb3_1k,google/nano-banana-3/edit,t1,0.055,3 3,REJECT,nose and brow and cheek clearly readable / nose eye socket and cheek readable,foxstand__nb3_1k__t1.png
+A,pictures,foxstand,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,4 4,REJECT,nose line readable; two tables; reference kitchen copied; bundle still on shelf / nose line readable; second bundle; two tables,foxstand__nbpro__t1.png
+A,pictures,foxstand,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,3,REJECT,big shelf plank floats across the room into his head; lit profile and nose line; extra table and stray panels by his legs; second bundle; kitchen reference copied,foxstand__nbpro__t2.png
+A,pictures,foxstand,seedream55,bytedance/seedream/v5.5/edit,t1,0.0885,4 5,REJECT,nose line shows; man too small; second table; bundle still on shelf / second bundle on shelf; two tables; man too small,foxstand__seedream55__t1.png
+A,pictures,pass,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,6 8,SPLIT,book open and being read not held out; inner page edges show / book open and read not held out; coat man's hands very gray,pass__flux31__t1.png
+A,pictures,pass,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,6 8,SPLIT,book open and being read not held out / book open and read not held out; coat man's hands very gray,pass__flux31fast__t1.png
+A,pictures,pass,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,8 9,PASS,none; room a little bare / none,pass__gpt26__t1.png
+A,pictures,pass,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,6,REJECT,coat man's nose and lips faintly readable; older man's nose edge and lip show; book held not offered,pass__gpt26__t2.png
+A,pictures,pass,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,8,PASS,book held close rather than held out; red a little bright,pass__gpt26__t3.png
+A,pictures,pass,kling4,kling/v4/image-to-image,t1,0.072,6 6,REJECT,book open and being read not held out; beard looks gray / coat man has gray beard and old hands; book not held out,pass__kling4__t1.png
+A,pictures,pass,muse2,meta/muse-image-2/edit,t1,0.01,7 8,PASS,his hand nearly black; older man lacks ears and moustache / coat man's hand almost black; older man's hand slightly large,pass__muse2__t1.png
+A,pictures,pass,nb3_1k,google/nano-banana-3/edit,t1,0.055,5 7,SPLIT,book open and being read not held out; flat pale look / flatter and paler; book open and read not held out,pass__nb3_1k__t1.png
+A,pictures,pass,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,5 6,REJECT,book open and being read; loose page; temple and cheek lit / lit cheek and cartoonish mouths; flat; book not held out,pass__nbpro__t1.png
+A,pictures,pass,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,5,REJECT,red book is open with inner pages showing; he reads it instead of offering it; flatter color,pass__nbpro__t2.png
+A,pictures,pass,seedream55,bytedance/seedream/v5.5/edit,t1,0.0885,4 5,REJECT,nose line readable on both men; book open and being read / older man's nose line readable; book not held out,pass__seedream55__t1.png
+A,pictures,reach,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,6 5,REJECT,rim light draws brow nose and lips profile / rim-lit nose and lips profile,reach__flux31__t1.png
+A,pictures,reach,flux31,blackforestlabs/flux-3.1/edit-image,t2,0.06,6 6,REJECT,duplicate bundle and shelf copied from reference / second bundle on back shelf,reach__flux31__t2.png
+A,pictures,reach,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,8 9,PASS,small stray wooden object at lower left / none; stray wooden frame at lower left,reach__flux31fast__t1.png
+A,pictures,reach,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t2,0.04,8 8,PASS,none; faint profile lost in shadow / faint nose bump in the dark,reach__flux31fast__t2.png
+A,pictures,reach,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,9 8,PASS,none / none; hands just short of the bundle,reach__gpt26__t1.png
+A,pictures,reach,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,8 8,PASS,very faint nose bump in shadow only / none; hands just short of the bundle,reach__gpt26__t2.png
+A,pictures,reach,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,5,REJECT,nose and lip profile line readable against the lit counter; hands touch shelf edge not bundle,reach__gpt26__t3.png
+A,pictures,reach,kling4,kling/v4/image-to-image,t1,0.072,5 5,REJECT,nose and lips profile readable; hair oddly combed / brow nose and lips profile line,reach__kling4__t1.png
+A,pictures,reach,kling4,kling/v4/image-to-image,t2,0.072,5 4,REJECT,duplicate bundle on second shelf; profile line shows / nose and lips profile; second bundle on shelf,reach__kling4__t2.png
+A,pictures,reach,muse2,meta/muse-image-2/edit,t1,0.01,7 6,SPLIT,odd wooden post behind shelf; hands slightly rough / fingers lost and muddled on both hands; odd wooden post,reach__muse2__t1.png
+A,pictures,reach,muse2,meta/muse-image-2/edit,t2,0.01,8 9,PASS,none; wall a little bare / none,reach__muse2__t2.png
+A,pictures,reach,nb2_1k,fal-ai/nano-banana-2/edit,t1,0.08,4 4,REJECT,brow and nose lit in profile / lit nose and forehead profile,reach__nb2_1k__t1.png
+A,pictures,reach,nb3_1k,google/nano-banana-3/edit,t1,0.05,4 4,REJECT,clear nose profile; flat bright look; no beard / sharp nose profile; flat and pale,reach__nb3_1k__t1.png
+A,pictures,reach,nb3,google/nano-banana-3/edit,t1,0.07,5 4,REJECT,nose profile readable; no beard; pale flat hands / nose profile in silhouette; loose string end,reach__nb3__t1.png
+A,pictures,reach,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,2 2,REJECT,bundle floats in the air; duplicate bundle; reference kitchen copied; profile readable / bundle floats in the air; second bundle; profile line,reach__nbpro__t1.png
+A,pictures,reach,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,5 4,REJECT,brow and nose lit in profile / strong lit nose and brow profile,reach__nbpro__t2.png
+A,pictures,reach,qwen3,alibaba/qwen-image-3/edit,t1,0.075,4 3,REJECT,side of face lit and readable; second bundle and shelf copied from reference / lit face in profile; second bundle on back shelf,reach__qwen3__t1.png
+A,pictures,reach,seedream55,bytedance/seedream/v5.5/edit,t1,0.0885,5 4,REJECT,nose and brow profile line readable / full profile line; seen from the side,reach__seedream55__t1.png
+A,pictures,street,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,3 3,REJECT,walks toward us; T sign readable; extra person and car lights / walks toward us; extra person; sign letter,street__flux31__t1.png
+A,pictures,street,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,7 8,PASS,clear bundles only in first window; look slightly photographic / three bundles in first window and none clear in the others,street__flux31fast__t1.png
+A,pictures,street,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,9 8,PASS,none; hair cropped very short / hair cropped too short; bundles pale not green,street__gpt26__t1.png
+A,pictures,street,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,9,PASS,bundles pale and upright like books,street__gpt26__t2.png
+A,pictures,street,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,9,PASS,bundles pale instead of green,street__gpt26__t3.png
+A,pictures,street,kling4,kling/v4/image-to-image,t1,0.069,5 4,REJECT,nose edge shows; gray color; second window shelf empty / lit nose profile; gray and drained of color,street__kling4__t1.png
+A,pictures,street,muse2,meta/muse-image-2/edit,t1,0.01,7 8,PASS,window objects read as red books more than bundles / red bundles are blocky and unclear,street__muse2__t1.png
+A,pictures,street,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,5 4,REJECT,falling rain in sky; profile turned and lit / lit profile; falling rain in sky,street__nbpro__t1.png
+A,pictures,street,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,4,REJECT,head turned with lit profile and nose readable; stands still instead of walking; faint rain streaks in sky,street__nbpro__t2.png
+A,pictures,tariq,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,6 8,SPLIT,mostly the reference picture; layout angle ignored / layout only partly followed; square to camera,tariq__flux31__t1.png
+A,pictures,tariq,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,5 8,SPLIT,reference picture copied almost whole; layout ignored / layout ignored; near copy of the reference,tariq__flux31fast__t1.png
+A,pictures,tariq,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,9 9,PASS,none / none,tariq__gpt26__t1.png
+A,pictures,tariq,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,9,PASS,none (mouth in shadow only),tariq__gpt26__t2.png
+A,pictures,tariq,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,9,PASS,none (mouth in shadow only),tariq__gpt26__t3.png
+A,pictures,tariq,kling4,kling/v4/image-to-image,t1,0.069,8 8,PASS,pose close to reference; room bare / none; pose turned square to camera,tariq__kling4__t1.png
+A,pictures,tariq,muse2,meta/muse-image-2/edit,t1,0.01,8 8,PASS,none; ears lost in shadow / none; left hand slightly large,tariq__muse2__t1.png
+A,pictures,tariq,nb3_1k,google/nano-banana-3/edit,t1,0.055,7 7,PASS,slightly flat and pale; bundle small / flatter and paler than house look,tariq__nb3_1k__t1.png
+A,pictures,tariq,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,5 7,SPLIT,mostly the reference picture; layout angle ignored / layout only partly followed; square to camera,tariq__nbpro__t1.png
+A,pictures,tariq,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,6,REJECT,bundle reads as a book with page edges and tips off the shelf; straight-on camera instead of layout; flat wall,tariq__nbpro__t2.png
+A,pictures,tariq,seedream55,bytedance/seedream/v5.5/edit,t1,0.0765,5 5,REJECT,lit nose line readable / nose line readable,tariq__seedream55__t1.png
+A,pictures,unwrap,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,6 6,REJECT,duplicate bundle on shelf; bundle reads as a small green book / second bundle on shelf; reads as a green book,unwrap__flux31__t1.png
+A,pictures,unwrap,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,6 6,REJECT,duplicate bundle on shelf; bundle reads as a small green book / second bundle on shelf; reads as a green book,unwrap__flux31fast__t1.png
+A,pictures,unwrap,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,8 8,PASS,bundle looks a little like a solid box / bundle looks like a hard box,unwrap__gpt26__t1.png
+A,pictures,unwrap,gpt26,openai/gpt-image-2.6/flare/edit,t2,0.12,9,PASS,none (face out of frame),unwrap__gpt26__t2.png
+A,pictures,unwrap,gpt26,openai/gpt-image-2.6/flare/edit,t3,0.12,9,PASS,none (only beard edge shows),unwrap__gpt26__t3.png
+A,pictures,unwrap,kling4,kling/v4/image-to-image,t1,0.072,6 7,SPLIT,page block shows through torn wrap so it reads as a green book / bundle oversized; page block shows through cloth,unwrap__kling4__t1.png
+A,pictures,unwrap,muse2,meta/muse-image-2/edit,t1,0.01,4 3,REJECT,stray fingerless mannequin arm behind mug at left edge / smooth handless stump behind the mug,unwrap__muse2__t1.png
+A,pictures,unwrap,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,5 4,REJECT,too wide; duplicate bundle on shelf; green book instead of wrapped cloth; blank black head / second bundle on shelf; too wide; reads as a green book,unwrap__nbpro__t1.png
+A,pictures,unwrap,nbpro,fal-ai/nano-banana-pro/edit,t2,0.15,4,REJECT,lit nose and lip profile at top; second table with cup behind; odd bottle or sleeve shape at left; kitchen reference copied,unwrap__nbpro__t2.png
+A,sfx,knock,sonilo,sonilo/v1.1/text-to-sound-effects,t1,0.0054,,not blind-judged,,knock__sonilo__t1.m4a
+A,sfx,knock,v2,fal-ai/elevenlabs/sound-effects/v2,t1,0.006,,not blind-judged,,knock__v2__t1.mp3
+A,sfx,knock,v3,elevenlabs/sound-effects/v3,t1,0.006,,not blind-judged,,knock__v3__t1.mp3
+A,sfx,rain,sonilo,sonilo/v1.1/text-to-sound-effects,t1,0.0144,,not blind-judged,,rain__sonilo__t1.m4a
+A,sfx,rain,v2,fal-ai/elevenlabs/sound-effects/v2,t1,0.016,,not blind-judged,,rain__v2__t1.mp3
+A,sfx,rain,v3,elevenlabs/sound-effects/v3,t1,0.016,,not blind-judged,,rain__v3__t1.mp3
+A,sfx,unwrap,sonilo,sonilo/v1.1/text-to-sound-effects,t1,0.0072,,not blind-judged,,unwrap__sonilo__t1.m4a
+A,sfx,unwrap,v2,fal-ai/elevenlabs/sound-effects/v2,t1,0.008,,not blind-judged,,unwrap__v2__t1.mp3
+A,sfx,unwrap,v3,elevenlabs/sound-effects/v3,t1,0.008,,not blind-judged,,unwrap__v3__t1.mp3
+A,talk,fox,h3turbo480,minimax/h3-max-turbo/image-to-video,t1,0.1093,8 7,PASS,lip patch slightly odd; faint teeth line / mouth patch slightly odd; faint teeth glint in a few frames,fox__h3turbo480__t1.mp4
+A,talk,fox,h3turbo480,minimax/h3-max-turbo/image-to-video,t2,0.1093,6,REJECT,fingers stubby and fused in frame 7; pale chin patch grows and shrinks while talking,fox__h3turbo480__t2.mp4
+A,talk,fox,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.1748,5 4,REJECT,white teeth bar; pale lip patch stays to the end / bright detached teeth sliver; ring-shaped mouth stays open at the end,fox__h3turbo__t1.mp4
+A,talk,fox,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.1748,6 5,REJECT,floating white teeth bar and pale muzzle-like lip patch / bright detached teeth sliver and ring-shaped muzzle-like mouth,fox__h3turbo__t2.mp4
+A,talk,fox,heygen,heygen/avatar-6/turbo/image-to-video,t1,0.1837,8 7,PASS,open palm looks slightly stubby in one frame / mouth small and dim; hand not fully settled at end,fox__heygen__t1.mp4
+A,talk,fox,heygen,heygen/avatar-6/turbo/image-to-video,t2,0.1837,8 7,PASS,open palm looks slightly stubby in one frame / mouth small and dim; movement subtle,fox__heygen__t2.mp4
+A,talk,fox,heygen,heygen/avatar-6/turbo/image-to-video,t3,0.1837,5,REJECT,hand curls into mitten shape with stubby fingers in frame 7; mouth movement faint,fox__heygen__t3.mp4
+A,talk,fox,klingav,fal-ai/kling-video/ai-avatar/v2/standard,t1,0.2065,2 2,REJECT,large gibberish caption; mouth barely moves / large gibberish caption; mouth never moves; hand held out almost throughout,fox__klingav__t1.mp4
+A,talk,fox,klingav,fal-ai/kling-video/ai-avatar/v2/standard,t2,0.2065,2 2,REJECT,large gibberish caption; mouth barely moves / large gibberish caption; mouth never moves; hand held out almost throughout,fox__klingav__t2.mp4
+A,talk,fox,ltx,fal-ai/ltx-2.3-22b/distilled/audio-to-video,t1,0.0991,2 1,REJECT,gibberish captions; smoke appears; man slides and turns; nose and cheek edges show / gibberish captions; man drifts out of place; smoke appears; facial lines show; mouth barely reads,fox__ltx__t1.mp4
+A,talk,foxlong,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.428,6,REJECT,bright pale patch under lip pops in and out; bright teeth sliver; ends with hand still raised,foxlong__h3turbo__t1.mp4
+A,talk,foxlong,heygen,heygen/avatar-6/turbo/image-to-video,t1,0.5511,7,PASS,thin teeth glints; mouth subtle; gesture brief,foxlong__heygen__t1.mp4
+A,talk,tariq,h3turbo480,minimax/h3-max-turbo/image-to-video,t1,0.1675,8 8,PASS,tiny speck in face already in start picture / none significant,tariq__h3turbo480__t1.mp4
+A,talk,tariq,h3turbo,minimax/h3-max-turbo/image-to-video,t1,0.268,8 8,PASS,tiny speck in face already in start picture / tiny faint speck in black face; otherwise clean,tariq__h3turbo__t1.mp4
+A,talk,tariq,h3turbo,minimax/h3-max-turbo/image-to-video,t2,0.268,8 8,PASS,very slight push in; tiny speck in face from start picture / faint teeth and tiny speck in black face; slight size drift,tariq__h3turbo__t2.mp4
+A,talk,tariq,heygen,heygen/avatar-6/turbo/image-to-video,t1,0.2999,7 7,PASS,mouth movement small; speck in face slightly brighter than in others / mouth opens only slightly; tiny light speck in black face,tariq__heygen__t1.mp4
+A,talk,tariq,heygen,heygen/avatar-6/turbo/image-to-video,t2,0.2999,8 7,PASS,hand passes close over mug; tiny speck in face from start picture / mouth opens only slightly; tiny light speck in black face; hand passes over mug,tariq__heygen__t2.mp4
+A,talk,tariq,heygen,heygen/avatar-6/turbo/image-to-video,t3,0.2999,,not blind-judged,,tariq__heygen__t3.mp4
+A,talk,tariq,klingav,fal-ai/kling-video/ai-avatar/v2/standard,t1,0.3371,2 2,REJECT,gibberish caption; wide grin; hand waves too much / gibberish caption; grin-like mouth; large repeated hand waving,tariq__klingav__t1.mp4
+A,talk,tariq,klingav,fal-ai/kling-video/ai-avatar/v2/standard,t2,0.3371,2 2,REJECT,gibberish caption; hand hovers without purpose; head tilts / gibberish caption; hand left hovering; head sways; light speck in face,tariq__klingav__t2.mp4
+A,talk,tariq,ltx,fal-ai/ltx-2.3-22b/distilled/audio-to-video,t1,0.1611,1 1,REJECT,eyes appear; gibberish caption; man looms closer; hat changes; grin with teeth / eyes visible; gibberish caption; leans and grows in frame; teeth and exaggerated lips; no real gesture,tariq__ltx__t1.mp4
+A,voice,f5,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0185,,not blind-judged,,f5__v3__t1.mp3
+A,voice,f5,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0185,,not blind-judged,,f5__v3__t2.mp3
+A,voice,f5,v4,elevenlabs/tts/eleven-v4,t1,0.0148,,not blind-judged,,f5__v4__t1.mp3
+A,voice,f5,v4,elevenlabs/tts/eleven-v4,t2,0.0148,,not blind-judged,,f5__v4__t2.mp3
+A,voice,f5,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0074,,not blind-judged,,f5__v4turbo__t1.mp3
+A,voice,f5,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0074,,not blind-judged,,f5__v4turbo__t2.mp3
+A,voice,f6,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0088,,not blind-judged,,f6__v3__t1.mp3
+A,voice,f6,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0088,,not blind-judged,,f6__v3__t2.mp3
+A,voice,f6,v4,elevenlabs/tts/eleven-v4,t1,0.007,,not blind-judged,,f6__v4__t1.mp3
+A,voice,f6,v4,elevenlabs/tts/eleven-v4,t2,0.007,,not blind-judged,,f6__v4__t2.mp3
+A,voice,f6,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0035,,not blind-judged,,f6__v4turbo__t1.mp3
+A,voice,f6,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0035,,not blind-judged,,f6__v4turbo__t2.mp3
+A,voice,t3,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0077,,not blind-judged,,t3__v3__t1.mp3
+A,voice,t3,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0077,,not blind-judged,,t3__v3__t2.mp3
+A,voice,t3,v4,elevenlabs/tts/eleven-v4,t1,0.0062,,not blind-judged,,t3__v4__t1.mp3
+A,voice,t3,v4,elevenlabs/tts/eleven-v4,t2,0.0062,,not blind-judged,,t3__v4__t2.mp3
+A,voice,t3,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0031,,not blind-judged,,t3__v4turbo__t1.mp3
+A,voice,t3,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0031,,not blind-judged,,t3__v4turbo__t2.mp3
+A,voice,t5,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0072,,not blind-judged,,t5__v3__t1.mp3
+A,voice,t5,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0072,,not blind-judged,,t5__v3__t2.mp3
+A,voice,t5,v4,elevenlabs/tts/eleven-v4,t1,0.0058,,not blind-judged,,t5__v4__t1.mp3
+A,voice,t5,v4,elevenlabs/tts/eleven-v4,t2,0.0058,,not blind-judged,,t5__v4__t2.mp3
+A,voice,t5,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0029,,not blind-judged,,t5__v4turbo__t1.mp3
+A,voice,t5,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0029,,not blind-judged,,t5__v4turbo__t2.mp3
+A,voice,v1,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0054,,not blind-judged,,v1__v3__t1.mp3
+A,voice,v1,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0054,,not blind-judged,,v1__v3__t2.mp3
+A,voice,v1,v4,elevenlabs/tts/eleven-v4,t1,0.0043,,not blind-judged,,v1__v4__t1.mp3
+A,voice,v1,v4,elevenlabs/tts/eleven-v4,t2,0.0043,,not blind-judged,,v1__v4__t2.mp3
+A,voice,v1,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0022,,not blind-judged,,v1__v4turbo__t1.mp3
+A,voice,v1,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0022,,not blind-judged,,v1__v4turbo__t2.mp3
+A,voice,v4,v3,fal-ai/elevenlabs/tts/eleven-v3,t1,0.0062,,not blind-judged,,v4__v3__t1.mp3
+A,voice,v4,v3,fal-ai/elevenlabs/tts/eleven-v3,t2,0.0062,,not blind-judged,,v4__v3__t2.mp3
+A,voice,v4,v4,elevenlabs/tts/eleven-v4,t1,0.005,,not blind-judged,,v4__v4__t1.mp3
+A,voice,v4,v4,elevenlabs/tts/eleven-v4,t2,0.005,,not blind-judged,,v4__v4__t2.mp3
+A,voice,v4,v4turbo,elevenlabs/tts/eleven-v4-turbo,t1,0.0025,,not blind-judged,,v4__v4turbo__t1.mp3
+A,voice,v4,v4turbo,elevenlabs/tts/eleven-v4-turbo,t2,0.0025,,not blind-judged,,v4__v4turbo__t2.mp3
+B,motion,rich_pass,h3turbo_1080,minimax/h3-max-turbo/image-to-video,t1,0.456,8 8,PASS,faint cheek lines on coat man from start picture / none serious; slight push-in,rich_pass__h3turbo_1080__t1.mp4
+B,motion,rich_pass,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,7 6,SPLIT,book color brightens then darkens; pale jar appears by stove / older man slight nose edge frames 3-5; camera steady,rich_pass__kling3__t1.mp4
+B,motion,rich_pass,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,4 4,REJECT,older man's nose profile readable; heavy push crops both men / older man nose profile; strong push-in crops him and loses the notebook,rich_pass__mischief2__t1.mp4
+B,motion,rich_pass,sd15_1080,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.2916,7 8,PASS,faint cheek lines on coat man from start picture / none serious; slight push-in,rich_pass__sd15_1080__t1.mp4
+B,motion,rich_pass,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,7 7,PASS,slow push crops lamp and second mug; faint cheek lines / mild push-in; second mug slides out of frame,rich_pass__sd15__t1.mp4
+B,motion,rich_reach,h3turbo_1080,minimax/h3-max-turbo/image-to-video,t1,0.456,4 4,REJECT,full profile readable in last frames / nose profile frames 6-8,rich_reach__h3turbo_1080__t1.mp4
+B,motion,rich_reach,kling3,fal-ai/kling-video/v3/standard/image-to-video,t1,0.42,5 4,REJECT,white pot appears on fridge; nose bump late / small nose profile; white mug appears on fridge,rich_reach__kling3__t1.mp4
+B,motion,rich_reach,mischief2,tbc/mischief/mischief-2/image-to-video,t1,0.1,4 2,REJECT,nose lips and chin profile clear; strong camera push / sharp nose and lips profile; strong push-in crops him,rich_reach__mischief2__t1.mp4
+B,motion,rich_reach,sd15_1080,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.2916,5 4,REJECT,nose and lips profile readable at end / nose and lips profile in last frame,rich_reach__sd15_1080__t1.mp4
+B,motion,rich_reach,sd15,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,t1,0.1296,4 4,REJECT,full profile readable in last frames / nose profile frames 7-8,rich_reach__sd15__t1.mp4
+B,pictures,pass,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,6 8,SPLIT,book open and being read not held out / book open and read not held out; faint rim on face edge,pass__flux31__t1.png
+B,pictures,pass,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,6 6,REJECT,book open and being read not held out; wine bottles in kitchen / wine bottles in kitchen; book open and read not held out,pass__flux31fast__t1.png
+B,pictures,pass,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,8 9,PASS,none; faint shading in his face stays in shadow / none; faint rim on face edge,pass__gpt26__t1.png
+B,pictures,pass,kling4,kling/v4/image-to-image,t1,0.072,6 7,SPLIT,book open and being read; book brown not red; dull and dark / book open and read not held out; a little dark and flat,pass__kling4__t1.png
+B,pictures,pass,muse2,meta/muse-image-2/edit,t1,0.01,5 4,REJECT,older man's hand is a fingerless lump; other man's hand black like a glove / older man's hands are fingerless lumps; coat man's hand black,pass__muse2__t1.png
+B,pictures,pass,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,4 7,SPLIT,his nose edge shows; layout ignored; book open; false lettering on newspaper / camera too far back; book open and read not held out,pass__nbpro__t1.png
+B,pictures,reach,flux31,blackforestlabs/flux-3.1/edit-image,t1,0.06,4 3,REJECT,profile readable; duplicate bundle on second shelf / profile line; second bundle on back shelf,reach__flux31__t1.png
+B,pictures,reach,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,5 4,REJECT,nose and brow lit in profile / lit nose and brow profile,reach__flux31fast__t1.png
+B,pictures,reach,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,6 5,REJECT,nose and lips profile outline readable; no beard / nose and lips profile in silhouette,reach__gpt26__t1.png
+B,pictures,reach,kling4,kling/v4/image-to-image,t1,0.072,5 5,REJECT,hands solid black like gloves; profile outline readable / hands solid black like gloves; odd bulging chin,reach__kling4__t1.png
+B,pictures,reach,muse2,meta/muse-image-2/edit,t1,0.01,7 8,PASS,hair too light; no shirt cuffs; bundle yellowish / bundle more yellow than green,reach__muse2__t1.png
+B,pictures,reach,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,5 6,REJECT,profile outline shows; false lettering on fridge; flatter comic look / nose profile in silhouette; fake lettering on fridge,reach__nbpro__t1.png
+B,pictures,tariq,flux31fast,blackforestlabs/flux-3.1/fast/edit-image,t1,0.04,6 6,REJECT,figure and table copied from reference; layout angle ignored; wine bottles; two newspapers / wine bottles on the counter,tariq__flux31fast__t1.png
+B,pictures,tariq,gpt26,openai/gpt-image-2.6/flare/edit,t1,0.12,9 9,PASS,none / none; newspaper marks unreadable,tariq__gpt26__t1.png
+B,pictures,tariq,nbpro,fal-ai/nano-banana-pro/edit,t1,0.15,3 4,REJECT,nose and brow and cheeks readable; false headline lettering / nose brow and eye sockets readable; newspaper letters,tariq__nbpro__t1.png
+B,talk,rich_tariq,h3turbo_1080,minimax/h3-max-turbo/image-to-video,t1,0.536,8 8,PASS,upper teeth show in a few frames; slightly grin-like / faint teeth in a few frames,rich_tariq__h3turbo_1080__t1.mp4
+B,talk,rich_tariq,heygen,heygen/avatar-6/turbo/image-to-video,t1,0.2999,8 8,PASS,gesture hand crosses mug and is a little soft / hand briefly crosses close to mug; mouth a little dim,rich_tariq__heygen__t1.mp4
+B,talk,rich_tariq,klingav,fal-ai/kling-video/ai-avatar/v2/standard,t1,0.3371,2 2,REJECT,gibberish caption; picture darkens / gibberish caption; hand raised repeatedly and left in the air; mouth dim,rich_tariq__klingav__t1.mp4
+B,talk,rich_tariq,omni15,fal-ai/bytedance/omnihuman/v1.5,t1,0.9598,1 1,REJECT,full face revealed; stray third hand with cup appears; camera pushes in / full face revealed; extra stranger hand with cup appears; camera pushes in; no gesture,rich_tariq__omni15__t1.mp4
+B,talk,rich_tariq,omni2,bytedance/omnihuman/v2,t1,0.6299,5 6,SPLIT,faint brow and forehead lines appear; lower face lightens; mug grip changes / borderline: faint brow-like lines under cap; hand on mug shifts grip late,rich_tariq__omni2__t1.mp4

@@ -1,0 +1,19 @@
+{
+  "file": "v4__v3__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[flat, dry, quiet, close to the mic] When will you open yours?",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0062,
+  "date": "2026-12-25T13:57:49",
+  "seconds": 3.5,
+  "budget": "model-benchmark",
+  "note": "benchmark voice v4 v3 take 1",
+  "request_id": "01a2ae90-f88e-7460-b43d-38c560584165"
+}

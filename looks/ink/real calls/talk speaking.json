@@ -1,0 +1,20 @@
+{
+  "file": "v4speak_now__klingav__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7e238/sXSfPvg0ED8kOiE-sJeVs_talk_v4speak_now.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7e238/0P0Fx0puLUVG_MnBBJfDC_talk_v4speak_now.wav",
+    "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. His free hand lifts slightly off the table in a small tired gesture, then rests again. The other hand stays on the mug."
+  },
+  "local_inputs": {
+    "line": "setA/voice/t3__v4__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.3007,
+  "date": "2026-12-25T15:51:04",
+  "seconds": 258.4,
+  "budget": "model-benchmark",
+  "note": "benchmark talk v4speak_now klingav take 1",
+  "request_id": "01a2aef4-c59b-74a3-a4bc-b930c80019b9"
+}

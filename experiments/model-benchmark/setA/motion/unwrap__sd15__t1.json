@@ -1,0 +1,24 @@
+{
+  "file": "unwrap__sd15__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. His upper hand pulls the string loose; the bow opens and the string falls away. Then he folds back the green cloth and it opens and drops onto the table, showing a closed hardback book with a plain dark red cover with nothing written on it. The book stays closed. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/yqsKhosvhOtjSPYn_EU1c_start_unwrap.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "5",
+    "camera_fixed": true,
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setA/pictures/unwrap__gpt26__t1.png"
+  },
+  "seed": 1784480952,
+  "cost_usd_est": 0.1296,
+  "date": "2026-12-25T13:59:23",
+  "seconds": 11.2,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion unwrap sd15 take 1",
+  "request_id": "01a2ae92-4ec4-7981-8bef-71eb077a2a45"
+}

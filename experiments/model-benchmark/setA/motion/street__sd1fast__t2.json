@@ -1,0 +1,23 @@
+{
+  "file": "street__sd1fast__t2.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us along the wet pavement with natural steps, coat hem moving. The windows on the left glide past. He never turns his head. Reflections shimmer. The air is dry, no rain.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa9/J30cvwhcLcs_INLmYumZZ_start_street.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "5",
+    "camera_fixed": false
+  },
+  "local_inputs": {
+    "start": "setA/pictures/street__muse2__t1.png"
+  },
+  "seed": 1204740487,
+  "cost_usd_est": 0.108,
+  "date": "2026-12-25T14:09:30",
+  "seconds": 38.2,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion street sd1fast take 2",
+  "request_id": "01a2ae9b-2330-7cf2-a82d-a3b2e73396ad"
+}

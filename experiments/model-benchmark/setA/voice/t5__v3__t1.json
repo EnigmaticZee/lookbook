@@ -1,0 +1,19 @@
+{
+  "file": "t5__v3__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[tired, plain, a little defensive] I was born Muslim. My father told me.",
+    "voice": "Bill",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0072,
+  "date": "2026-12-25T13:57:56",
+  "seconds": 3.5,
+  "budget": "model-benchmark",
+  "note": "benchmark voice t5 v3 take 1",
+  "request_id": "01a2ae91-1456-7310-966b-beb9d9814e9d"
+}

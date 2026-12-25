@@ -1,0 +1,23 @@
+{
+  "file": "street__veolite__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us along the wet pavement with natural steps, coat hem moving. The windows on the left glide past. He never turns his head. Reflections shimmer. The air is dry, no rain.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa9/J30cvwhcLcs_INLmYumZZ_start_street.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "6s",
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setA/pictures/street__muse2__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.18,
+  "date": "2026-12-25T14:00:10",
+  "seconds": 50.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion street veolite take 1",
+  "request_id": "01a2ae92-6a16-7200-9217-fa65625a4c20"
+}

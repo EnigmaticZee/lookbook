@@ -1,0 +1,24 @@
+{
+  "file": "walk_now__sd15__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us with natural steps, coat hem moving a little. He never turns his head: only the back of his head shows. Reflections shimmer on the wet ground. The air stays dry, no rain.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7e238/dP386AY1-n1pIGZbi-mf2_start_walk_now.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "5",
+    "camera_fixed": false,
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "three/pictures/walk__now__t1_fix.png"
+  },
+  "seed": 818063496,
+  "cost_usd_est": 0.1296,
+  "date": "2026-12-25T15:46:59",
+  "seconds": 13.3,
+  "budget": "model-benchmark",
+  "note": "three-way motion walk_now sd15",
+  "request_id": "01a2aef4-c321-7063-b44f-db6cf7c03fb7"
+}

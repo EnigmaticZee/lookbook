@@ -1,0 +1,17 @@
+{
+  "file": "knock__sonilo__t1.m4a",
+  "service": "fal.ai",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "request": {
+    "prompt": "Three calm knocks of a knuckle on an old wooden bedroom door, close, quiet hallway at night, no voices, no music",
+    "duration": 3
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0054,
+  "date": "2026-12-25T14:03:13",
+  "seconds": 9.8,
+  "budget": "model-benchmark",
+  "note": "knock__sonilo__t1",
+  "request_id": "01a2ae95-d16b-7f43-995e-017ea72c793d"
+}

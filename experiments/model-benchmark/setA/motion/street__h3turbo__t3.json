@@ -1,0 +1,23 @@
+{
+  "file": "street__h3turbo__t3.mp4",
+  "service": "fal.ai",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us along the wet pavement with natural steps, coat hem moving. The windows on the left glide past. He never turns his head. Reflections shimmer. The air is dry, no rain.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa9/J30cvwhcLcs_INLmYumZZ_start_street.jpg",
+    "resolution": "768P",
+    "duration": 5,
+    "generate_audio": false,
+    "prompt_expansion_mode": "disabled"
+  },
+  "local_inputs": {
+    "start": "setA/pictures/street__muse2__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.228,
+  "date": "2026-12-25T14:08:59",
+  "seconds": 7.6,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion street h3turbo take 3",
+  "request_id": "01a2ae9b-2346-78c0-8474-5e37374aad82"
+}

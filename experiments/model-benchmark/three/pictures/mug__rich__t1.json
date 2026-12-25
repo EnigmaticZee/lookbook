@@ -1,0 +1,29 @@
+{
+  "file": "mug__rich__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm amber lamplight, cinematic composition, extremely rich painted detail and depth, present day. The first reference is the man, the second is the kitchen. Picture: side view across a small kitchen at night. the older man from the reference (knitted dark cap, short white and grey beard, dark wool cardigan over a light collared shirt) sits at the wooden table on the left, seen from behind and slightly to the side, so only the back of his cap, his shoulder and his arm show, never his face. His right hand holds a mug resting on the table. Across the table is an empty wooden chair. A warm hanging lamp above the table, a dark window behind. Exactly one man, exactly two hands with five fingers each.  The room is full of real things: a steaming pot, hanging pans, spice jars, a bowl of oranges, a folded newspaper with no print, a patterned rug, a dark window with a plant, cracked plaster with old green paint. Muted colors: olive, walnut brown, brick red, ochre, deep teal. The cardigan shows its knit. The lamp light fades softly across the table and wall; very little solid black except his head. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/aJHKoyvLJazqAbzSjYStf_tariq.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/QgLnNaP-SpbHyJX8elm_c_kitchen.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "tariq",
+      "kitchen"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:45:22",
+  "seconds": 33.5,
+  "budget": "model-benchmark",
+  "note": "three-way picture mug rich take 1",
+  "request_id": "01a2aef2-ff06-77f0-9d2a-2a7a84caf797"
+}

@@ -1,0 +1,6 @@
+import bench, sys
+P=("Change the table: replace the small table with a big, long, heavy old wooden kitchen table that fills the lower right half of the picture. It starts right in front of the man, reaches past the right edge of the frame, and its wide scratched top catches the warm lamplight. "
+"The man sits close at it on a wooden chair whose back we see, his forearm resting on the table and his one visible hand around the handle of the mug standing on the table. The folded newspaper with no readable print and a second empty mug lie on the big table. One empty wooden chair on the far side. "
+"We see him only from behind, head straight away from us: only the back of his black cap, grey hair and ear, no face, no nose, no cheek. "
+"Keep exactly the same: the window with the night rain and the plant, the copper lamp, the green wrapped book on its shelf, the spice jars, the hanging pans, the steaming pot, the bowl of oranges, the walls, the colors and the painted ink style. No rain inside the room. Exactly one man, correct five-fingered hand. No letters.")
+t=sys.argv[1]; bench.go('fal-ai/nano-banana-pro/edit',{'prompt':P,'image_urls':[bench.url('three/pictures/mug__rich__rain1.png')],'num_images':1,'aspect_ratio':'9:16','resolution':'2K','output_format':'png'},'three/pictures',f'mug__rich__table{t}')

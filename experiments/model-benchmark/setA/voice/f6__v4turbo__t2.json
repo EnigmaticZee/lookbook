@@ -1,0 +1,19 @@
+{
+  "file": "f6__v4turbo__t2.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "request": {
+    "text": "[dry, unhurried, across a table] Let him look. \u0627\u0644\u0644\u0647 told him to. What are you scared of?",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0035,
+  "date": "2026-12-25T13:57:35",
+  "seconds": 3.9,
+  "budget": "model-benchmark",
+  "note": "benchmark voice f6 v4turbo take 2",
+  "request_id": "01a2ae90-c2c3-7d73-830a-2a971be9f108"
+}

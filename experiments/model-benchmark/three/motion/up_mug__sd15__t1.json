@@ -1,0 +1,23 @@
+{
+  "file": "up_mug__sd15__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The man seen from behind sits with his head completely still, looking away from us: only the back of his cap and his hair show, his head never turns or moves. The mug stays where it is; his fingers slowly tighten around it. His shoulders rise and fall with one heavy breath. Steam drifts softly from the pot and the mug. The lamp stays steady.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7e333/cY4LHUNAtoPahMmnxnSJf_start_up_mug.jpg",
+    "end_image_url": "https://v3b.fal.media/files/b/0ab7e333/cY4LHUNAtoPahMmnxnSJf_start_up_mug.jpg",
+    "camera_fixed": true,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "5",
+    "generate_audio": false
+  },
+  "local_inputs": {},
+  "seed": 298857541,
+  "cost_usd_est": 0.1296,
+  "date": "2026-12-25T16:28:52",
+  "seconds": 13.0,
+  "budget": "model-benchmark",
+  "note": "upgraded current look mug",
+  "request_id": "01a2af1b-1ba7-7902-9bc5-0b879d5e56c0"
+}

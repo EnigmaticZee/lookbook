@@ -1,0 +1,19 @@
+{
+  "file": "f6__changer__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/voice-changer",
+  "request": {
+    "audio_url": "https://v3b.fal.media/files/b/0ab7e3be/3oTdFr3tAT5f2rWWFu1BH_f6__v4__t1.mp3",
+    "voice": "Chris",
+    "similarity_boost": 1.0,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": 1397210160,
+  "cost_usd_est": 0.3,
+  "date": "2026-12-25T16:51:49",
+  "seconds": 3.6,
+  "budget": "model-benchmark",
+  "note": "f6__changer__t1",
+  "request_id": "01a2af30-435f-7352-8d98-3d5e4d54e2d0"
+}

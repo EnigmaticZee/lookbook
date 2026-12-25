@@ -1,0 +1,2347 @@
+{
+ "google/nano-banana-3/edit": {
+  "pricing": "Text/thinking tokens (per 1M): **$1.764** input, **$8.823** output. Image tokens (per 1M): **$1.764** input, **$35.294** output. Changing the **resolution** parameter significantly affects cost; by default we use **1K**.",
+  "page": "https://fal.ai/models/google/nano-banana-3/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 12384
+ },
+ "fal-ai/nano-banana-pro/edit": {
+  "pricing": "Pricing per output image is **$0.15 at 1K and 2K** and **$0.30 at 4K**. If web search is used, an additional **$0.015** will be charged. The same rates apply to generation and editing; for example, 4 images at 2K would cost **$0.60**.",
+  "page": "https://fal.ai/models/fal-ai/nano-banana-pro/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 12972
+ },
+ "fal-ai/nano-banana-2/edit": {
+  "pricing": "Pricing per output image is **$0.06 at 0.5K (512px)**, **$0.08 at 1K**, **$0.12 at 2K** and **$0.16 at 4K**. Web or image search adds **$0.015** per image, and high thinking adds **$0.002** per image. The same rates apply to generation and editing; for example, 4 images at 2K would cost **$0.48**.",
+  "page": "https://fal.ai/models/fal-ai/nano-banana-2/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13544
+ },
+ "openai/gpt-image-2.6/sunburst/edit": {
+  "pricing": "Text tokens (per 1M): **$5.00** input, **$1.25** cached, **$10.00** output. Image tokens (per 1M): **$8.00** input, **$2.00** cached, **$30.00** output. Changing the **quality** parameter significantly affects cost; by default we use **high**. Adjust it to your preference. See the description at the bottom of this page for more details on how much canonical image sizes cost. Total cost is rounded up to the closest hundredth of a cent ($0.0001.)",
+  "page": "https://fal.ai/models/openai/gpt-image-2.6/sunburst/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10642
+ },
+ "fal-ai/nano-banana/edit": {
+  "pricing": "Each image costs **$0.0398**. For **$1.00**, you can generate **25** images.",
+  "page": "https://fal.ai/models/fal-ai/nano-banana/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8474
+ },
+ "google/nano-banana-2.1/edit": {
+  "pricing": "Text/thinking tokens (per 1M): **$1.764** input, **$8.823** output. Image tokens (per 1M): **$1.764** input, **$35.294** output. Changing the **resolution** parameter significantly affects cost; by default we use **1K**. See the description at the bottom of this page for more details on how much canonical image sizes cost.",
+  "page": "https://fal.ai/models/google/nano-banana-2.1/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10928
+ },
+ "bytedance/seedream/v5.5/edit": {
+  "pricing": "Billing is calculated per output image, including an input-image fee for each output generated. Each output costs **$0.03** at **1K** or **1.5K**, **$0.0525** at **2K**, or **$0.1185** at **4K**, plus **$0.012 per input image per output**. For custom dimensions, the output rate is **$0.03** up to and including **2,601,123 pixels**, **$0.0525** up to and including **4,624,220 pixels**, and **$0.1185** up to and including **8,294,400 pixels** (3840\u00d72160). For example, with **2 input images**, one output costs **$0.054** at 1.5K, **$0.0765** at 2K or **$0.1425** at 4K; two outputs cost **$0.108**, **$0.153** or **$0.285**, respectively.",
+  "page": "https://fal.ai/models/bytedance/seedream/v5.5/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10312
+ },
+ "openai/gpt-image-2/edit": {
+  "pricing": "Text tokens (per 1M): **$5.00** input, **$1.25** cached, **$10.00** output. Image tokens (per 1M): **$8.00** input, **$2.00** cached, **$30.00** output. Changing the **quality** parameter significantly affects cost; by default we use **high**. Adjust it to your preference. See the description at the bottom of this page for more details on how much canonical image sizes cost. Total cost is rounded up to the closest hundredth of a cent ($0.0001).",
+  "page": "https://fal.ai/models/openai/gpt-image-2/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9391
+ },
+ "openai/gpt-image-2.5/sunburst/edit": {
+  "pricing": "Text tokens (per 1M): **$5.00** input, **$1.25** cached, **$10.00** output. Image tokens (per 1M): **$8.00** input, **$2.00** cached, **$30.00** output. Changing the **quality** parameter significantly affects cost; by default we use **high**. Adjust it to your preference. See the description at the bottom of this page for more details on how much canonical image sizes cost. Total cost is rounded up to the closest hundredth of a cent ($0.0001).",
+  "page": "https://fal.ai/models/openai/gpt-image-2.5/sunburst/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9446
+ },
+ "meta/muse-image-2/edit": {
+  "pricing": "Your request will cost $0.01 per generated image.",
+  "page": "https://fal.ai/models/meta/muse-image-2/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7704
+ },
+ "openai/gpt-image-2.5/flare/edit": {
+  "pricing": "Text tokens (per 1M): **$5.00** input, **$1.25** cached, **$10.00** output. Image tokens (per 1M): **$8.00** input, **$2.00** cached, **$30.00** output. Changing the **quality** parameter significantly affects cost; by default we use **high**. Adjust it to your preference. See the description at the bottom of this page for more details on how much canonical image sizes cost. Total cost is rounded up to the closest hundredth of a cent ($0.0001).",
+  "page": "https://fal.ai/models/openai/gpt-image-2.5/flare/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9449
+ },
+ "openai/gpt-image-2.6/flare/edit": {
+  "pricing": "Text tokens (per 1M): **$5.00** input, **$1.25** cached, **$10.00** output. Image tokens (per 1M): **$8.00** input, **$2.00** cached, **$30.00** output. Changing the **quality** parameter significantly affects cost; by default we use **high**. Adjust it to your preference. See the description at the bottom of this page for more details on how much canonical image sizes cost. Total cost is rounded up to the closest hundredth of a cent ($0.0001.)",
+  "page": "https://fal.ai/models/openai/gpt-image-2.6/flare/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10646
+ },
+ "fal-ai/seedvr/upscale/image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/seedvr/upscale/image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7004
+ },
+ "fal-ai/bytedance/seedream/v4.5/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/bytedance/seedream/v4.5/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10106
+ },
+ "fal-ai/esrgan": {
+  "pricing": "Your request will cost **$0.00111** per compute second",
+  "page": "https://fal.ai/models/fal-ai/esrgan",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6182
+ },
+ "bytedance/seedream/v5/pro/edit": {
+  "pricing": "You will be charged for both input and output images. The first input image is not charged, and every additional input image will cost **$0.0045**. Tentative pricing is **$0.0675+ $(0.0045 x number of additional input images)** per output image for images of total area less than or equal to **1536x1536** pixels. For output images with area in between **1536x1536** and **2048x2048** pixels, the price is **$0.135 + $(0.0045 x number of additional input images)** per image.",
+  "page": "https://fal.ai/models/bytedance/seedream/v5/pro/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10460
+ },
+ "fal-ai/flux-2-pro/edit": {
+  "pricing": "Your request will cost **$0.03** for the first megapixel of output, plus **$0.015** per extra megapixel of input and output, rounded up to the nearest megapixel. For example, a **1024x1024** image will cost **$0.03**, and a **1920x1080** image will cost **$0.045** (**$0.03** for first megapixel + **$0.015** for the second megapixel). Similarly, a **512x512** output will cost **$0.03** (**$0.03** for **0.25** megapixels, rounded to **1** megapixel)",
+  "page": "https://fal.ai/models/fal-ai/flux-2-pro/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7810
+ },
+ "blackforestlabs/flux-3.1/edit-image": {
+  "pricing": "Your request will cost **$0.03** at 1K, **$0.06** at 2K, and **$0.28** at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not change it.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3.1/edit-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8330
+ },
+ "meta/muse-image/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/meta/muse-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7134
+ },
+ "blackforestlabs/flux-3/klein/edit-image": {
+  "pricing": "Pricing per output image is **$0.008 at 768 \u00d7 768**, **$0.009 at 1K**, **$0.011 at 1.5K**, **$0.014 at 2K**, and **$0.036 at 4K**. The same rates apply to generation and editing; for example, **10 images at 1K would cost $0.09**.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/klein/edit-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10122
+ },
+ "topaz/upscale/image/precision": {
+  "pricing": "Your request will cost **$0.08** per started 24 megapixels of output for every precision model. For example, an output up to 24 MP costs **$0.08**, over 24 MP and up to 48 MP costs **$0.16**, and over 48 MP and up to 72 MP costs **$0.24**.",
+  "page": "https://fal.ai/models/topaz/upscale/image/precision",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8658
+ },
+ "fal-ai/bytedance/seedream/v4/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/bytedance/seedream/v4/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10380
+ },
+ "blackforestlabs/flux-3/edit-image": {
+  "pricing": "Your request will cost **$0.041** at 768\u00d7768, **$0.048** at 1K, **$0.07** at 1.5K, **$0.10** at 2K, and **$0.607** at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not change it.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/edit-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8400
+ },
+ "fal-ai/flux-2/klein/9b/edit": {
+  "pricing": "Requests cost **$0.011** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024\u00d71024 generation with a 512\u00d7512 input image will cost **$0.022** (1 MP input + 1 MP output, each costing **$0.011**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/klein/9b/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7966
+ },
+ "xai/grok-imagine-image/edit": {
+  "pricing": "Your request will cost **$0.022** per image (**$0.02** for image output + **$0.002** for image input).",
+  "page": "https://fal.ai/models/xai/grok-imagine-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7464
+ },
+ "fal-ai/recraft/upscale/crisp": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/recraft/upscale/crisp",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5491
+ },
+ "xai/grok-imagine-image/v2.0/edit": {
+  "pricing": "Your request will cost **$0.04** (low) or **$0.06** (medium) per image for 1K, and **$0.06** (low) or **$0.08** (medium) per image for 2K, plus **$0.01** per input image.",
+  "page": "https://fal.ai/models/xai/grok-imagine-image/v2.0/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7783
+ },
+ "blackforestlabs/flux-3.1/fast/edit-image": {
+  "pricing": "Your request will cost **$0.015** at 1K, **$0.04** at 2K, and **$0.11** at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not change it.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/edit-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8397
+ },
+ "ideogram/v4.6/edit": {
+  "pricing": "Billing is per output image. At **2K or below**, very low costs **$0.008**, low **$0.03**, medium **$0.06**, and high **$0.22**. Above 2K, low costs **$0.06**, medium **$0.20**, and high **$0.60**; very low is limited to 2K. Reference images, masks, transparency and high precision are free. For example, two medium-quality 2K edits cost **$0.12**.",
+  "page": "https://fal.ai/models/ideogram/v4.6/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8960
+ },
+ "fal-ai/flux-2/edit": {
+  "pricing": "Requests cost **$0.012** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512*512 size image input will cost **$0.024** (1 MP input + 1 MP output, each costing **$0.012**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8588
+ },
+ "fal-ai/clarity-upscaler": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/clarity-upscaler",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7781
+ },
+ "bytedance/seedream/v5/flash/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bytedance/seedream/v5/flash/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9616
+ },
+ "fal-ai/qwen-image-edit-2511": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit-2511",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7944
+ },
+ "fal-ai/flux-2/klein/4b/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/flux-2/klein/4b/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7802
+ },
+ "fal-ai/flux-2/flash/edit": {
+  "pricing": "Requests cost **$0.005** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512*512 size image input will cost **$0.010** (1 MP input + 1 MP output, each costing **$0.005**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/flash/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8218
+ },
+ "microsoft/mai-image-2.7/edit": {
+  "pricing": "Billing is calculated from token usage at **$5 per million text input tokens**, **$8 per million image input tokens**, and **$34 per million image output tokens**. For **1,024 input image tokens** and **1,024 output image tokens**, image-token charges total **$0.043008**, plus text input tokens. The total request cost is rounded up to the nearest **$0.0001**.",
+  "page": "https://fal.ai/models/microsoft/mai-image-2.7/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7324
+ },
+ "krea/v3/edit": {
+  "pricing": "Your request will cost **$0.03** at 1K and **$0.06** above 1K per output image. Each reference image adds **$0.02** at 1K and **$0.07** above 1K. High reasoning adds **$0.02**. Ultra reasoning adds **$0.20**, always bills the output at **$0.06**, and charges **$0.07** for each of the first four reference images and **$0.02** for each one after that, at any size.",
+  "page": "https://fal.ai/models/krea/v3/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8517
+ },
+ "google/nano-banana-lite/edit": {
+  "pricing": "Text tokens (per 1M): **$0.3125** input, **$1.875** output. Image tokens (per 1M): **$0.3125** input, **$37.50** output. Output images are generated at a fixed 1K (1024x1024px)",
+  "page": "https://fal.ai/models/google/nano-banana-lite/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9452
+ },
+ "fal-ai/qwen-image-edit-2511-multiple-angles": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit-2511-multiple-angles",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8470
+ },
+ "alibaba/qwen-image-3/edit": {
+  "pricing": "Your request will cost **$0.04** per generated image at 1K resolution, and **$0.075** per generated image at 2K resolution.",
+  "page": "https://fal.ai/models/alibaba/qwen-image-3/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8170
+ },
+ "topaz/upscale/image/generative": {
+  "pricing": "Your request will cost $0.08 per started 8 megapixels of output with Wonder 4, Wonder 3.5, or Wonder 3, and $0.08 per started 4 megapixels with Wonder, Wonder 2, Recover 3, Standard MAX, Redefine, Recovery, or Recovery V2. A 24 MP output therefore costs $0.24 with Wonder 4, 3.5, or 3, or $0.48 with the other models.",
+  "page": "https://fal.ai/models/topaz/upscale/image/generative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10236
+ },
+ "fal-ai/gemini-3-pro-image-preview/edit": {
+  "pricing": "Pricing per output image is **$0.15 at 1K and 2K** and **$0.30 at 4K**. If web search is used, an additional **$0.015** will be charged. The same rates apply to generation and editing; for example, 4 images at 2K would cost **$0.60**.",
+  "page": "https://fal.ai/models/fal-ai/gemini-3-pro-image-preview/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13119
+ },
+ "fal-ai/gemini-25-flash-image/edit": {
+  "pricing": "Each image costs **$0.0398**. For **$1.00**, you can generate **25** images.",
+  "page": "https://fal.ai/models/fal-ai/gemini-25-flash-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8594
+ },
+ "kling/v4/image-to-image": {
+  "pricing": "Your request will cost **$0.063** per image at 2K, **$0.094** at 4K and **$0.157** at 8K, plus **$0.003** per reference image or element. You pay for each image returned, so a request for 4 images at 2K with 1 reference image costs **$0.255**. Failed requests are not charged.",
+  "page": "https://fal.ai/models/kling/v4/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8179
+ },
+ "google/nano-banana-3/upsample": {
+  "pricing": "Text/thinking tokens (per 1M): **$1.764** input, **$8.823** output. Image tokens (per 1M): **$1.764** input, **$35.294** output. Changing the **resolution** parameter significantly affects cost; by default we use **2K**.",
+  "page": "https://fal.ai/models/google/nano-banana-3/upsample",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 4920
+ },
+ "microsoft/mai-image-2.7/flash/edit": {
+  "pricing": "Billing is calculated from token usage at **$1.75 per million text input tokens**, **$2.50 per million image input tokens**, and **$10 per million image output tokens**. For **1,024 input image tokens** and **1,024 output image tokens**, image-token charges total **$0.0128**, plus text input tokens. The total request cost is rounded up to the nearest **$0.0001**.",
+  "page": "https://fal.ai/models/microsoft/mai-image-2.7/flash/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7411
+ },
+ "ideogram/v4.5/edit": {
+  "pricing": "Your request will cost **$0.008** per image with Very Low, **$0.03** with Low, **$0.06** with Medium, and **$0.22** with High quality. The image size does not change the price.",
+  "page": "https://fal.ai/models/ideogram/v4.5/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8969
+ },
+ "minimax/h3-image/edit": {
+  "pricing": "Billed on MiniMax token usage: $2.30 per 1M input text tokens, $1.50 per 1M input image tokens and $3.80 per 1M output image tokens.",
+  "page": "https://fal.ai/models/minimax/h3-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8406
+ },
+ "bytedance/seedream/v5/lite/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bytedance/seedream/v5/lite/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10443
+ },
+ "clarityai/crystal-upscaler": {
+  "pricing": "",
+  "page": "https://fal.ai/models/clarityai/crystal-upscaler",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5717
+ },
+ "fal-ai/flux-2-max/edit": {
+  "pricing": "The first processed megapixel will cost **$0.07**. Each additional megapixel will cost **$0.03**. Input images counted as processed megapixel.",
+  "page": "https://fal.ai/models/fal-ai/flux-2-max/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8913
+ },
+ "fal-ai/gemini-3.1-flash-image-preview/edit": {
+  "pricing": "Pricing per output image is **$0.06 at 0.5K (512px)**, **$0.08 at 1K**, **$0.12 at 2K** and **$0.16 at 4K**. Web or image search adds **$0.015** per image, and high thinking adds **$0.002** per image. The same rates apply to generation and editing; for example, 4 images at 2K would cost **$0.48**.",
+  "page": "https://fal.ai/models/fal-ai/gemini-3.1-flash-image-preview/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13750
+ },
+ "bria/fibo-edit-1.5/expand": {
+  "pricing": "Your request will cost **$0.04** per image.",
+  "page": "https://fal.ai/models/bria/fibo-edit-1.5/expand",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9205
+ },
+ "fal-ai/z-image/turbo/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/z-image/turbo/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 14252
+ },
+ "fal-ai/flux-2/turbo/edit": {
+  "pricing": "Requests cost **$0.008** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512*512 size image input will cost **$0.016** (1 MP input + 1 MP output, each costing **$0.008**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/turbo/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8124
+ },
+ "xai/grok-imagine-image/quality/edit": {
+  "pricing": "Your request will cost **$0.05 per output image** for 1K and **$0.07 per output image** for 2K in addition to **$0.01 per input image**.",
+  "page": "https://fal.ai/models/xai/grok-imagine-image/quality/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7822
+ },
+ "fal-ai/kling-image/o3/image-to-image": {
+  "pricing": "Your request will cost **$0.028** per image for **1K/2K**, price will be double for **4K**",
+  "page": "https://fal.ai/models/fal-ai/kling-image/o3/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9457
+ },
+ "fal-ai/wan/v2.7/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.7/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7217
+ },
+ "bria/upscale/image/exact": {
+  "pricing": "Your request will cost $0.08 for output images up to 24 MP, $0.16 for outputs above 24 MP and up to 48 MP, and $0.24 for outputs above 48 MP and up to 72 MP.",
+  "page": "https://fal.ai/models/bria/upscale/image/exact",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8453
+ },
+ "fal-ai/wan/v2.7/pro/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.7/pro/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7255
+ },
+ "fal-ai/qwen-image-edit-plus": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit-plus",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10051
+ },
+ "bria/fibo-2/edit": {
+  "pricing": "Billing is calculated per edited image. Your request will cost **$0.04** per image. For example, editing **10 images** costs **$0.40**.",
+  "page": "https://fal.ai/models/bria/fibo-2/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 16205
+ },
+ "kandinsky/image-sr/v2": {
+  "pricing": "Your request will cost $0.001 per output megapixel (1024\u00d71024 pixels), rounded up to the next whole megapixel.",
+  "page": "https://fal.ai/models/kandinsky/image-sr/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6421
+ },
+ "fal-ai/seedvr/upscale/image/seamless": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/seedvr/upscale/image/seamless",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7186
+ },
+ "bria/increase-resolution": {
+  "pricing": "Your request will cost **$0.04** per image.",
+  "page": "https://fal.ai/models/bria/increase-resolution",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6418
+ },
+ "topaz/upscale/image/creative": {
+  "pricing": "Your request will cost **$0.08** per started 2 megapixels of output with Bloom 2, Bloom, or Bloom Realism. For example, a 24 MP output costs **$0.96**.",
+  "page": "https://fal.ai/models/topaz/upscale/image/creative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7168
+ },
+ "fal-ai/flux-2-flex/edit": {
+  "pricing": "Your request will cost **$0.05** per megapixel on both input and output side, rounded up to the nearest megapixel. For example, a **1024x1024** image will cost **$0.05**, and a **1920x1080** image will cost **$0.10** (**$0.05** \u00d7 **2** megapixels). Similarly, a **512x512** output costs **$0.05** for the output image (**0.26** megapixels, rounded to **1** megapixel); input-image charges are additional.",
+  "page": "https://fal.ai/models/fal-ai/flux-2-flex/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8966
+ },
+ "topaz/upscale/image/transparent": {
+  "pricing": "Transparent Upscale always produces a fixed 4\u00d7 enlargement in width and height (16\u00d7 the source pixel area) and preserves the alpha channel in PNG. Your request will cost **$0.08** per started 24 megapixels of output. For example, 1024\u00d71024 becomes 4096\u00d74096 and costs **$0.08**; 2000\u00d72000 becomes 8000\u00d78000 and costs **$0.24**; 3000\u00d72000 becomes 12000\u00d78000 and costs **$0.32**.",
+  "page": "https://fal.ai/models/topaz/upscale/image/transparent",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6628
+ },
+ "fal-ai/kling-image/o1": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-image/o1",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9096
+ },
+ "fal-ai/kling-image/v3/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-image/v3/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8393
+ },
+ "fal-ai/qwen-image-edit/inpaint": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit/inpaint",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9474
+ },
+ "minimax/h3-image/highspeed/edit": {
+  "pricing": "Billing is based on actual token usage: **$23 per 10 million input text tokens**, **$30 per 10 million input image tokens**, and **$76 per 10 million output image tokens**. Prompt enhancement is included in reported input text token usage.",
+  "page": "https://fal.ai/models/minimax/h3-image/highspeed/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7943
+ },
+ "fal-ai/flux-2/klein/9b/base/edit": {
+  "pricing": "Requests cost **$0.011** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024\u00d71024 generation with a 512\u00d7512 input image will cost **$0.022** (1 MP input + 1 MP output, each costing **$0.011**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/klein/9b/base/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8801
+ },
+ "wan/v2.6/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/wan/v2.6/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 11064
+ },
+ "bytedance/seedream/v5/pro/us/edit": {
+  "pricing": "You will be charged for both input and output images. The first input image is not charged, and every additional input image will cost **$0.0045**. Tentative pricing is **$0.0675+ $(0.0045 x number of additional input images)** per output image for images of total area less than or equal to **1536x1536** pixels. For output images with area in between **1536x1536** and **2048x2048** pixels, the price is **$0.135 + $(0.0045 x number of additional input images)** per image.",
+  "page": "https://fal.ai/models/bytedance/seedream/v5/pro/us/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10341
+ },
+ "fal-ai/hunyuan-image/v3/instruct/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/hunyuan-image/v3/instruct/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7579
+ },
+ "luma/agent/uni-1/v1/edit": {
+  "pricing": "Each edit costs **$0.042**, plus **$0.003 per reference or source image**. For example, an edit using **1 source image costs $0.045**.",
+  "page": "https://fal.ai/models/luma/agent/uni-1/v1/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6518
+ },
+ "fal-ai/phota/edit": {
+  "pricing": "Your request will cost **$0.09** per 1K image and **$0.18** per 4K image. Each 1K image costs 1 unit, and each 4K image charges 2 units, with each unit costing **$0.09**.",
+  "page": "https://fal.ai/models/fal-ai/phota/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8085
+ },
+ "ideogram/v4/image-to-image": {
+  "pricing": "Your request will cost **$0.0075** per megapixel in **TURBO** mode, **$0.015** per megapixel in **BALANCED** mode, or **$0.025** per megapixel in **QUALITY** mode. For example, a 2048 x 2048 image will cost **$0.03**, **$0.06** or **$0.10** based on the mode.",
+  "page": "https://fal.ai/models/ideogram/v4/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8911
+ },
+ "fal-ai/flux-2/klein/4b/base/edit": {
+  "pricing": "Requests cost **$0.009** per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024\u00d71024 generation with a 512\u00d7512 input image will cost **$0.018** (1 MP input + 1 MP output, each costing **$0.009**).",
+  "page": "https://fal.ai/models/fal-ai/flux-2/klein/4b/base/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8771
+ },
+ "fal-ai/qwen-image-edit/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8674
+ },
+ "fal-ai/ideogram/character/edit": {
+  "pricing": "Each image costs **$0.10** with TURBO, **$0.15** with BALANCED, and **$0.20** with QUALITY.",
+  "page": "https://fal.ai/models/fal-ai/ideogram/character/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9447
+ },
+ "bria/fibo-edit/relight": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/relight",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6398
+ },
+ "luma/agent/uni-1/v1/max/edit": {
+  "pricing": "Each edit costs **$0.102**, plus **$0.003 per reference or source image**. For example, an edit using **1 source image costs $0.105**.",
+  "page": "https://fal.ai/models/luma/agent/uni-1/v1/max/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6566
+ },
+ "bria/fibo-edit/colorize": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/colorize",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5686
+ },
+ "bria/fibo-edit-1.5/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit-1.5/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8137
+ },
+ "bria/fibo-edit/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7534
+ },
+ "fal-ai/hidream-o1-image/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/hidream-o1-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8281
+ },
+ "fal-ai/recraft/upscale/creative": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/recraft/upscale/creative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5527
+ },
+ "fal-ai/qwen-image/image-to-image": {
+  "pricing": "Your request will cost **$0.02** per megapixel.",
+  "page": "https://fal.ai/models/fal-ai/qwen-image/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10132
+ },
+ "fal-ai/wan-25-preview/image-to-image": {
+  "pricing": "Your request will cost **$0.05** per image.",
+  "page": "https://fal.ai/models/fal-ai/wan-25-preview/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8671
+ },
+ "bria/fibo-edit/restore": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/restore",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5321
+ },
+ "fal-ai/ideogram/upscale": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/ideogram/upscale",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6497
+ },
+ "fal-ai/hidream-o1-image/dev/edit": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/hidream-o1-image/dev/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8316
+ },
+ "bria/upscale/creative": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/upscale/creative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5002
+ },
+ "fal-ai/boogu-image/edit": {
+  "pricing": "Your request will cost **$0.04** per megapixel of each generated image (a 1024\u00d71024 image is 1 megapixel). For example, a 1MP image costs **$0.04** and a 2048\u00d72048 (4MP) image costs **$0.16**. Generating multiple images multiplies the cost by the number of images.",
+  "page": "https://fal.ai/models/fal-ai/boogu-image/edit",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9101
+ },
+ "fal-ai/creative-upscaler": {
+  "pricing": "This model uses GPU-based pricing on **GPU-A100** machines.",
+  "page": "https://fal.ai/models/fal-ai/creative-upscaler",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9549
+ },
+ "fal-ai/qwen-image-edit-2509": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-image-edit-2509",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10051
+ },
+ "bria/fibo-edit/erase_by_text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/erase_by_text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5629
+ },
+ "bria/fibo-edit/sketch_to_colored_image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/sketch_to_colored_image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5507
+ },
+ "bria/fibo-edit/reseason": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/reseason",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5813
+ },
+ "bria/fibo-edit/restyle": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/restyle",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5792
+ },
+ "bria/fibo-edit/replace_object_by_text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/replace_object_by_text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5989
+ },
+ "bria/fibo-edit/add_object_by_text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/add_object_by_text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5929
+ },
+ "bria/fibo-edit/blend": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/blend",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5662
+ },
+ "fal-ai/flux/srpo/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/flux/srpo/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8074
+ },
+ "fal-ai/flux-1/srpo/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/flux-1/srpo/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8092
+ },
+ "bria/fibo-edit/rewrite_text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bria/fibo-edit/rewrite_text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5803
+ },
+ "fal-ai/wan/v2.2-a14b/image-to-image": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-image",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9416
+ },
+ "minimax/h3-max/image-to-video": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.05** per second at **480p**, **$0.08** per second at **768p** and **$0.16** per second at **1080p**. A **5-second** video at **768p** costs **$0.40**.",
+  "page": "https://fal.ai/models/minimax/h3-max/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9479
+ },
+ "meta/muse-video-2/image-to-video": {
+  "pricing": "Your request will cost $0.08 per second of video generated. A 5-second video will cost $0.40, and a 10-second video will cost $0.80.",
+  "page": "https://fal.ai/models/meta/muse-video-2/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6526
+ },
+ "kling/v4.5-preview/image-to-video": {
+  "pricing": "Video generation costs **$0.066** per second of output at **480p** (Draft Mode) and **$0.246** per second at **1080p**. A **5-second** video costs **$0.33** in Draft Mode or **$1.23** at **1080p**.",
+  "page": "https://fal.ai/models/kling/v4.5-preview/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7231
+ },
+ "minimax/h3-max-turbo/image-to-video": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.025** per second at **480p**, **$0.04** per second at **768p** and **$0.08** per second at **1080p**. A **5-second** video at **768p** costs **$0.20**.",
+  "page": "https://fal.ai/models/minimax/h3-max-turbo/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9501
+ },
+ "fal-ai/kling-video/v3/pro/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.112** (audio off) or **$0.168** (audio on), if voice control is used while generating audio you will be charged **$0.196**. For example, a 5s video with audio on and voice control will cost **$0.98**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10035
+ },
+ "alibaba/happy-wan/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated: **$0.05** at **480p**, **$0.10** at **720p**, and **$0.20** at **1080p**. Audio and input frames incur no additional charge. A **5-second** video costs **$0.25**, **$0.50**, or **$1.00**, respectively. **Limited-time offer:** Get **50% off** this endpoint until **January 14, 2027 at 00:00 UTC**.",
+  "page": "https://fal.ai/models/alibaba/happy-wan/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7620
+ },
+ "kling/v4/image-to-video": {
+  "pricing": "Each second of output costs **$0.157** at **720p**, **$0.235** at **1080p**, or **$0.549** at **4K**. HDR adds **$0.047** per output second at **1080p** or **$0.078** per output second at **4K**. For example, a 5-second 4K video costs **$2.745** in SDR or **$3.135** in HDR.",
+  "page": "https://fal.ai/models/kling/v4/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7450
+ },
+ "fal-ai/kling-video/v2.5-turbo/pro/image-to-video": {
+  "pricing": "For **5s** video your request will cost **$0.35**. For every additional second you will be charged **$0.07.**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8107
+ },
+ "alibaba/happy-wan/prime/image-to-video": {
+  "pricing": "Before discounts, each second of output costs **$0.068** at **480p**, **$0.14** at **720p**, **$0.28** at **1080p**, **$0.51** at **4K**, or **$0.59** at **4K HDR**. Input images are free. A **5-second** video costs **$2.55** at **4K** or **$2.95** at **4K HDR**. **Limited-time offer:** Get **50% off** this endpoint until **January 14, 2027 at 00:00 UTC**.",
+  "page": "https://fal.ai/models/alibaba/happy-wan/prime/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7859
+ },
+ "fal-ai/kling-video/v3/standard/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.084** (audio off) or **$0.126** (audio on), if voice control is used while generating audio you will be charged **$0.154**. For example, a 5s video with audio on and voice control will cost **$0.77**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10059
+ },
+ "fal-ai/kling-video/ai-avatar/v2/standard": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/ai-avatar/v2/standard",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6408
+ },
+ "fal-ai/kling-video/v2.6/pro/image-to-video": {
+  "pricing": "Videos generated without audio cost **$0.07** per second. Videos with native audio cost **$0.14** per second, and videos with native audio and voice control cost **$0.168** per second. For example, a 5-second video with audio costs **$0.70**, while a 10-second video with audio and voice control costs **$1.68**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v2.6/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8164
+ },
+ "minimax/h3-max/lip-sync/image-to-video": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.05** per second at **480p**, **$0.08** per second at **768p**, **$0.16** per second at **1080p**, and **$0.32** per second at **2K**. A 1.2x multiplier is added to videos over 15 seconds. A **5-second** video at **768p** costs **$0.40**. A **30-second** video at **768p** costs **$2.88**.",
+  "page": "https://fal.ai/models/minimax/h3-max/lip-sync/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7023
+ },
+ "fal-ai/veo3.1/fast/image-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.10** without audio or **$0.15** with audio for 720p or 1080p. At 4k, you will be charged **$0.30** per second without audio, or **$0.35** with. For example, a **5 second video** at **1080p** with **audio on** will cost **$0.75**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/fast/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10067
+ },
+ "fal-ai/kling-video/ai-avatar/v2/pro": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/ai-avatar/v2/pro",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6358
+ },
+ "fal-ai/veo3.1/lite/image-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.05** for 720p with audio, **$0.03** for 720p without audio, **$0.08** for 1080p with audio or **$0.05** for 1080p without audio. For example, a **4 second video** at **720p with audio** will cost **$0.20**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/lite/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7893
+ },
+ "alibaba/wan-3.0/image-to-video": {
+  "pricing": "For every second of video you generate, you will be charged **$0.05** **480p**, **$0.10** **720p**, or **$0.20** **1080p**. For example, a **5s** video at **720p** will cost **$0.50**. **Pricing is subject to change.**",
+  "page": "https://fal.ai/models/alibaba/wan-3.0/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7129
+ },
+ "google/gemini-omni-flash/v1.2/image-to-video": {
+  "pricing": "Billing is calculated per second of output video, by resolution. For **360p**, your request will cost **$0.0273** per second; for **720p**, **$0.0819** per second; for **1080p**, **$0.1229** per second; and for **4K**, **$0.2457** per second. Native audio is included, and the input images are not billed. A **10-second 720p** clip costs about **$0.82**, and the same clip at **1080p** costs about **$1.23**. You will also be charged for input tokens at a rate of **$1.50** per million tokens (tokens of text / image / video).",
+  "page": "https://fal.ai/models/google/gemini-omni-flash/v1.2/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7419
+ },
+ "minimax/h3/image-to-video": {
+  "pricing": "Video costs **$0.05** per second at **480p**, **$0.06** per second at **768p**, **$0.13** per second at **2K** and **$0.16** per second at **4K**.",
+  "page": "https://fal.ai/models/minimax/h3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8925
+ },
+ "bytedance/seedance-2.5/image-to-video": {
+  "pricing": "For 480p, your request will cost roughly **$0.2205** per second of generated video, for 720p, you will be charged roughly **$0.4730** per second of generated video, for 1080p, roughly **$1.164** per second of generated video, and for 4K, roughly **$1.840** per second of generated video. Your request will cost **$0.0214** per 1,000 tokens for 480p and 720p video, roughly **$0.0234** per 1,000 tokens for 1080p and **$0.0094** per 1,000 tokens for 4K. The number of tokens is roughly given by (height of output video * width of output video * (input video duration + output video duration) * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.5/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10105
+ },
+ "bytedance/seedance-2.6/image-to-video": {
+  "pricing": "Your request will cost $0.0234 per 1,000 tokens for 720p, $0.0256 per 1,000 tokens for 1080p and $0.0104 per 1,000 tokens for 4K video. The number of tokens is roughly given by (height of output video * width of output video * output video duration * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9262
+ },
+ "heygen/avatar-6/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated, at **$0.10** per second for **1080p** and **$0.145** per second for **2K**. Video length follows the input speech audio. A **10-second** video costs **$1.00** at 1080p or **$1.45** at 2K.",
+  "page": "https://fal.ai/models/heygen/avatar-6/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7056
+ },
+ "bytedance/omnihuman/v2": {
+  "pricing": "",
+  "page": "https://fal.ai/models/bytedance/omnihuman/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6609
+ },
+ "fal-ai/bytedance/omnihuman/v1.5": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/bytedance/omnihuman/v1.5",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7447
+ },
+ "heygen/avatar-6/turbo/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated, at **$0.05** per second for **1080p** and **$0.0875** per second for **2K**. Video length follows the input speech audio. A **10-second** video costs **$0.50** at 1080p or **$0.875** at 2K.",
+  "page": "https://fal.ai/models/heygen/avatar-6/turbo/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7160
+ },
+ "fal-ai/kling-video/v2.5-turbo/standard/image-to-video": {
+  "pricing": "For **5s** video your request will cost **$0.21**. For every additional second you will be charged **$0.042.**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9090
+ },
+ "xai/grok-imagine-video/v1.5/lite/image-to-video": {
+  "pricing": "Priced per second of output video and per input image, by resolution: **480p** at **$0.02**/sec, **720p** at **$0.03**/sec, **1080p** at **$0.14**/sec. Each input image costs **$0.01**. A 5-second clip with one input image costs **$0.11** at 480p, **$0.16** at 720p, or **$0.71** at 1080p.",
+  "page": "https://fal.ai/models/xai/grok-imagine-video/v1.5/lite/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8855
+ },
+ "fal-ai/veo3.1/image-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.20** without audio or **$0.40** with audio for 720p or 1080p. At 4k, you will be charged **$0.40** per second without audio, or **$0.60** with. For example, a **5 second video** at **1080p** with **audio on** will cost **$2.00**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10035
+ },
+ "bytedance/seedance-2.6/flash/image-to-video": {
+  "pricing": "Your request will cost $0.0094 per 1,000 tokens for 720p video and $0.0084 per 1,000 tokens for 1080p video. The number of tokens is roughly given by (height of output video * width of output video * output video duration * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.6/flash/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9327
+ },
+ "fal-ai/kling-video/o3/pro/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.112** (audio off) or **$0.14** (audio on). For example, a 5s video with audio on will cost **$0.70**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/o3/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7725
+ },
+ "bytedance/seedance-2.5/us/image-to-video": {
+  "pricing": "For 480p, your request will cost roughly **$0.2205** per second of generated video, for 720p, you will be charged roughly **$0.4730** per second of generated video, for 1080p, roughly **$1.164** per second of generated video, and for 4K, roughly **$1.840** per second of generated video. Your request will cost **$0.0214** per 1,000 tokens for 480p and 720p video, roughly **$0.0234** per 1,000 tokens for 1080p and **$0.0094** per 1,000 tokens for 4K. The number of tokens is roughly given by (height of output video * width of output video * (input video duration + output video duration) * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.5/us/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10105
+ },
+ "pixverse/v7/image-to-video": {
+  "pricing": "Your request costs **$0.03552 per second at 480p**, **$0.07104 at 720p**, **$0.14208 at 1080p**, or **$0.26640 at 2K**. Audio generation is included at no additional charge. For example, a **5-second video** costs **$0.3552 at 720p** or **$0.7104 at 1080p**.",
+  "page": "https://fal.ai/models/pixverse/v7/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6957
+ },
+ "xai/grok-imagine-video/image-to-video": {
+  "pricing": "A 6s 480p video will cost **$0.302** (**$0.05** per second of 480p video + **$0.002** for image input). At an output resolution of 480p, every second costs **$0.05**, and at 720p, every second costs **$0.07**.",
+  "page": "https://fal.ai/models/xai/grok-imagine-video/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8284
+ },
+ "xai/grok-imagine-video/v1.5/image-to-video": {
+  "pricing": "Priced per second of output video, by resolution: 480p at **$0.08**/sec, 720p at **$0.14**/sec, 1080p at **$0.25**/sec. A 5-second clip costs **$0.40** at 480p, **$0.70** at 720p, and **$1.25** at 1080p. Cost scales linearly with duration. Each reference image adds **$0.01** (1\u20137 supported). A reference audio clip, if provided, is included at no extra cost.",
+  "page": "https://fal.ai/models/xai/grok-imagine-video/v1.5/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8891
+ },
+ "sand-ai/magi-2/image-to-video": {
+  "pricing": "Billing is calculated per requested second of video. **1080p** video costs **$0.10** per second. A **5-second** video costs **$0.50**.",
+  "page": "https://fal.ai/models/sand-ai/magi-2/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 6684
+ },
+ "kling/v4/flash/image-to-video": {
+  "pricing": "Video costs **$0.094** per second at **720p**.",
+  "page": "https://fal.ai/models/kling/v4/flash/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10059
+ },
+ "fal-ai/kling-video/o3/standard/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.084** (audio off) or **$0.112** (audio on). For example, a 5s video with audio on will cost **$0.56**.",
+  "page": "https://fal.ai/models/fal-ai/kling-video/o3/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7726
+ },
+ "blackforestlabs/flux-3-max/image-to-video": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.17** per second at **720p**, **$0.29** per second at **1080p**, **$0.40** per second at **2K** and **$0.80** per second at **4K**. A **10-second** video at **720p** costs **$1.70**.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3-max/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9183
+ },
+ "fal-ai/pixverse/v6/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. Rates **without audio / with audio** are **360p: $0.025 / $0.035**; **540p: $0.035 / $0.045**; **720p: $0.045 / $0.060**; **1080p: $0.090 / $0.115**. For example, a **5-second video at 720p** costs **$0.225 without audio** or **$0.300 with audio**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v6/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8650
+ },
+ "bytedance/seedance-2.0/fast/image-to-video": {
+  "pricing": "For every second of 720p video you generated, you will be charged **$0.2419/second**. Your request will cost **$0.0112** per 1,000 tokens. The number of tokens is given by (height of output video * width of output video * duration * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.0/fast/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9655
+ },
+ "heygen/heygen-video/image-to-video": {
+  "pricing": "Video costs **$0.02** per second at **480p**, **$0.035** per second at **768p**, and **$0.075** per second at **1080p** and **2K**.",
+  "page": "https://fal.ai/models/heygen/heygen-video/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6016
+ },
+ "fal-ai/veo3.1/fast/first-last-frame-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.10** without audio or **$0.15** with audio for 720p or 1080p. At 4k, you will be charged **$0.30** per second without audio, or **$0.35** with. For example, a **5 second video** at **1080p** with **audio on** will cost **$0.75**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/fast/first-last-frame-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9816
+ },
+ "veed/fabric-1.0": {
+  "pricing": "480p - **$0.08** per second, 720p - **$0.15** per second",
+  "page": "https://fal.ai/models/veed/fabric-1.0",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5592
+ },
+ "fal-ai/minimax/hailuo-02/standard/image-to-video": {
+  "pricing": "For each second of video generated at 768P, it will cost **$0.045/sec**. For each second of video generated at 512P, it will cost roughly **$0.017/sec**. A single 6 second 768p video will cost **$0.27/video**.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-02/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7230
+ },
+ "alibaba/wan-3.0-prime/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated: **$0.068 at 480p**, **$0.14 at 720p**, or **$0.28 at 1080p**. For example, a **5-second video at 720p costs $0.70**. Pricing is subject to change.",
+  "page": "https://fal.ai/models/alibaba/wan-3.0-prime/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7318
+ },
+ "fal-ai/wan/v2.7/image-to-video": {
+  "pricing": "Your request will cost **$0.10** per second for 720p resolution. For 1080p your request will cost **$0.15** per second.",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.7/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8258
+ },
+ "bytedance/seedance-2.5/flash/image-to-video": {
+  "pricing": "For 480p, your request will cost roughly $0.1345 per second of generated video, and for 720p, you will be charged roughly $0.3024 per second of generated video. Your request will cost $0.014 per 1,000 tokens. The number of tokens is roughly given by (height of output video * width of output video * (input video duration + output video duration) * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9643
+ },
+ "tbc/mischief/mischief-2/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. At **768p**, your request will cost **$0.02 per second**, with or without audio. A **5-second** video will cost **$0.10**, and a **10-second** video will cost **$0.20**.",
+  "page": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 14134
+ },
+ "google/gemini-omni-flash/v1.1/image-to-video": {
+  "pricing": "Billing is calculated per second of output video, by resolution. For **360p**, your request will cost **$0.03** per second; for **720p**, **$0.10** per second; for **1080p**, **$0.15** per second; and for **4K**, **$0.30** per second. A 10-second **1080p** clip costs **$1.50**, while the same clip at **360p** costs **$0.30**.",
+  "page": "https://fal.ai/models/google/gemini-omni-flash/v1.1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7039
+ },
+ "fal-ai/ltx-2.3/image-to-video/fast": {
+  "pricing": "Your request will cost **$0.06** per second for 1080p, **$0.12** per second for 1440p or **$0.24** per second for 2160p.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3/image-to-video/fast",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10131
+ },
+ "fal-ai/veo3.1/lite/first-last-frame-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.05** for 720p with audio, **$0.03** for 720p without audio, **$0.08** for 1080p with audio or **$0.05** for 1080p without audio. For example, a **4 second video** at **720p with audio** will cost **$0.20**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/lite/first-last-frame-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8807
+ },
+ "bytedance/seedance-2.0/mini/image-to-video": {
+  "pricing": "For every second of video generated, you will be charged roughly **$0.0721**/second for **480p** and **$0.1547**/second for **720p**. Actual cost calculations are based on token prices, with token costs being **$0.007** per **1,000** tokens for both **480p** and **720p**. The number of tokens is given by (height of output video * width of output video * duration * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.0/mini/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9432
+ },
+ "fal-ai/minimax/hailuo-2.3-fast/standard/image-to-video": {
+  "pricing": "Your request will cost **$0.19** per **6 second** video generation, and **$0.32** per **10 second** video generation.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-2.3-fast/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7642
+ },
+ "fal-ai/veo3.1/first-last-frame-to-video": {
+  "pricing": "For every second of video you generate you will be charged **$0.20** without audio or **$0.40** with audio for 720p or 1080p. At 4k, you will be charged **$0.40** per second without audio, or **$0.60** with. For example, a **5 second video** at **1080p** with **audio on** will cost **$2.00**.",
+  "page": "https://fal.ai/models/fal-ai/veo3.1/first-last-frame-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9761
+ },
+ "blackforestlabs/flux-3.1/image-to-video": {
+  "pricing": "Your request will cost **$0.12** per second at 720p, **$0.22** at 1080p, **$0.28** at 1440p, and **$0.41** at 4K. A 5-second video at 720p costs **$0.60**. The price depends only on the selected `resolution` and the video length; aspect ratio does not change it. **Limited-time offer:** Get **50% off** this endpoint until **December 23, 2026 at 08:00 UTC**, then **25% off** until **January 6, 2027 at 08:00 UTC**.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3.1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7903
+ },
+ "fal-ai/pixverse/swap": {
+  "pricing": "For 5s video your request will cost **$0.15** for 360p and 540p, **$0.20** for 720p and **$0.40** for 1080p. If input video duration is greater than 5 s the cost will double. For **$1** you can generate **6** five-second clips at 360p/540p, **5** at 720p or **2** at 1080p (fewer if the input is longer than 5 seconds).",
+  "page": "https://fal.ai/models/fal-ai/pixverse/swap",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7419
+ },
+ "minimax/h3-max/camera-controls": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.05** per second at **480p**, **$0.08** per second at **768p** and **$0.16** per second at **1080p**. A **5-second** video at **768p** costs **$0.40**.",
+  "page": "https://fal.ai/models/minimax/h3-max/camera-controls",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9987
+ },
+ "fal-ai/kling-video/v3/turbo/pro/image-to-video": {
+  "pricing": "For every second of video you generate, you will be charged **$0.14**. For example, a **5s** video will cost **$0.70**.",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v3/turbo/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7371
+ },
+ "fal-ai/kling-video/v3/turbo/standard/image-to-video": {
+  "pricing": "For every second of video you generate, you will be charged **$0.112**. For example, a **5s** video will cost **$0.56**",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v3/turbo/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7415
+ },
+ "fal-ai/heygen/avatar4/image-to-video": {
+  "pricing": "Your request will cost **$0.1** per output video second.",
+  "page": "https://fal.ai/models/fal-ai/heygen/avatar4/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7681
+ },
+ "lightricks/ltx-2.5/image-to-video/fast": {
+  "pricing": "Billing is calculated per second of video generated: **$0.09 at 720p**, **$0.13 at 1080p**, **$0.19 at 1440p**, and **$0.30 at 4K**. Native audio is included at every resolution. For example, a **10-second video at 1080p costs $1.30**.",
+  "page": "https://fal.ai/models/lightricks/ltx-2.5/image-to-video/fast",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9865
+ },
+ "blackforestlabs/flux-3/image-to-video": {
+  "pricing": "Your request will be charged at **$0.17** per second of generated video at 720p, **$0.29** per second at 1080p, **$0.32** per second at 2K (1440p), and **$0.47** per second at 4K (2160p).",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8075
+ },
+ "fal-ai/wan-25-preview/image-to-video": {
+  "pricing": "Your request will cost **$0.05** per second for **480p**, **$0.10** per second for **720p**, **$0.15** per second for **1080p**.",
+  "page": "https://fal.ai/models/fal-ai/wan-25-preview/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10414
+ },
+ "fal-ai/kling-video/o1/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/o1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8599
+ },
+ "fal-ai/kling-video/v1/pro/ai-avatar": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v1/pro/ai-avatar",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6380
+ },
+ "fal-ai/ffmpeg-api/images-to-video": {
+  "pricing": "[Check current pricing in the playground](https://fal.ai/models/fal-ai/ffmpeg-api/images-to-video).",
+  "page": "https://fal.ai/models/fal-ai/ffmpeg-api/images-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7243
+ },
+ "wan/v2.6/image-to-video/flash": {
+  "pricing": "Your request will cost **$0.05** per second for **720p**, **$0.075** per second for **1080p**.",
+  "page": "https://fal.ai/models/wan/v2.6/image-to-video/flash",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13658
+ },
+ "luma/agent/ray/v3.2/image-to-video": {
+  "pricing": "For 5s video your request will cost **$0.15** for 540p, **$0.30** for 720p and **$1.20** for 1080p. 10s is not available for image-to-video (start-frame requirement). HDR (5s) costs **$0.60** at 720p and **$2.40** at 1080p; HDR + EXR (5s) costs **$0.90** at 720p and **$3.60** at 1080p (540p not available in HDR). For **$1** you can run this model approximately **6 times** (540p/5s).",
+  "page": "https://fal.ai/models/luma/agent/ray/v3.2/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9209
+ },
+ "fal-ai/sync-lipsync/v3/image-to-video": {
+  "pricing": "Your request will cost **$0.1333** per output second.",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync/v3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6264
+ },
+ "google/gemini-omni-flash/image-to-video": {
+  "pricing": "Billing is based on **total token consumption**. Input tokens (text/audio/video) cost **$1.875 per 1 million tokens**. Output tokens cost **$21.875 per 1 million tokens**. For 720p video this costs **approximately $0.13 per second of video**.",
+  "page": "https://fal.ai/models/google/gemini-omni-flash/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6724
+ },
+ "fal-ai/minimax/hailuo-2.3/standard/image-to-video": {
+  "pricing": "Your request will cost **$0.28** per **6 second** video generation, and **$0.56** per **10 second** video generation.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-2.3/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8494
+ },
+ "veed/fabric-2.0": {
+  "pricing": "Billing is based on output video duration at **$0.10 per second** at 720p. A 10-second video costs **$1.00**.",
+  "page": "https://fal.ai/models/veed/fabric-2.0",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5671
+ },
+ "fal-ai/kling-video/v3/4k/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.42** regardless of whether audio is on or off. For example, a **5s** video will cost **$2.10**.",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v3/4k/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9814
+ },
+ "lightricks/ltx-2.5/image-to-video/pro": {
+  "pricing": "Your request will cost **$0.12** per second for 720p or **$0.17** per second for 1080p.",
+  "page": "https://fal.ai/models/lightricks/ltx-2.5/image-to-video/pro",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9508
+ },
+ "fal-ai/pixverse/v6/transition": {
+  "pricing": "Billing is calculated per second of video generated. Rates **without audio / with audio** are **360p: $0.025 / $0.035**; **540p: $0.035 / $0.045**; **720p: $0.045 / $0.060**; **1080p: $0.090 / $0.115**. For example, a **5-second video at 720p** costs **$0.225 without audio** or **$0.300 with audio**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v6/transition",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9965
+ },
+ "fal-ai/kling-video/v1/standard/ai-avatar": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v1/standard/ai-avatar",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6421
+ },
+ "blackforestlabs/flux-3-max/keyframes-to-video": {
+  "pricing": "Billing is calculated per second of generated video. Video costs **$0.17** per second at **720p**, **$0.29** per second at **1080p**, **$0.40** per second at **2K** and **$0.80** per second at **4K**. A **10-second** video at **720p** costs **$1.70**.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3-max/keyframes-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10152
+ },
+ "fal-ai/ltx-2.3-22b/distilled/image-to-video": {
+  "pricing": "Your request will cost **$0.001205** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.1344**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-22b/distilled/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 13263
+ },
+ "fal-ai/ltx-2.3/image-to-video": {
+  "pricing": "Your request will cost **$0.08** per second for 1080p, **$0.16** per second for 1440p or **$0.32** per second for 2160p.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9275
+ },
+ "wan/v2.6/image-to-video": {
+  "pricing": "Your request will cost **$0.10** per second for **720p**, **$0.15** per second for **1080p**.",
+  "page": "https://fal.ai/models/wan/v2.6/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13511
+ },
+ "fal-ai/minimax/hailuo-02-fast/image-to-video": {
+  "pricing": "Estimated pricing is **$0.017 per second of video generated at 512p**. For example, **6 seconds would cost approximately $0.102**.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-02-fast/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6614
+ },
+ "alibaba/happy-horse/v1.1/image-to-video": {
+  "pricing": "For every second of 720p video you generated, you will be charged **$0.14/second**. For 1080p video you will be charged **$0.18/second**.",
+  "page": "https://fal.ai/models/alibaba/happy-horse/v1.1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7025
+ },
+ "fal-ai/vidu/q4/image-to-video": {
+  "pricing": "Your request will cost **$0.045** per second at 540p, **$0.095** at 720p, **$0.12** at 1080p, **$0.19** at 2K and **$0.39** at 4K. For example, a 5-second video at 720p costs **$0.475**.",
+  "page": "https://fal.ai/models/fal-ai/vidu/q4/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6866
+ },
+ "fal-ai/longcat-video/distilled/image-to-video/720p": {
+  "pricing": "Your request will cost **$0.01** per **generated second** of video. Generated seconds are calculated at **30 frames per second.**",
+  "page": "https://fal.ai/models/fal-ai/longcat-video/distilled/image-to-video/720p",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 11176
+ },
+ "fal-ai/veo3/fast/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.10** (audio off) or **$0.15** (audio on). For example, a **5s video** with audio on will cost **$0.75**.",
+  "page": "https://fal.ai/models/fal-ai/veo3/fast/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8750
+ },
+ "bytedance/seedance-2.0/us/image-to-video": {
+  "pricing": "For every second of 720p video you generated, you will be charged **$0.3024/second** and for 1080p you will be charged **$0.7484/second**. For 480p you will be charged **$0.1406/second** and for 4k you will be charged **$1.5552/second**. Your request will cost **$0.014** per 1000 tokens for 480p and 720p. Your request will cost **$0.0154** per 1000 tokens for 1080p. Your request will cost **$0.008** per 1000 tokens for 4k. The number of tokens is given by (height of output video * width of output video * duration * 24) / 1024.",
+  "page": "https://fal.ai/models/bytedance/seedance-2.0/us/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10017
+ },
+ "blackforestlabs/flux-3.1/fast/image-to-video": {
+  "pricing": "Your request will cost **$0.10** per second at 720p, **$0.20** at 1080p, **$0.26** at 1440p, and **$0.39** at 4K. A 5-second video at 720p costs **$0.50**. The price depends only on the selected `resolution` and the video length; aspect ratio does not change it. **Limited-time offer:** Get **50% off** this endpoint until **December 23, 2026 at 08:00 UTC**, then **25% off** until **January 6, 2027 at 08:00 UTC**.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7986
+ },
+ "tbc/mischief/mischief-1/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. For **480p**, your request will cost **$0.005 per second**; for **720p**, **$0.01 per second**. A **5-second** video will cost **$0.025** at **480p** or **$0.05** at **720p**.",
+  "page": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 11036
+ },
+ "fal-ai/vidu/q3/image-to-video/turbo": {
+  "pricing": "Your request will cost **$0.035** per video second for 360p and 540 p, cost will be 2.2x for 720p and 1080p resolution.",
+  "page": "https://fal.ai/models/fal-ai/vidu/q3/image-to-video/turbo",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 6917
+ },
+ "fal-ai/kling-video/o1/standard/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/o1/standard/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8701
+ },
+ "fal-ai/vidu/q3/image-to-video": {
+  "pricing": "Your request will cost **$0.07** per video second for 360p and 540 p, cost will be 2.2x for 720p and 1080p resolution.",
+  "page": "https://fal.ai/models/fal-ai/vidu/q3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 6828
+ },
+ "tbc/mischief-1/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. For **480p**, the cost is **$0.005 per second**; for **720p**, **$0.01 per second**. A **5-second** video costs **$0.025** at **480p** or **$0.05** at **720p**.",
+  "page": "https://fal.ai/models/tbc/mischief-1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10925
+ },
+ "blackforestlabs/flux-3/first-last-frame-to-video": {
+  "pricing": "Your request will be charged at **$0.17** per second of generated video at 720p, and **$0.29** per second at 1080p.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/first-last-frame-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8966
+ },
+ "alibaba/happy-wan/us/prime/image-to-video": {
+  "pricing": "Generated video costs **$0.068/sec** at **480p**, **$0.14/sec** at **720p**, and **$0.28/sec** at **1080p**. Still images incur no input charge. A **5-second** video costs **$0.34**, **$0.70**, or **$1.40**, respectively. **Limited-time offer:** Get **50% off** this endpoint until **January 14, 2027 at 00:00 UTC**.",
+  "page": "https://fal.ai/models/alibaba/happy-wan/us/prime/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7728
+ },
+ "alibaba/happy-horse/image-to-video": {
+  "pricing": "For every second of 720p video you generated, you will be charged **$0.14/second**. For 1080p video you will be charged **$0.28/second**.",
+  "page": "https://fal.ai/models/alibaba/happy-horse/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6917
+ },
+ "fal-ai/minimax/hailuo-2.3/pro/image-to-video": {
+  "pricing": "Your request will cost **$0.49** per video generation.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-2.3/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9356
+ },
+ "fal-ai/minimax/hailuo-02/pro/image-to-video": {
+  "pricing": "For each second of video generated, it will cost **$0.08/sec**. A single 6 second video will cost **$0.48/video**.",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-02/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 6504
+ },
+ "fal-ai/pixverse/c1/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. Rates **without audio / with audio** are **360p: $0.030 / $0.040**; **540p: $0.040 / $0.050**; **720p: $0.050 / $0.065**; **1080p: $0.095 / $0.120**. For example, a **5-second video at 720p** costs **$0.250 without audio** or **$0.325 with audio**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/c1/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7222
+ },
+ "fal-ai/veo3/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.20** (audio off) or **$0.40** (audio on). For example, a **5s video** with audio on will cost **$2**.",
+  "page": "https://fal.ai/models/fal-ai/veo3/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8717
+ },
+ "fal-ai/longcat-video/distilled/image-to-video/480p": {
+  "pricing": "Your request will cost **$0.005** per **generated second** of video. Generated seconds are calculated at **15 frames per second.**",
+  "page": "https://fal.ai/models/fal-ai/longcat-video/distilled/image-to-video/480p",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10964
+ },
+ "fal-ai/kling-video/o3/4k/image-to-video": {
+  "pricing": "For every second of video you generated, you will be charged **$0.42** regardless of whether audio is on or off. For example, a **5s** video will cost **$2.10**.",
+  "page": "https://fal.ai/models/fal-ai/kling-video/o3/4k/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7719
+ },
+ "blackforestlabs/flux-3/image-to-video/draft": {
+  "pricing": "Your request will be charged at **$0.06** per second of generated draft video (720p).",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/image-to-video/draft",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7325
+ },
+ "veed/fabric-1.0/fast": {
+  "pricing": "480p - **$0.10** per second, 720p - **$0.20** per second",
+  "page": "https://fal.ai/models/veed/fabric-1.0/fast",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5641
+ },
+ "fal-ai/bytedance/omnihuman": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/bytedance/omnihuman",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6132
+ },
+ "fal-ai/pixverse/v5/image-to-video": {
+  "pricing": "For 5s video your request will cost **$0.15** for 360p and 540p, **$0.20** for 720p and **$0.40** for 1080p. For **$1** you can generate **6** clips at 360p/540p, **5** at 720p or **2** at 1080p.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8183
+ },
+ "fal-ai/ltxv-13b-098-distilled/image-to-video": {
+  "pricing": "Your request will cost **$0.02** per second, billed at 24 frames per second. For $1 you can generate **50 seconds** of video. Enabling `detail_pass` will **double** the billed seconds.",
+  "page": "https://fal.ai/models/fal-ai/ltxv-13b-098-distilled/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10556
+ },
+ "fal-ai/ltx-2.3-22b/image-to-video": {
+  "pricing": "Your request will cost **$0.001605** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.179**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-22b/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 15824
+ },
+ "fal-ai/minimax/hailuo-2.3-fast/pro/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/hailuo-2.3-fast/pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7406
+ },
+ "fal-ai/pixverse/v5.5/image-to-video": {
+  "pricing": "Video costs **$0.20** for **360p** and **540p**, **$0.267** for **720p** and **$0.533** for **1080p** for a **5-second** single clip without audio. **8-second** videos cost **$0.40**, **$0.533** and **$1.067**. **10-second** videos cost **$0.44** and **$0.587**, and **1080p** supports up to 8 seconds. Audio adds **$0.044**, multi-clip adds **$0.133**, and both together add **$0.178**. A **5-second** video at **360p** costs **$0.20**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5.5/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8929
+ },
+ "blackforestlabs/flux-3/keyframes-to-video": {
+  "pricing": "Your request will be charged at **$0.17** per second of generated video at 720p, and **$0.29** per second at 1080p.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/keyframes-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9182
+ },
+ "fal-ai/pixverse/c1/transition": {
+  "pricing": "Billing is calculated per second of video generated. Rates **without audio / with audio** are **360p: $0.030 / $0.040**; **540p: $0.040 / $0.050**; **720p: $0.050 / $0.065**; **1080p: $0.095 / $0.120**. For example, a **5-second video at 720p** costs **$0.250 without audio** or **$0.325 with audio**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/c1/transition",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8493
+ },
+ "fal-ai/ltx-2.3-quality/image-to-video": {
+  "pricing": "Your request will cost **$0.0024075** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.270**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-quality/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10761
+ },
+ "pixelcut/looping-video": {
+  "pricing": "Pricing per second of output video is **$0.04 at 480p**, **$0.08 at 768p** and **$0.16 at 1080p**. Motion style and audio don't change the price. For example, a 5-second loop at 1080p would cost **$0.80**.",
+  "page": "https://fal.ai/models/pixelcut/looping-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6383
+ },
+ "fal-ai/vidu/q2/image-to-video/pro": {
+  "pricing": "For 720 p your video request would cost **$0.10** along with a **$0.05** for every video second. For 1080 p each request will cost **$0.30** along with **$0.10** for every video second.",
+  "page": "https://fal.ai/models/fal-ai/vidu/q2/image-to-video/pro",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7466
+ },
+ "pixverse/v6/max/image-to-video": {
+  "pricing": "Billing is calculated per second of video generated. For **360p**, your request will cost **$0.054** per second without audio and **$0.081** with audio; for **540p**, **$0.081** without audio and **$0.099** with audio; for **720p**, **$0.099** without audio and **$0.135** with audio; and for **1080p**, **$0.198** without audio and **$0.252** with audio. Multi-clip generation has no additional surcharge. An **8-second 1080p** video with audio costs **$2.016**.",
+  "page": "https://fal.ai/models/pixverse/v6/max/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8863
+ },
+ "minimax/h3-max/image-to-video/loop": {
+  "pricing": "Video costs **$0.0325** per second at **480p**, **$0.052** per second at **768p**, and **$0.104** per second at **1080p**. Note: these are promotional rates, **35%** off for a limited time. The discount ends **October 31**, after which **480p** is **$0.05**/second, **768p** is **$0.08**/second, and **1080p** is **$0.16**/second.",
+  "page": "https://fal.ai/models/minimax/h3-max/image-to-video/loop",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8173
+ },
+ "blackforestlabs/flux-3/keyframes-to-video/draft": {
+  "pricing": "Your request will be charged at **$0.06** per second of generated draft video (720p).",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/keyframes-to-video/draft",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8603
+ },
+ "fal-ai/pixverse/v5/transition": {
+  "pricing": "For 5s video your request will cost **$0.15** for 360p and 540p, **$0.20** for 720p and **$0.40** for 1080p. For **$1** you can generate **6** clips at 360p/540p, **5** at 720p or **2** at 1080p.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5/transition",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9351
+ },
+ "fal-ai/pixverse/v5.6/image-to-video": {
+  "pricing": "Video costs **$0.156** for **360p** and **540p**, **$0.20** for **720p** and **$0.333** for **1080p** for a **5-second** video without audio. **8-second** videos cost **$0.311**, **$0.40** and **$0.667**. **10-second** videos cost **$0.342** and **$0.44**, and **1080p** supports up to 8 seconds. Audio adds **$0.20**. A **5-second** video at **360p** costs **$0.156**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5.6/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8696
+ },
+ "fal-ai/vidu/q2/image-to-video/turbo": {
+  "pricing": "For 720 p each video second will cost **$0.05**. For 1080 p each request will cost **$0.20** along with **$0.05** for every video second.",
+  "page": "https://fal.ai/models/fal-ai/vidu/q2/image-to-video/turbo",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 7438
+ },
+ "fal-ai/pixverse/v5.5/transition": {
+  "pricing": "Video costs **$0.20** for **360p** and **540p**, **$0.267** for **720p** and **$0.533** for **1080p** for a **5-second** video without audio. **8-second** videos cost **$0.40**, **$0.533** and **$1.067**. **10-second** videos cost **$0.44** and **$0.587**, and **1080p** supports up to 8 seconds. Audio adds **$0.044**. A **5-second** video at **360p** costs **$0.20**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5.5/transition",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9882
+ },
+ "blackforestlabs/flux-3/first-last-frame-to-video/draft": {
+  "pricing": "Your request will be charged at **$0.06** per second of generated draft video (720p).",
+  "page": "https://fal.ai/models/blackforestlabs/flux-3/first-last-frame-to-video/draft",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 8329
+ },
+ "fal-ai/ovi/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/ovi/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9421
+ },
+ "fal-ai/longcat-video/image-to-video/720p": {
+  "pricing": "Your request will cost **$0.04** per **generated second** of video. Generated seconds are calculated at **30 frames per second.**",
+  "page": "https://fal.ai/models/fal-ai/longcat-video/image-to-video/720p",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 12859
+ },
+ "fal-ai/kandinsky6-pro/image-to-video": {
+  "pricing": "A **5-second 480p** video costs **$1.40** at the default **50 steps**. **20 steps cost $0.58**, **8 steps cost $0.25**, and each step adds about **$0.027**. Upscaling (16:9) adds **$0.14** for **2\u00d7**, **$0.18** for **1080p** and **$0.58** for **4\u00d7**, so at 50 steps these cost **$1.54**, **$1.58** and **$1.98** (square output at 4\u00d7: **$1.97**). For example, 8 steps with 4\u00d7 upscaling costs about **$0.82**.",
+  "page": "https://fal.ai/models/fal-ai/kandinsky6-pro/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8778
+ },
+ "fal-ai/pixverse/v5.6/transition": {
+  "pricing": "Video costs **$0.156** for **360p** and **540p**, **$0.20** for **720p** and **$0.333** for **1080p** for a **5-second** video without audio. **8-second** videos cost **$0.311**, **$0.40** and **$0.667**. **10-second** videos cost **$0.342** and **$0.44**, and **1080p** supports up to 8 seconds. Audio adds **$0.20**. A **5-second** video at **360p** costs **$0.156**",
+  "page": "https://fal.ai/models/fal-ai/pixverse/v5.6/transition",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 9945
+ },
+ "fal-ai/longcat-video/image-to-video/480p": {
+  "pricing": "Your request will cost **$0.025** per **generated second** of video. Generated seconds are calculated at **15 frames per second.**",
+  "page": "https://fal.ai/models/fal-ai/longcat-video/image-to-video/480p",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 12646
+ },
+ "fal-ai/ltx-2.3-quality/ingredient": {
+  "pricing": "Your request will cost **$0.0024075** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.270.**",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-quality/ingredient",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10210
+ },
+ "fal-ai/creatify/aurora": {
+  "pricing": "Your request will cost **$0.07** per video second for **480p**, **$0.14** per video second for **720p** generation. Video seconds will be **rounded upwards**, meaning that a generation with an output video of 9.4 seconds will be billed as a 10 second video.",
+  "page": "https://fal.ai/models/fal-ai/creatify/aurora",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7721
+ },
+ "fal-ai/decart/lucy-5b/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/decart/lucy-5b/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 0
+ },
+ "fal-ai/wan/v2.2-a14b/image-to-video/turbo": {
+  "pricing": "Your request will cost **$0.10** per **video** for **720p**, **$0.075** per **video** for **580p**, **$0.05** per **video** for **480p**.",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video/turbo",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 10348
+ },
+ "fal-ai/wan/v2.2-5b/image-to-video": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.2-5b/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 12324
+ },
+ "fal-ai/wan/v2.2-a14b/image-to-video": {
+  "pricing": "Your request will cost **$0.08** per **video second** for **720p**, **$0.06** per **video second** for **580p**, **$0.04** per **video second** for **480p**. Video seconds are calculated at 16 frames per second.",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 13135
+ },
+ "elevenlabs/tts/eleven-v4": {
+  "pricing": "",
+  "page": "https://fal.ai/models/elevenlabs/tts/eleven-v4",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7647
+ },
+ "google/gemini-3.8-flash-tts": {
+  "pricing": "Billing is based on Google's token counts: **$0.59** per 1M input text tokens and **$10.59** per 1M output audio tokens. Audio is about 25 tokens per second, so a minute of audio output costs about **$0.0159**. From January 1, 2027 at 00:00 UTC, the rates are **$1.18** and **$21.18** per 1M tokens.",
+  "page": "https://fal.ai/models/google/gemini-3.8-flash-tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6444
+ },
+ "fal-ai/minimax/speech-2.8-hd": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-2.8-hd",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7228
+ },
+ "fal-ai/minimax/speech-02-hd": {
+  "pricing": "Your request will cost **$0.1** per 1000 characters.",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-02-hd",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6475
+ },
+ "fal-ai/elevenlabs/tts/turbo-v2.5": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/tts/turbo-v2.5",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8309
+ },
+ "elevenlabs/tts/eleven-v4-turbo": {
+  "pricing": "",
+  "page": "https://fal.ai/models/elevenlabs/tts/eleven-v4-turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7721
+ },
+ "fal-ai/minimax/voice-clone": {
+  "pricing": "Each voice clone request will cost **$1.5**, with preview inputs costing **$0.3** per 1000 characters.",
+  "page": "https://fal.ai/models/fal-ai/minimax/voice-clone",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7183
+ },
+ "fal-ai/qwen-3-tts/text-to-speech/1.7b": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-3-tts/text-to-speech/1.7b",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10030
+ },
+ "fal-ai/qwen-3-tts/voice-design/1.7b": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-3-tts/voice-design/1.7b",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8298
+ },
+ "heygen/heygen-voice": {
+  "pricing": "Speech costs **$0.03** per **1,000 characters** of input text.",
+  "page": "https://fal.ai/models/heygen/heygen-voice",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6414
+ },
+ "fal-ai/chatterbox/text-to-speech": {
+  "pricing": "Your request will cost **$0.025** per 1000 characters.",
+  "page": "https://fal.ai/models/fal-ai/chatterbox/text-to-speech",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6780
+ },
+ "fal-ai/chatterbox/text-to-speech/multilingual": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/multilingual",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7711
+ },
+ "fal-ai/minimax/speech-2.8-turbo": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-2.8-turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7266
+ },
+ "fal-ai/minimax/speech-2.6-hd": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-2.6-hd",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7172
+ },
+ "fal-ai/inworld-tts": {
+  "pricing": "Your request will cost **$0.01** per 1,000 characters.",
+  "page": "https://fal.ai/models/fal-ai/inworld-tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7255
+ },
+ "microsoft/mai-voice-2.1/text-to-speech": {
+  "pricing": "Your request will cost **$0.022** per 1,000 characters.",
+  "page": "https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8487
+ },
+ "xai/tts/v1": {
+  "pricing": "Your request will cost **$0.015** per **1000 characters**.",
+  "page": "https://fal.ai/models/xai/tts/v1",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6400
+ },
+ "fal-ai/zonos2": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/zonos2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7174
+ },
+ "resemble-ai/chatterboxhd/text-to-speech": {
+  "pricing": "Your request will cost **$0.04** per 1000 characters.",
+  "page": "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8953
+ },
+ "fal-ai/minimax/voice-design": {
+  "pricing": "Designing a voice will cost **$3** per created voice, with **$0.03** per **1,000** preview characters",
+  "page": "https://fal.ai/models/fal-ai/minimax/voice-design",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7370
+ },
+ "fal-ai/index-tts-2/text-to-speech": {
+  "pricing": "Your request will cost **$0.002** per second of generated audio.",
+  "page": "https://fal.ai/models/fal-ai/index-tts-2/text-to-speech",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7123
+ },
+ "google/gemini-3.8-flash-lite-tts": {
+  "pricing": "",
+  "page": "https://fal.ai/models/google/gemini-3.8-flash-lite-tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6224
+ },
+ "heygen/heygen-voice/turbo": {
+  "pricing": "Speech costs **$0.004** per **1,000 characters** of input text.",
+  "page": "https://fal.ai/models/heygen/heygen-voice/turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6497
+ },
+ "alibaba/qwen-audio-3.1-tts/plus": {
+  "pricing": "Usage is billed at **$0.03** per 1,000 input characters. Each Chinese character (including Japanese kanji) counts as 2 characters, and spaces at the start and end aren't billed. The instruction text is not billed.",
+  "page": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/plus",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7398
+ },
+ "fal-ai/minimax/speech-02-turbo": {
+  "pricing": "Your request will cost **$0.06** per 1,000 characters.",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-02-turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6520
+ },
+ "fal-ai/bytedance/seed-speech/tts/v2": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/bytedance/seed-speech/tts/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8224
+ },
+ "microsoft/mai-voice-2.1/flash/text-to-speech": {
+  "pricing": "Your request will cost **$0.015** per 1,000 characters.",
+  "page": "https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8558
+ },
+ "alibaba/qwen-audio-3.1-tts/flash": {
+  "pricing": "Usage is billed at $0.23 per million input tokens plus $1.87 per million output tokens.",
+  "page": "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10144
+ },
+ "fal-ai/vibevoice/7b": {
+  "pricing": "Billing is calculated at **$0.04 per minute of generated speech**, with duration rounded to the nearest **15 seconds**. For example, **5 minutes cost $0.20**.",
+  "page": "https://fal.ai/models/fal-ai/vibevoice/7b",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7571
+ },
+ "alibaba/qwen-audio-3-tts": {
+  "pricing": "",
+  "page": "https://fal.ai/models/alibaba/qwen-audio-3-tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6669
+ },
+ "fal-ai/minimax/speech-2.6-turbo": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/speech-2.6-turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7248
+ },
+ "fal-ai/kling-video/v1/tts": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/kling-video/v1/tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6448
+ },
+ "fal-ai/orpheus-tts": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/orpheus-tts",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6001
+ },
+ "fal-ai/qwen-3-tts/text-to-speech/0.6b": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/qwen-3-tts/text-to-speech/0.6b",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9114
+ },
+ "fal-ai/minimax/preview/speech-2.5-hd": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/preview/speech-2.5-hd",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6557
+ },
+ "fal-ai/vibevoice": {
+  "pricing": "Billing is calculated at **$0.04 per minute of generated speech**, with duration rounded to the nearest **15 seconds**. For example, **5 minutes cost $0.20**.",
+  "page": "https://fal.ai/models/fal-ai/vibevoice",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7543
+ },
+ "fal-ai/minimax/preview/speech-2.5-turbo": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/minimax/preview/speech-2.5-turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6604
+ },
+ "kotoba-technologies/kotoba-tts/v2/tts/ws": {
+  "pricing": "Billing is per 1,000 UTF-8 bytes of input text. See the model page for the current rate. **Tags**: commercial-use, text-to-speech, japanese, streaming",
+  "page": "https://fal.ai/models/kotoba-technologies/kotoba-tts/v2/tts/ws",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9426
+ },
+ "fal-ai/vibevoice/0.5b": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/vibevoice/0.5b",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6073
+ },
+ "async/tts-pro/v1.0": {
+  "pricing": "You are going to be billed by the length of the input text, at a flat rate of **$0.01** per **1,000** characters.",
+  "page": "https://fal.ai/models/async/tts-pro/v1.0",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5527
+ },
+ "fal-ai/elevenlabs/speech-to-text/scribe-v2": {
+  "pricing": "Your request will cost **$0.008** per minute of input audio. If keyterm is used, your request will cost 30% more.",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/speech-to-text/scribe-v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9579
+ },
+ "fal-ai/wizper": {
+  "pricing": "This model uses GPU-based pricing on **GPU-A100** machines.",
+  "page": "https://fal.ai/models/fal-ai/wizper",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7894
+ },
+ "fal-ai/elevenlabs/speech-to-text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/speech-to-text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5996
+ },
+ "fal-ai/elevenlabs/forced-alignment": {
+  "pricing": "Your request will cost **$0.22** per hour of audio input. It will be rounded **upwards** to the nearest hour.",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/forced-alignment",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6191
+ },
+ "microsoft/mai-transcribe-2/speech-to-text": {
+  "pricing": "Your request will cost **$0.10** per hour of input audio, billed per second.",
+  "page": "https://fal.ai/models/microsoft/mai-transcribe-2/speech-to-text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7766
+ },
+ "kotoba-technologies/kotoba-stt/v1/speech-to-text": {
+  "pricing": "Kotoba STT: **$0.25** per hour of input audio",
+  "page": "https://fal.ai/models/kotoba-technologies/kotoba-stt/v1/speech-to-text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 13053
+ },
+ "fal-ai/cohere-transcribe": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/cohere-transcribe",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5926
+ },
+ "microsoft/mai-transcribe-2-streaming/realtime": {
+  "pricing": "Your request will cost **$0.00015** per second of session time.",
+  "page": "https://fal.ai/models/microsoft/mai-transcribe-2-streaming/realtime",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 3575
+ },
+ "microsoft/mai-transcribe-2-streaming/speech-to-text": {
+  "pricing": "Your request will cost **$0.54** per hour of input audio, billed per second.",
+  "page": "https://fal.ai/models/microsoft/mai-transcribe-2-streaming/speech-to-text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6203
+ },
+ "fal-ai/speech-to-text": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/speech-to-text",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5377
+ },
+ "fal-ai/speech-to-text/turbo": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/speech-to-text/turbo",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5425
+ },
+ "fal-ai/speech-to-text/stream": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/speech-to-text/stream",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 4125
+ },
+ "kotoba-technologies/kotoba-streaming-stt/v1/realtime": {
+  "pricing": "Billing is per second of input audio. See the model page for the current rate. **Tags**: commercial-use, speech-to-text, japanese, realtime, streaming",
+  "page": "https://fal.ai/models/kotoba-technologies/kotoba-streaming-stt/v1/realtime",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 14817
+ },
+ "fal-ai/speech-to-text/turbo/stream": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/speech-to-text/turbo/stream",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 4185
+ },
+ "fal-ai/sync-lipsync/v3": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync/v3",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6283
+ },
+ "fal-ai/bytedance-upscaler/upscale/video": {
+  "pricing": "Upscaling to 1080p costs **$0.0072**/s, 2K costs **$0.0144**/s, 4K costs **$0.0288**/s, 6K costs **$0.0574**/s, and 8K costs **$0.1148**/s at a 30fps rate. Processing at 30-60fps (excluding 30fps, including 60fps) doubles the cost for any resolution. Processing over 60fps further doubles it (i.e 4x of 30fps rate). Processing in `pro` mode makes the price 10 times of the normal price (**$0.072**/s, **$0.144**/s, **$0.288**/s for 1080p,2K, 4K at 30fps respectively).",
+  "page": "https://fal.ai/models/fal-ai/bytedance-upscaler/upscale/video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9092
+ },
+ "topaz/upscale/video/precision": {
+  "pricing": "Your request will cost **$0.10** per 10 seconds of output at 720p, **$0.20** at 1080p, and **$0.50** at 4K with the precision models (Proteus, Artemis, Iris, Dione, Theia, Gaia HQ/CG, and Rhea). Proteus Natural (2x only) costs the same. Gaia 2 (2x, animation) costs **$0.10** at 720p or 1080p and **$0.30** at 4K. A 1-minute upscale with the standard precision models costs **$0.40** at 720p, **$0.80** at 1080p, and **$2.90** at 4K. Non-integer factors are billed at the next upscale step (1x up to 1.2, 2x up to 2.4, 4x above). These examples assume 30 fps; the final cost depends on source size, upscale factor, duration and frame rate.",
+  "page": "https://fal.ai/models/topaz/upscale/video/precision",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 9033
+ },
+ "fal-ai/sync-lipsync/v2": {
+  "pricing": "Your request will cost **$3** per minute of video.",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6449
+ },
+ "fal-ai/sync-lipsync/v2/pro": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync/v2/pro",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6456
+ },
+ "fal-ai/seedvr/upscale/video": {
+  "pricing": "Your request will cost **$0.001** per megapixel of video data (width \u00d7 height \u00d7 frames). For example, if your upscaled video is 1920\u00d71080 with 121 frames, the total cost will be **$0.25**.",
+  "page": "https://fal.ai/models/fal-ai/seedvr/upscale/video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7646
+ },
+ "topaz/upscale/video/generative": {
+  "pricing": "Pricing uses the selected model, output resolution, frame rate, and duration. At 30 fps, 10 seconds costs **$1.20** up to 1080p or **$2.60** at 4K with Starlight 2.7 (default), Starlight Precise 2.6, Starlight Fast 3, HQ, Mini, or Sharp; Starlight Fast 2 costs **$0.60** up to 1080p or **$1.30** at 4K. At 60 fps, the same 10-second examples cost **$2.40**/**$5.10**, or **$1.20**/**$2.60** for Fast 2. Starlight 2.7 and Fast 3 need at least 10 frames.",
+  "page": "https://fal.ai/models/topaz/upscale/video/generative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 8592
+ },
+ "veed/lipsync": {
+  "pricing": "",
+  "page": "https://fal.ai/models/veed/lipsync",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5341
+ },
+ "fal-ai/pixverse/lipsync": {
+  "pricing": "For every second of output videos your request will cost **$0.04**. If audio is not provided for every 100 characters your request will cost **$0.24**.",
+  "page": "https://fal.ai/models/fal-ai/pixverse/lipsync",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6579
+ },
+ "veed/lipsync/v2": {
+  "pricing": "Your request will cost **$0.07** for every second of output video.",
+  "page": "https://fal.ai/models/veed/lipsync/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5402
+ },
+ "fal-ai/heygen/v3/lipsync/precision": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/heygen/v3/lipsync/precision",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6865
+ },
+ "blackforestlabs/flux-video-upscale": {
+  "pricing": "Billing is calculated per second of output video, by resolution and mode. In precise mode, **1080p** costs **$0.084** per second, **2K** costs **$0.15** per second, and **4K** costs **$0.33** per second. Creative mode costs more at each tier: **$0.12**, **$0.21**, and **$0.474** per second respectively. A **10-second** **1080p** clip runs **$0.84** in precise mode or **$1.20** in creative mode. You are charged for the delivered output only.",
+  "page": "https://fal.ai/models/blackforestlabs/flux-video-upscale",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6651
+ },
+ "fal-ai/sync-lipsync": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6138
+ },
+ "topaz/interpolate/video": {
+  "pricing": "For a 10-second 30\u219260 fps job, Apollo or Chronos costs **$0.20** at 1080p or **$0.60** at 4K; Aion costs **$0.40** or **$1.50**. Slow motion bills the input frames: with Slowdown Factor 4, the same 1080p job costs **$0.60** with Apollo, **$0.90** with Chronos, or **$2.90** with Aion.",
+  "page": "https://fal.ai/models/topaz/interpolate/video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6949
+ },
+ "descript/lipsync/v2.5": {
+  "pricing": "Your request costs **$0.08 per second of output video**. For example, **30 seconds** of output costs **$2.40**.",
+  "page": "https://fal.ai/models/descript/lipsync/v2.5",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7893
+ },
+ "topaz/upscale/video/creative": {
+  "pricing": "Pricing uses the output resolution, frame rate, and duration. With Astra 2 at 30 fps, 10 seconds costs **$3.00** up to 1080p or **$5.00** at 4K. At 60 fps, the same job costs **$6.00** or **$10.00**.",
+  "page": "https://fal.ai/models/topaz/upscale/video/creative",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7463
+ },
+ "fal-ai/heygen/v3/lipsync/speed": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/heygen/v3/lipsync/speed",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6800
+ },
+ "fal-ai/sync-lipsync/react-1": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/sync-lipsync/react-1",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7614
+ },
+ "google/gemini-omni-flash/v1.2/upscale": {
+  "pricing": "Billing is calculated per second of upscaled output video, based on the source and target resolution. Upscaling **360p to 720p** or **720p to 1080p** costs about **$0.041** per second; **360p to 1080p** costs **$0.0819** per second; and **720p or 1080p to 4K** costs **$0.1638** per second. The target resolution must be higher than the source. Upscaling a **10-second 720p** clip to **1080p** costs about **$0.41**, or about **$1.64** to **4K**.",
+  "page": "https://fal.ai/models/google/gemini-omni-flash/v1.2/upscale",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6094
+ },
+ "fal-ai/video-upscaler": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/video-upscaler",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5639
+ },
+ "sonilo/v1.1/video-to-video-sound-effects": {
+  "pricing": "Your request will cost **$0.009** per second of output and per sample.",
+  "page": "https://fal.ai/models/sonilo/v1.1/video-to-video-sound-effects",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7204
+ },
+ "lightricks/ltx-2.5/upscale": {
+  "pricing": "Billing is calculated per second of input video, based on the output resolution: **$0.08** at **1080p**, **$0.30** at **4K**, and **$1.20** at **8K**. A **5-second** input costs **$0.40**, **$1.50**, or **$6.00**, respectively.",
+  "page": "https://fal.ai/models/lightricks/ltx-2.5/upscale",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5740
+ },
+ "clarityai/crystal-video-upscaler": {
+  "pricing": "Pricing is **$0.10 per megapixel per second**. The total cost is multiplied based on the video\u2019s frame rate (FPS), using **30-FPS increments**: - Up to **30 FPS** \u2192 **1\u00d7 multiplier** - Up to **60 FPS** \u2192 **2\u00d7 multiplier** - Up to **90 FPS** \u2192 **3\u00d7 multiplier** For instance, a video upscaled to a resolution of 2440 \u00d7 1440, with a frame rate of 30 FPS and a duration of 4 seconds, is priced as follows: about 3.5 (megapixels; exactly 3.5136) \u00d7 4 (seconds) \u00d7 1 (FPS multiplier for 0\u201330 FPS) \u00d7 **$0.10** = about **$1.40** (exactly **$1.40544**)",
+  "page": "https://fal.ai/models/clarityai/crystal-video-upscaler",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6780
+ },
+ "fal-ai/pixverse/sound-effects": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/pixverse/sound-effects",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5918
+ },
+ "cassetteai/video-sound-effects-generator": {
+  "pricing": "",
+  "page": "https://fal.ai/models/cassetteai/video-sound-effects-generator",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5502
+ },
+ "lightricks/ltx-2.5/audio-to-video/pro": {
+  "pricing": "Billing is calculated at **$0.17 per second of input audio at 1080p**. Native audio is included. For example, **10 seconds of input audio cost $1.70**.",
+  "page": "https://fal.ai/models/lightricks/ltx-2.5/audio-to-video/pro",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7015
+ },
+ "fal-ai/elevenlabs/dubbing": {
+  "pricing": "Your request will cost **$0.6** per minute. The calculation will be based on the **closest minute after rounding upwards**.",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/dubbing",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6980
+ },
+ "fal-ai/ltx-2.3-22b/distilled/audio-to-video": {
+  "pricing": "Your request will cost **$0.001205** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.1344**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 12437
+ },
+ "fal-ai/ltx-2.3/audio-to-video": {
+  "pricing": "Your request will cost **$0.10 per second.**",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3/audio-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6979
+ },
+ "lightricks/ltx-2.5/audio-to-video/fast": {
+  "pricing": "Billing is calculated at **$0.13 per second of input audio at 1080p**. Native audio is included. For example, **10 seconds of input audio cost $1.30**.",
+  "page": "https://fal.ai/models/lightricks/ltx-2.5/audio-to-video/fast",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7041
+ },
+ "pixverse/music-video/vibemv": {
+  "pricing": "For 720p, your request will cost **$0.06** per second; for 1080p, **$0.09** per second. Audio is billed in whole seconds, rounded up, with a 10-second minimum and a 6-minute maximum.",
+  "page": "https://fal.ai/models/pixverse/music-video/vibemv",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7450
+ },
+ "fal-ai/ltx-2.3-quality/audio-to-video": {
+  "pricing": "Your request will cost **$0.0024075** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.270**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-quality/audio-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 11247
+ },
+ "fal-ai/ltx-2.3-22b/audio-to-video": {
+  "pricing": "Your request will cost **$0.001605** per megapixel of generated video data (width \u00d7 height \u00d7 frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 \u00d7 720, your total generated video is \u2248112 MP, and your request will cost **$0.179**.",
+  "page": "https://fal.ai/models/fal-ai/ltx-2.3-22b/audio-to-video",
+  "read": "2026-12-25",
+  "end_frame": true,
+  "len": 14998
+ },
+ "mureka/api/generate/lyrics-video": {
+  "pricing": "Billing is calculated per generated video. Your request will cost **$0.10** per lyrics video. For **$1** you can generate **10 videos**.",
+  "page": "https://fal.ai/models/mureka/api/generate/lyrics-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 7229
+ },
+ "fal-ai/wan/v2.2-14b/speech-to-video": {
+  "pricing": "Your request will cost **$0.20** per **video second** for **720p**, **$0.15** per **video second** for **580p**, **$0.10** per **video second** for **480p**. Video seconds are calculated at 16 frames per second.",
+  "page": "https://fal.ai/models/fal-ai/wan/v2.2-14b/speech-to-video",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 10554
+ },
+ "elevenlabs/sound-effects/v3": {
+  "pricing": "",
+  "page": "https://fal.ai/models/elevenlabs/sound-effects/v3",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6333
+ },
+ "fal-ai/elevenlabs/sound-effects/v2": {
+  "pricing": "",
+  "page": "https://fal.ai/models/fal-ai/elevenlabs/sound-effects/v2",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 6453
+ },
+ "sonilo/v1.1/text-to-sound-effects": {
+  "pricing": "Your request will cost **$0.0018** per second of output and per sample.",
+  "page": "https://fal.ai/models/sonilo/v1.1/text-to-sound-effects",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5639
+ },
+ "cassetteai/sound-effects-generator": {
+  "pricing": "",
+  "page": "https://fal.ai/models/cassetteai/sound-effects-generator",
+  "read": "2026-12-25",
+  "end_frame": false,
+  "len": 5044
+ }
+}

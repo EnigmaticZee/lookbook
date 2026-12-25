@@ -1,0 +1,24 @@
+{
+  "file": "mug_rich__sd15_1080__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The man seen from behind slowly lifts the mug toward his mouth, pauses, and lowers it again to the table. He never turns his head: only the back of his cap shows. Steam drifts softly. The lamp stays steady.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7e238/UQAlzKjNwe8HU3Q7vw1Vz_start_mug_rich.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "5",
+    "camera_fixed": true,
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "three/pictures/mug__rich__t2_fix.png"
+  },
+  "seed": 903667725,
+  "cost_usd_est": 0.2916,
+  "date": "2026-12-25T15:46:58",
+  "seconds": 13.3,
+  "budget": "model-benchmark",
+  "note": "three-way motion mug_rich sd15_1080",
+  "request_id": "01a2aef4-c170-7032-a96f-4ea1c7c79edb"
+}

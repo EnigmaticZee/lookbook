@@ -1,0 +1,11 @@
+All pictures belong to a painted noir graphic-novel series. ref/house_quality.jpg shows frames of a finished episode: that is today's quality bar.
+House rules: no facial feature may ever be readable (eyes, nose, brows, profile line). Beard, jaw edge and a mouth in shadow are allowed. No readable text or letters. The red book's written pages must never be seen (page edges are fine).
+Layouts wanted: ref/layout_*.jpg (rough 3D sketches). People: ref/fox*.jpg (man in black overcoat), ref/tariq.jpg (older man).
+reach: high camera, coat man from behind reaches up to a green cloth bundle on a shelf. In motion: he takes it down and holds it.
+pass: older man seated left, coat man standing right holds out a dark red book. In motion: he hands it over, the older man takes it.
+tariq: older man at a table facing us, hand on mug, bundle on shelf. In motion: small quiet movement only.
+foxstand: low camera, coat man stands at the table; at the left edge part of the red book held by one older hand. Exactly one man.
+unwrap: close on hands, coat man pulls the string of the bundle. In motion: string off, cloth opened, the red book inside is revealed and set down.
+street: coat man walks away from us on a wet street at night, lit windows with a bundle in each on the left, no falling rain.
+AT-fox: coat man standing says "Let him look. Allah told him to. What are you scared of?" with one small hand gesture. AT-tariq and BT-tariq: older man at the table says "My son stopped praying. He listens to you. Talk to him." with one small hand gesture. The "-mouth" sheets show the same clips, same letters, zoomed on the mouth, 14 frames.
+Second round. P2-*: same picture shots as before. M2-street, M2-tariq: same clips as before. M2-takedown: same as reach in motion, but his back should stay to us. T2-fox: coat man talking (some lines are longer), one small hand gesture.

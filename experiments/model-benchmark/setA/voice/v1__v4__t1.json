@@ -1,0 +1,19 @@
+{
+  "file": "v1__v4__t1.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/tts/eleven-v4",
+  "request": {
+    "text": "[flat, dry, quiet, close to the mic] Nothing, he says.",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0043,
+  "date": "2026-12-25T13:57:46",
+  "seconds": 3.5,
+  "budget": "model-benchmark",
+  "note": "benchmark voice v1 v4 take 1",
+  "request_id": "01a2ae90-eae4-74d2-815c-9dfc4b7658b0"
+}

@@ -1,0 +1,31 @@
+{
+  "file": "reach__nb3__t1.png",
+  "service": "fal.ai",
+  "model": "google/nano-banana-3/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man, the third is the kitchen. Picture: high camera near the ceiling looking down along a wooden wall shelf. the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers) stands below at the right, seen from behind and above, his face turned fully away from us, both arms stretched up toward a book wrapped in plain green cloth tied with thin string that lies on the highest shelf at the upper left. His two hands are just about to touch it. the same small old kitchen as in the reference, at night: teal walls, worn wooden cabinets, one warm hanging lamp. The green bundle and his hands catch the warm lamplight and are the brightest things in the picture. Exactly one man, exactly two hands with five fingers each. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df8c/0J1p4JRD5pCFv9OELaD_k_lay_reach.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/VTuZykUDXUnufLfdwS1br_foxback.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/dX65WZkdJPQivEvnubWqB_kitchen.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_reach",
+      "foxback",
+      "kitchen"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.07,
+  "date": "2026-12-25T13:53:07",
+  "seconds": 25.5,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture reach nb3 take 1",
+  "request_id": "01a2ae8c-5581-7812-9281-7c1779ed1d1b"
+}

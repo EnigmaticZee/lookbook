@@ -1,0 +1,23 @@
+{
+  "file": "annex_mug__kling3__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. The man seen from behind sits at the table, slowly lifts the mug, stops halfway, and sets it back down. Steam drifts from the kettle; the lamp light shifts very slightly. He never turns around. Static camera, very slow push in.",
+    "start_image_url": "https://v3b.fal.media/files/b/0ab7e261/ojtO01pujXjtjhm5uTfyc_start_annex_mug.jpg",
+    "duration": "5",
+    "generate_audio": false,
+    "negative_prompt": "morphing, warped face, extra fingers, extra hands, extra people, text, letters, captions, rain streaks indoors, smile",
+    "cfg_scale": 0.5
+  },
+  "local_inputs": {
+    "start": "mug__annex__t1_fix"
+  },
+  "seed": null,
+  "cost_usd_est": 0.42,
+  "date": "2026-12-25T15:54:42",
+  "seconds": 69.0,
+  "budget": "model-benchmark",
+  "note": "three-way Annex motion mug kling3",
+  "request_id": "01a2aefa-fcab-79f2-9923-de67a325ffb4"
+}

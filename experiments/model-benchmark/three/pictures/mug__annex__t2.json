@@ -1,0 +1,20 @@
+{
+  "file": "mug__annex__t2.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue night shadows, warm sodium-amber lamplight, wet glistening surfaces with glowing reflections, cinematic composition, rich detail, present day, a small, old, lived-in family kitchen at night, crowded with real things: worn amber wooden cabinets, copper pans, spice jars, an enamel kettle on the stove, folded dishcloths, oranges in a bowl, a dark window over the sink with cold teal night outside, a hanging lamp pouring warm light on a scratched wooden table. a tired heavy-shouldered man in his sixties in a knitted dark cap and a worn dark wool cardigan over a light collared shirt, short white and grey beard sits at the table in the foreground, seen from directly behind, one hand around a mug on the table, facing an empty chair across from him. We see only the back of his cap and his shoulders, no part of his face. Exactly one person, two hands at most. Completely clear air: no painted rain streaks. vertical 9:16 frame, full-bleed artwork edge to edge, no text, no letters, no numbers, no signs, no logos, no watermark, no border, no panel frame, no speech bubbles",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:52:18",
+  "seconds": 26.1,
+  "budget": "model-benchmark",
+  "note": "three-way picture the Annex way mug take 2",
+  "request_id": "01a2aef9-7075-7963-8bb3-52ec8bd74921"
+}

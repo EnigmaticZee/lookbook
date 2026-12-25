@@ -1,0 +1,2132 @@
+{
+ "01a2ae93-ae13-7702-a971-2172e9a6175e": {
+  "name": "reach__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae93-ae1f-7911-b09d-7c3649670a88": {
+  "name": "pass__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae93-adfc-7bc1-9a19-c96ed61ddb85": {
+  "name": "pass__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae93-ae1c-7693-a2aa-e9e86e06f1c1": {
+  "name": "pass__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae93-ae17-7b12-9477-743148ab9d32": {
+  "name": "reach__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0638",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae93-ae1f-7780-9ec6-4f450cd739ba": {
+  "name": "pass__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0638",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae93-ae1a-7312-a1b0-3c44aed80e80": {
+  "name": "reach__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae93-add1-77d2-8270-667d6cc08280": {
+  "name": "reach__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae93-ae0a-72c0-9dc6-9d102fa86455": {
+  "name": "reach__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae93-adf0-7043-b957-2e16b14c13ca": {
+  "name": "pass__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae95-274a-7632-914b-c619766a80e8": {
+  "name": "tariq__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0514",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae93-ae1c-77e2-a650-bb706f6b7bcd": {
+  "name": "pass__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c9b-7090-96f1-7c9843a40238": {
+  "name": "rich_pass__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae95-274c-74e3-8ba9-889f43b716f9": {
+  "name": "tariq__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae95-274c-7431-a3b7-15e51c907dcd": {
+  "name": "tariq__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae93-ae1e-7e62-8b2f-8bb4469843b1": {
+  "name": "reach__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c46-72a2-87d7-3c3554b66de2": {
+  "name": "rich_reach__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2b5f-75c3-aa93-4ebe8ddf8ab2": {
+  "name": "rich_reach__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c7a-71e1-8216-87b65330e42d": {
+  "name": "rich_pass__sd15_1080__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "16.0",
+  "est": 0.2916,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c16-7820-9202-97d281b2c1e7": {
+  "name": "rich_reach__sd15_1080__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "16.0",
+  "est": 0.2916,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c4a-7fd0-94aa-ca98110faafb": {
+  "name": "rich_reach__h3turbo_1080__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "16.0",
+  "est": 0.456,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2d2a-70f3-9ad9-7479d9209913": {
+  "name": "rich_pass__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2c7e-7322-b1a1-bda39c7dc381": {
+  "name": "rich_pass__h3turbo_1080__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "16.0",
+  "est": 0.456,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2e8f-7ea0-b89b-09e902191584": {
+  "name": "rich_pass__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2ae3-7953-982a-ef1a0fe18f76": {
+  "name": "rich_reach__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7c23-7ea0-8ef5-5c191ada5dc2": {
+  "name": "unwrap__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae96-47ee-7063-a44e-8f40ee5ca2b7": {
+  "name": "rich_tariq__h3turbo_1080__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "19.200000000000003",
+  "est": 0.536,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae96-4920-7a40-b1e1-d2cb309b34eb": {
+  "name": "rich_tariq__heygen__t1",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "6",
+  "est": 0.2999,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5586-7950-85f4-71e8cd7eede3": {
+  "name": "reach__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae8e-a707-7ba1-a971-3396f291aea4": {
+  "name": "tariq__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.0952",
+  "est": 0.069,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-eea5-7063-99ed-97249ae299ec": {
+  "name": "foxstand__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5581-7dd3-8fb4-893a03c446e3": {
+  "name": "reach__nb2_1k__t1",
+  "model": "fal-ai/nano-banana-2/edit",
+  "units": "1.0",
+  "est": 0.08,
+  "unit_price": [
+   0.08,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7772-73c3-a54d-4e2ef50ee55d": {
+  "name": "reach__muse2__t2",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-bcd4-7b53-9c94-628060754b0c": {
+  "name": "tariq__seedream55__t1",
+  "model": "bytedance/seedream/v5.5/edit",
+  "units": "2.55",
+  "est": 0.0765,
+  "unit_price": [
+   0.03,
+   "units"
+  ]
+ },
+ "01a2ae8e-800c-7142-96d8-ffb07eb3c066": {
+  "name": "pass__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7e1a-7682-bf00-47c0101f52ea": {
+  "name": "tariq__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-7bdd-76d2-8949-31084b5b930b": {
+  "name": "street__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0511",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-d3f6-77b3-b2d4-efcf6498e4d3": {
+  "name": "foxstand__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae8c-5587-7af1-a086-14b28d545e30": {
+  "name": "reach__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0633",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7b82-7451-affe-f19caefbca7f": {
+  "name": "street__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae8e-c9e0-7291-b2b9-cde8b1712794": {
+  "name": "foxstand__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-7e50-72b0-92db-7ca0299d64b4": {
+  "name": "pass__seedream55__t1",
+  "model": "bytedance/seedream/v5.5/edit",
+  "units": "2.95",
+  "est": 0.0885,
+  "unit_price": [
+   0.03,
+   "units"
+  ]
+ },
+ "01a2ae8c-5639-7591-8839-7f263e0f0c05": {
+  "name": "reach__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7d2b-7321-a94f-84d9bd0dc58d": {
+  "name": "unwrap__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-558b-7b43-a9bf-01a0de3a9306": {
+  "name": "reach__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7e2f-7cb1-9f01-05901ff97793": {
+  "name": "pass__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7c66-76b1-a019-55b8421ab041": {
+  "name": "street__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7ed8-7590-a75f-7539dcea130e": {
+  "name": "pass__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-b2a6-7de0-b3d5-211938db2e13": {
+  "name": "tariq__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-56bc-7872-9a81-c6e0750b9785": {
+  "name": "reach__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-7df6-7540-983f-a53c0e3f772c": {
+  "name": "pass__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-f1c8-7590-a3c8-62a3577d6793": {
+  "name": "foxstand__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7fa9-7881-802b-e0999b4b7716": {
+  "name": "tariq__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.051",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7b75-7a61-908c-386b8f6602e1": {
+  "name": "unwrap__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0632",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-776f-74a0-8899-da193a81b03f": {
+  "name": "reach__flux31__t2",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-7ed9-77b2-9709-e4eb6e556dae": {
+  "name": "pass__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae8e-7d55-7053-8419-d6ecfb83ae9d": {
+  "name": "pass__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7f3f-75f1-b204-f3b904f72123": {
+  "name": "pass__nb3_1k__t1",
+  "model": "google/nano-banana-3/edit",
+  "units": "0.054024995",
+  "est": 0.055,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5581-7cd2-8955-39e5c69eee44": {
+  "name": "reach__nb3_1k__t1",
+  "model": "google/nano-banana-3/edit",
+  "units": "0.051423983",
+  "est": 0.05,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7769-7123-a237-31cc4f4b4482": {
+  "name": "reach__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-776b-7913-9e77-583b47420512": {
+  "name": "reach__kling4__t2",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-d5b4-7241-82dd-1a8a10f180a7": {
+  "name": "foxstand__gpt26__t1",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7769-7c30-b3c0-3cfdf69b60e0": {
+  "name": "reach__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0633",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-c0f4-7820-8301-c6786098db16": {
+  "name": "foxstand__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-55d5-7492-8544-6b8967d51a48": {
+  "name": "reach__seedream55__t1",
+  "model": "bytedance/seedream/v5.5/edit",
+  "units": "2.95",
+  "est": 0.0885,
+  "unit_price": [
+   0.03,
+   "units"
+  ]
+ },
+ "01a2ae8e-7bdd-7850-9b4c-a36362eb7c8f": {
+  "name": "street__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-7c1e-7ac1-8d4f-2d8774dd77fa": {
+  "name": "unwrap__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.1429",
+  "est": 0.072,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7cbe-7ff3-9e27-20b44083c71b": {
+  "name": "street__kling4__t1",
+  "model": "kling/v4/image-to-image",
+  "units": "1.0952",
+  "est": 0.069,
+  "unit_price": [
+   0.063,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5690-77a0-be63-76380f5ed9f8": {
+  "name": "reach__qwen3__t1",
+  "model": "alibaba/qwen-image-3/edit",
+  "units": "4.9",
+  "est": 0.075,
+  "unit_price": [
+   0.01,
+   "units"
+  ]
+ },
+ "01a2ae8e-7c41-75d0-9162-64a77f073f16": {
+  "name": "unwrap__flux31__t1",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "units": "2",
+  "est": 0.06,
+  "unit_price": [
+   0.0225,
+   "images"
+  ]
+ },
+ "01a2ae8e-faf6-7332-ba6c-0bd62d7a5ea9": {
+  "name": "foxstand__seedream55__t1",
+  "model": "bytedance/seedream/v5.5/edit",
+  "units": "2.95",
+  "est": 0.0885,
+  "unit_price": [
+   0.03,
+   "units"
+  ]
+ },
+ "01a2ae8e-7c62-7121-99dc-b54dd6bcd422": {
+  "name": "street__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-bd27-74e2-b3f7-7cda386470a0": {
+  "name": "tariq__nb3_1k__t1",
+  "model": "google/nano-banana-3/edit",
+  "units": "0.059148335",
+  "est": 0.055,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7c85-73b0-9b96-789367795de5": {
+  "name": "unwrap__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5581-7812-9281-7c1779ed1d1b": {
+  "name": "reach__nb3__t1",
+  "model": "google/nano-banana-3/edit",
+  "units": "0.084467238",
+  "est": 0.07,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8c-5655-7550-a50b-eea0ffbcf70b": {
+  "name": "reach__muse2__t1",
+  "model": "meta/muse-image-2/edit",
+  "units": "1",
+  "est": 0.01,
+  "unit_price": [
+   0.01,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-fc8e-7131-93e3-1f821da92b72": {
+  "name": "foxstand__nb3_1k__t1",
+  "model": "google/nano-banana-3/edit",
+  "units": "0.052544486",
+  "est": 0.055,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7f04-7902-a90f-16efb1f94490": {
+  "name": "tariq__nbpro__t1",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae8e-7ee5-7c00-91f3-fd07e3977842": {
+  "name": "tariq__flux31fast__t1",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae8e-7759-7290-8efd-aad89bd5146d": {
+  "name": "reach__flux31fast__t2",
+  "model": "blackforestlabs/flux-3.1/fast/edit-image",
+  "units": "2.666667",
+  "est": 0.04,
+  "unit_price": [
+   0.01125,
+   "images"
+  ]
+ },
+ "01a2ae95-fbeb-7341-b8be-e404929d7015": {
+  "name": "rain__sonilo__t1",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "units": "8",
+  "est": 0.0144,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-eda2-7431-b66c-045f7d47a730": {
+  "name": "unwrap__sonilo__t1",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "units": "4",
+  "est": 0.0072,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-d16b-7f43-995e-017ea72c793d": {
+  "name": "knock__sonilo__t1",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "units": "3",
+  "est": 0.0054,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-df27-7100-be45-493cbdf6434b": {
+  "name": "unwrap__v2__t1",
+  "model": "fal-ai/elevenlabs/sound-effects/v2",
+  "units": "4",
+  "est": 0.008,
+  "unit_price": [
+   0.002,
+   "by hand"
+  ]
+ },
+ "01a2ae95-df51-7283-84dc-be99f220b216": {
+  "name": "unwrap__v3__t1",
+  "model": "elevenlabs/sound-effects/v3",
+  "units": "4",
+  "est": 0.008,
+  "unit_price": [
+   0.002,
+   "seconds"
+  ]
+ },
+ "01a2ae95-f7a8-7342-85c7-702f1a349460": {
+  "name": "rain__v3__t1",
+  "model": "elevenlabs/sound-effects/v3",
+  "units": "8",
+  "est": 0.016,
+  "unit_price": [
+   0.002,
+   "seconds"
+  ]
+ },
+ "01a2ae95-edcd-7693-b7a2-9500a12bd8a2": {
+  "name": "rain__v2__t1",
+  "model": "fal-ai/elevenlabs/sound-effects/v2",
+  "units": "8",
+  "est": 0.016,
+  "unit_price": [
+   0.002,
+   "by hand"
+  ]
+ },
+ "01a2ae95-d16b-7272-ac6f-b4fcb17af2c6": {
+  "name": "knock__v2__t1",
+  "model": "fal-ai/elevenlabs/sound-effects/v2",
+  "units": "3",
+  "est": 0.006,
+  "unit_price": [
+   0.002,
+   "by hand"
+  ]
+ },
+ "01a2ae95-d18f-7c80-adcc-6a6b76f3ea6c": {
+  "name": "knock__v3__t1",
+  "model": "elevenlabs/sound-effects/v3",
+  "units": "3",
+  "est": 0.006,
+  "unit_price": [
+   0.002,
+   "seconds"
+  ]
+ },
+ "01a2ae95-2989-74d1-869b-ab7ee7781739": {
+  "name": "reach__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c256-76e2-b72a-e1916d43beaa": {
+  "name": "tariq__sd1fast__t1",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "units": "0.062634",
+  "est": 0.0648,
+  "unit_price": [
+   1,
+   "1m tokens"
+  ]
+ },
+ "01a2ae90-c354-7402-b6df-992bad21488f": {
+  "name": "reach__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ed1-72e0-a572-92022a33bac4": {
+  "name": "pass__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ecd-7d91-8767-498155e0b7d4": {
+  "name": "pass__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c35a-7083-91c5-788e4c1bedac": {
+  "name": "reach__groklite__t1",
+  "model": "xai/grok-imagine-video/v1.5/lite/image-to-video",
+  "units": "16.0",
+  "est": 0.17,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-298c-7c42-bf6b-ff549155a943": {
+  "name": "pass__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c351-7d21-ab27-de5a7ff63542": {
+  "name": "reach__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ecd-7e03-aeed-33729c8174c0": {
+  "name": "unwrap__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c356-7273-92d9-7af9d6012fc7": {
+  "name": "reach__veolite__t1",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "units": "3.5999999999999996",
+  "est": 0.18,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c319-7101-a4a9-87fa280eea56": {
+  "name": "reach__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4e8d-71e2-97b4-b1a33be16418": {
+  "name": "unwrap__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ec9-77d1-9d3c-3c04c69b848c": {
+  "name": "pass__veolite__t1",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "units": "3.5999999999999996",
+  "est": 0.18,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-298a-7ac1-9817-df41b52a0cc4": {
+  "name": "unwrap__sd15__t2",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-7616-7dc2-870d-556fe164ae2d": {
+  "name": "street__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c289-7dc2-b583-e0bf20eb12dd": {
+  "name": "tariq__h3turbo480__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "4.0",
+  "est": 0.1175,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ecd-79b0-9e24-b58408a44b84": {
+  "name": "street__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae95-297b-7240-94c8-34d0e10e0193": {
+  "name": "pass__mischief2__t2",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ed0-7e40-85c7-75627e2d4cce": {
+  "name": "pass__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c28d-7263-9493-6fce93bfe37a": {
+  "name": "tariq__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "6.4",
+  "est": 0.1037,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c246-7651-a4eb-9d372a5a039d": {
+  "name": "tariq__sd15_480__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "4.0",
+  "est": 0.0461,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ec4-7981-8bef-71eb077a2a45": {
+  "name": "unwrap__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c295-7631-a0d9-42edc0617ce0": {
+  "name": "tariq__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-298a-72a3-8f31-86ce6a896dec": {
+  "name": "reach__sd15__t2",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4e87-7cf0-aad8-e128a790b899": {
+  "name": "street__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4a7d-76b1-8ac6-fcd8537816fc": {
+  "name": "pass__omni__t1",
+  "model": "google/gemini-omni-flash/v1.2/image-to-video",
+  "units": "15.345244",
+  "est": 0.4195,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2988-7b60-81d1-aa4e6a10277a": {
+  "name": "unwrap__mischief2__t2",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4eb3-79f0-969d-8574181ac258": {
+  "name": "unwrap__veolite__t1",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "units": "3.5999999999999996",
+  "est": 0.18,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ea5-7a02-97a3-45db127ab64f": {
+  "name": "unwrap__kling3__t1",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "units": "3.0",
+  "est": 0.42,
+  "unit_price": [
+   0.14,
+   "by hand"
+  ]
+ },
+ "01a2ae95-296a-7410-89db-823c4c66afa0": {
+  "name": "pass__sd15__t2",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c296-7b72-b534-3b7bd35ad721": {
+  "name": "tariq__veolite__t1",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "units": "2.4",
+  "est": 0.12,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-4ed8-7fb1-b2f1-f7cc2463296a": {
+  "name": "pass__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-2950-76d0-9770-2657377aaa8c": {
+  "name": "reach__mischief2__t2",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae92-6a16-7200-9217-fa65625a4c20": {
+  "name": "street__veolite__t1",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "units": "3.5999999999999996",
+  "est": 0.18,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c317-7552-a7a6-34ca10a2cdf9": {
+  "name": "reach__omni__t1",
+  "model": "google/gemini-omni-flash/v1.2/image-to-video",
+  "units": "15.543652",
+  "est": 0.4195,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae95-298c-73c3-b908-5d09078a6f2f": {
+  "name": "unwrap__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c357-7730-9bc9-ddaae7a5d1ca": {
+  "name": "reach__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae92-763c-7543-acb8-ed2188a12cfc": {
+  "name": "street__mischief2__t1",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "units": "20.00000000",
+  "est": 0.1,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c25a-70f0-a3b9-c37008bb2adc": {
+  "name": "tariq__groklite__t1",
+  "model": "xai/grok-imagine-video/v1.5/lite/image-to-video",
+  "units": "10.0",
+  "est": 0.11,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae91-152d-7ab3-b3fc-7467ef611c53": {
+  "name": "t5__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.072",
+  "est": 0.0058,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-20cf-7c40-9e6a-4be97377e55c": {
+  "name": "t5__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.072",
+  "est": 0.0029,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-f8d5-7e20-b7c8-5c511a237355": {
+  "name": "v4__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.062",
+  "est": 0.005,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-eae4-74d2-815c-9dfc4b7658b0": {
+  "name": "v1__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.054",
+  "est": 0.0043,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-f933-7c33-a57f-e25434b3cf3a": {
+  "name": "v4__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.062",
+  "est": 0.0025,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-eb52-7462-aab0-652b629271dd": {
+  "name": "v1__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.054",
+  "est": 0.0022,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-d0cc-7e50-9623-edc16631f087": {
+  "name": "f5__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.185",
+  "est": 0.0148,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-c2c0-7532-bf08-a75d09204f2d": {
+  "name": "f6__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.088",
+  "est": 0.007,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-06ad-7ec2-8dad-3d2fa17f653d": {
+  "name": "t3__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.077",
+  "est": 0.0062,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-c2c0-7c02-bd72-4224796642b5": {
+  "name": "f6__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.088",
+  "est": 0.0035,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-d050-7412-b72e-280c13352a6e": {
+  "name": "f5__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.185",
+  "est": 0.0185,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae91-1456-7310-966b-beb9d9814e9d": {
+  "name": "t5__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.072",
+  "est": 0.0072,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae91-0650-7dd0-bad4-e794bda6e9c7": {
+  "name": "t3__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.077",
+  "est": 0.0077,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-dca6-7122-ac9a-774505850017": {
+  "name": "f5__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.185",
+  "est": 0.0074,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-f895-74e3-88d1-bacaaee4a694": {
+  "name": "v4__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.062",
+  "est": 0.0062,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-eaba-7ce3-bc8a-4ebf07360d3f": {
+  "name": "v1__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.054",
+  "est": 0.0054,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae91-076f-7da2-850f-272d7c172876": {
+  "name": "t3__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.077",
+  "est": 0.0031,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-078a-7422-9d1a-7cc4c6ae2e79": {
+  "name": "t3__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.077",
+  "est": 0.0031,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-c2c0-7f51-b271-b66cbb6a60ce": {
+  "name": "f6__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.088",
+  "est": 0.0088,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-eabb-7c81-885f-78ca098edeb5": {
+  "name": "v1__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.054",
+  "est": 0.0054,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae91-14a4-7251-bc1c-8868899db68a": {
+  "name": "t5__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.072",
+  "est": 0.0072,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-c2b5-7d83-8b82-cd28ffcac30f": {
+  "name": "f6__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.088",
+  "est": 0.0088,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-d0a1-7562-9912-56a30db06b3e": {
+  "name": "f5__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.185",
+  "est": 0.0185,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-f88e-7460-b43d-38c560584165": {
+  "name": "v4__v3__t1",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.062",
+  "est": 0.0062,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae91-06af-7631-af17-a93b481e8967": {
+  "name": "t3__v3__t2",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "units": "0.077",
+  "est": 0.0077,
+  "unit_price": [
+   0.1,
+   "by hand"
+  ]
+ },
+ "01a2ae90-dcd4-7b33-8807-c7336fab7356": {
+  "name": "f5__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.185",
+  "est": 0.0074,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-eb10-7dd0-b01f-0da09ab024e4": {
+  "name": "v1__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.054",
+  "est": 0.0043,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-06b8-7763-9adc-69dfd7b523eb": {
+  "name": "t3__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.077",
+  "est": 0.0062,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-d118-7cf3-9e05-f500ad3857a5": {
+  "name": "f5__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.185",
+  "est": 0.0148,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-c2c3-7d73-830a-2a971be9f108": {
+  "name": "f6__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.088",
+  "est": 0.0035,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-c2c2-71a2-beb0-30cb10fbc7ca": {
+  "name": "f6__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.088",
+  "est": 0.007,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae90-eb0f-79e1-932f-2c501d76fea8": {
+  "name": "v1__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.054",
+  "est": 0.0022,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-155e-7c43-b7c3-37b50f3ebdc8": {
+  "name": "t5__v4__t2",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.072",
+  "est": 0.0058,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae92-54f6-7ad3-b8c5-d2135dfc38fe": {
+  "name": "tariq__heygen__t1",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "6",
+  "est": 0.2999,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae90-f8bd-78c1-baff-15ad545aa148": {
+  "name": "v4__v4__t1",
+  "model": "elevenlabs/tts/eleven-v4",
+  "units": "0.062",
+  "est": 0.005,
+  "unit_price": [
+   0.08,
+   "1000 characters"
+  ]
+ },
+ "01a2ae91-20cf-7d02-ac7b-4c7c6c1be642": {
+  "name": "t5__v4turbo__t2",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.072",
+  "est": 0.0029,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae92-5507-7490-abdb-fbe94869744d": {
+  "name": "fox__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "5.872",
+  "est": 0.1748,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae90-f905-74a0-bc56-0899bfdb7d00": {
+  "name": "v4__v4turbo__t1",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "units": "0.062",
+  "est": 0.0025,
+  "unit_price": [
+   0.04,
+   "1000 characters"
+  ]
+ },
+ "01a2ae92-555c-7990-aa60-61ec8ac176f4": {
+  "name": "tariq__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "9.600000000000001",
+  "est": 0.268,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae92-54e7-7f12-a548-b47c7532c18b": {
+  "name": "fox__ltx__t1",
+  "model": "fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+  "units": "83",
+  "est": 0.0991,
+  "unit_price": [
+   0.001205,
+   "megapixels"
+  ]
+ },
+ "01a2ae95-4c60-7903-aae3-bcdb510e1680": {
+  "name": "fox__klingav__t2",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "units": "3.733",
+  "est": 0.2065,
+  "unit_price": [
+   0.0562,
+   "by hand"
+  ]
+ },
+ "01a2ae92-54d7-7b80-914f-f22ec61b53d6": {
+  "name": "tariq__klingav__t1",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "units": "7.2",
+  "est": 0.3371,
+  "unit_price": [
+   0.0562,
+   "by hand"
+  ]
+ },
+ "01a2ae92-55d5-78b1-b889-b00ba5a7896b": {
+  "name": "fox__heygen__t1",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "4",
+  "est": 0.1837,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae95-4c63-7843-b9ac-c0ce33dba092": {
+  "name": "fox__heygen__t2",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "4",
+  "est": 0.1837,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae92-55b1-73c2-90fd-8cac34c2d840": {
+  "name": "tariq__ltx__t1",
+  "model": "fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+  "units": "135",
+  "est": 0.1611,
+  "unit_price": [
+   0.001205,
+   "megapixels"
+  ]
+ },
+ "01a2ae92-54e2-7723-bce0-8e4b9bd7ede3": {
+  "name": "fox__klingav__t1",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "units": "3.733",
+  "est": 0.2065,
+  "unit_price": [
+   0.0562,
+   "by hand"
+  ]
+ },
+ "01a2ae92-55ce-7f23-85f1-db2ce422bfc9": {
+  "name": "tariq__h3turbo480__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "6.0",
+  "est": 0.1675,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-4c4c-7801-a28d-2649975cb0de": {
+  "name": "fox__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "5.872",
+  "est": 0.1748,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-4c59-7b30-bb14-2623ba67ae1b": {
+  "name": "tariq__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "9.600000000000001",
+  "est": 0.268,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae95-4c5b-7751-a77c-0aef40b07f34": {
+  "name": "tariq__heygen__t2",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "6",
+  "est": 0.2999,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae92-566e-7c63-9062-9606102a869d": {
+  "name": "fox__h3turbo480__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "3.67",
+  "est": 0.1093,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae96-4856-7b43-8eb6-d3a380848824": {
+  "name": "rich_tariq__omni2__t1",
+  "model": "bytedance/omnihuman/v2",
+  "units": "5.998776",
+  "est": 0.6299,
+  "unit_price": [
+   0.105,
+   "by hand"
+  ]
+ },
+ "01a2ae95-4c5f-7402-ab8d-8d93fa309dbd": {
+  "name": "tariq__klingav__t2",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "units": "7.2",
+  "est": 0.3371,
+  "unit_price": [
+   0.0562,
+   "by hand"
+  ]
+ },
+ "01a2ae96-47aa-7931-b4ad-04aa175662ea": {
+  "name": "rich_tariq__klingav__t1",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "units": "7.2",
+  "est": 0.3371,
+  "unit_price": [
+   0.0562,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c96-74c3-b1d9-ab591ab4fbf2": {
+  "name": "tariq__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae96-d5dd-7261-85b6-36a8d55d76e0": {
+  "name": "rich_tariq__omni15__t1",
+  "model": "fal-ai/bytedance/omnihuman/v1.5",
+  "units": "5.998776",
+  "est": 0.9598,
+  "unit_price": [
+   0.16,
+   "seconds"
+  ]
+ },
+ "01a2ae9a-8b0a-7c63-82d1-e44e99b2938e": {
+  "name": "tariq__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.051",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c97-7bc0-9605-ca85bf35d698": {
+  "name": "unwrap__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8afb-7f21-b682-0345f140fc29": {
+  "name": "unwrap__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0632",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c94-7470-95f2-eae05b858afa": {
+  "name": "foxstand__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c83-7a22-91d6-087e002baf58": {
+  "name": "unwrap__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0632",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8ae4-7721-b9ce-654fd0f673b3": {
+  "name": "foxstand__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c9c-7e41-82d1-2770d9b6e30e": {
+  "name": "foxstand__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c94-7191-9661-a6e65713ec6e": {
+  "name": "tariq__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.051",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c92-79c3-b500-bf3de9452a6a": {
+  "name": "pass__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8b13-7aa1-8573-0992a71ccb79": {
+  "name": "pass__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0634",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8ae3-71d0-a191-6cca5ed8e48a": {
+  "name": "reach__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0633",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c98-7432-ad48-89c37d808872": {
+  "name": "street__gpt26__t2",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0511",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c9d-7950-a143-5b49845dbb1b": {
+  "name": "street__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8c67-72b0-934d-08b3f7cf58bc": {
+  "name": "pass__nbpro__t2",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "units": "1",
+  "est": 0.15,
+  "unit_price": [
+   0.15,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8b14-70a1-90a2-a43cbd01d38a": {
+  "name": "street__gpt26__t3",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "units": "0.0511",
+  "est": 0.12,
+  "unit_price": [
+   1,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8abb-7111-a384-3fc2e495314a": {
+  "name": "backfix__sd15__t1",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8ab8-7d03-8b44-236a3b606933": {
+  "name": "backfix__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-2345-7be3-8319-203bec95c38d": {
+  "name": "street__sd15__t3",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-2346-78c0-8474-5e37374aad82": {
+  "name": "street__h3turbo__t3",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-234c-7e71-b55f-25ff3591632e": {
+  "name": "street__sd1fast__t3",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "units": "0.103818",
+  "est": 0.108,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8ab8-7640-a408-1d6bff78b7e1": {
+  "name": "backfix__h3turbo__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "8.0",
+  "est": 0.228,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-2330-7cf2-a82d-a3b2e73396ad": {
+  "name": "street__sd1fast__t2",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "units": "0.103818",
+  "est": 0.108,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-2330-7902-8540-57cbbb8b10fe": {
+  "name": "tariq__sd1fast__t2",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "units": "0.103818",
+  "est": 0.108,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9a-8ab9-78d2-8570-721c03926c0f": {
+  "name": "backfix__sd15__t2",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "units": "8.0",
+  "est": 0.1296,
+  "unit_price": [
+   null,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-df95-71e1-8cee-cd5309a0ddbf": {
+  "name": "foxlong__h3turbo__t1",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "16.0",
+  "est": 0.428,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-d8b1-7e41-992e-cf21b4300aef": {
+  "name": "fox__h3turbo480__t2",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "units": "3.67",
+  "est": 0.1093,
+  "unit_price": [
+   0.025,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-e408-70c0-ba9a-51545d913642": {
+  "name": "foxlong__heygen__t1",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "12",
+  "est": 0.5511,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-d8a8-7533-8caf-649bae26ce86": {
+  "name": "fox__heygen__t3",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "4",
+  "est": 0.1837,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ },
+ "01a2ae9b-d8aa-7bd1-8e59-62785823b4b2": {
+  "name": "tariq__heygen__t3",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "units": "6",
+  "est": 0.2999,
+  "unit_price": [
+   0.05,
+   "by hand"
+  ]
+ }
+}

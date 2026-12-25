@@ -1,0 +1,23 @@
+{
+  "file": "speak__dark__t2.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, one warm amber light source, heavy black ink shadows around the figure and the edges of the frame, cinematic composition, extremely rich painted detail and depth, present day. Repaint this exact picture with darker, more dramatic light. Same composition, same framing, same person, same pose, same clothes, same hands and the same objects in the same places. Make this much darker. The old man sits facing us with both hands on the mug. The only light is a small tight warm pool from the hanging lamp on his cap, shoulders, hands, beard, the mug and the middle of the table. The walls are no longer lit: they fall off quickly into deep teal-black shadow, and the pans, stove, shelf and windows are only just readable by thin warm and teal rim light. Outside the windows night rain falls in dim teal. The corners and the outer third of the picture on every side are solid black ink. Above his beard his face is solid black, mouth closed. The place is full of real things: a steaming pot, hanging copper pans, spice jars, a bowl of oranges, a folded newspaper with no print, cracked plaster with old green paint. Muted colors: olive, walnut brown, brick red, ochre, deep teal. Clothes show their weave, folds and seams. One warm light falls on the people and what matters; it fades into deep black toward the edges, and the real things stay readable in the half light. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e428/zBWH9MLD7UxNq0NUUbnDY_speak__dark__t1.png"
+    ]
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T17:09:58",
+  "seconds": 29.5,
+  "budget": "model-benchmark",
+  "note": "speak__dark__t2",
+  "request_id": "01a2af40-7d3f-7112-a399-57aadb56e92f"
+}

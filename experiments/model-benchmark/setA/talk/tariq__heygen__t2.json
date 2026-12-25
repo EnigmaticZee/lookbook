@@ -1,0 +1,22 @@
+{
+  "file": "tariq__heygen__t2.mp4",
+  "service": "fal.ai",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfb3/BNvvnkLVzVaW_--_v-MMb_talk_tariq.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/y1DHDf7EWlZshPuKe93fM_talk_tariq.wav",
+    "motion_prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. His free hand lifts slightly off the table in a small tired gesture, then rests again. The other hand stays on the mug.",
+    "motion_expressiveness": "less",
+    "resolution": "1080p"
+  },
+  "local_inputs": {
+    "line": "setA/voice/t3__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.2999,
+  "date": "2026-12-25T14:03:11",
+  "seconds": 41.7,
+  "budget": "model-benchmark",
+  "note": "benchmark talk tariq heygen take 2",
+  "request_id": "01a2ae95-4c5b-7751-a77c-0aef40b07f34"
+}

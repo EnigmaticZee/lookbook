@@ -1,0 +1,20 @@
+{
+  "file": "foxlong__klingav__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7dff1/ruyThjBWB1wGbgSP2051r_talk_foxlong.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dff1/pJ3t0SUqVSep2jij5ubKY_talk_foxlong.wav",
+    "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. The man in the coat is the one speaking. As he begins the quote his hand by the table lifts a little and opens, palm up, stays low, then settles. The other hand holding the red book stays still."
+  },
+  "local_inputs": {
+    "line": "setA/voice/f5__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.6194,
+  "date": "2026-12-25T14:14:22",
+  "seconds": 282.3,
+  "budget": "model-benchmark",
+  "note": "benchmark talk foxlong klingav take 1",
+  "request_id": "01a2ae9b-dd4a-7f51-ae22-5e91ae6c0565"
+}

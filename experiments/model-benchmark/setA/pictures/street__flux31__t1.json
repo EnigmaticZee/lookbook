@@ -1,0 +1,28 @@
+{
+  "file": "street__flux31__t1.png",
+  "service": "fal.ai",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man and the street style. Picture: a narrow night street of dark brick houses, camera low behind him. the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers) walks away from us on the right side of the wet pavement, seen fully from behind from head to shoes. On the left, a row of dark ground-floor windows going into the distance; inside each one, faintly lit, a high wooden shelf with one cloth-wrapped book. Wet ground reflects teal and a little amber light from one street lamp. The air is dry and clear: wet ground and reflections only, no falling rain, no white lines. Exactly one man. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/TJSSfogsHgG9Bm9CnLEkc_lay_street.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/Yn1nszSBoN1GuZjJlnXXG_street.jpg"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_street",
+      "street"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.06,
+  "date": "2026-12-25T13:55:22",
+  "seconds": 19.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture street flux31 take 1",
+  "request_id": "01a2ae8e-7bdd-7850-9b4c-a36362eb7c8f"
+}

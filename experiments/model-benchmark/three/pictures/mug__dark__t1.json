@@ -1,0 +1,23 @@
+{
+  "file": "mug__dark__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, one warm amber light source, heavy black ink shadows around the figure and the edges of the frame, cinematic composition, extremely rich painted detail and depth, present day. Repaint this exact picture with darker, more dramatic light. Same composition, same framing, same person, same pose, same clothes, same hands and the same objects in the same places. The old man sits at the big table, seen only from behind, his hand on the mug. The hanging lamp is the one warm light: a pool of it on the table, the mug and his hand. Night rain falls outside the window in cold teal. The ceiling, the corners, the cupboards at the edges and most of his back sink into deep black. The place is full of real things: a steaming pot, hanging copper pans, spice jars, a bowl of oranges, a folded newspaper with no print, a plant on the sill, cracked plaster with old green paint, a big heavy wooden table. Muted colors: olive, walnut brown, brick red, ochre, deep teal. Clothes show their weave, folds and seams. One warm light falls on the people and what matters; it fades into deep black toward the edges, and the real things stay readable in the half light. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e423/x_zzWzUNpOB-8Cpwnv7Nu_mug__rich__table1.png"
+    ]
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T17:09:10",
+  "seconds": 31.8,
+  "budget": "model-benchmark",
+  "note": "mug__dark__t1",
+  "request_id": "01a2af3f-b9f1-7c20-9f86-c2ba5076f657"
+}

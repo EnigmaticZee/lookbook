@@ -1,0 +1,22 @@
+{
+  "file": "foxlong__heygen__t1.mp4",
+  "service": "fal.ai",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7dff1/InPBTsXTCOn2_vx2RsZb-_talk_foxlong.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dff2/Os9G5M0jIKnjgJA08EJAj_talk_foxlong.wav",
+    "motion_prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. The man in the coat is the one speaking. As he begins the quote his hand by the table lifts a little and opens, palm up, stays low, then settles. The other hand holding the red book stays still.",
+    "motion_expressiveness": "less",
+    "resolution": "1080p"
+  },
+  "local_inputs": {
+    "line": "setA/voice/f5__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.5511,
+  "date": "2026-12-25T14:10:35",
+  "seconds": 53.8,
+  "budget": "model-benchmark",
+  "note": "benchmark talk foxlong heygen take 1",
+  "request_id": "01a2ae9b-e408-70c0-ba9a-51545d913642"
+}

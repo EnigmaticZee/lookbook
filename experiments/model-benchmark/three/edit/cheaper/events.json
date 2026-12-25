@@ -1,0 +1,58 @@
+{
+ "total": 15.4,
+ "shots": [
+  {
+   "n": "walk",
+   "kind": "clip",
+   "src": "experiments/model-benchmark/three/motion/annex_walk__sd15_1080__t1.mp4",
+   "d": 5.0,
+   "speed": 0.8,
+   "grade": "night",
+   "wx": "drizzle",
+   "move": [
+    1.0,
+    1.03,
+    0,
+    0
+   ],
+   "t0": 0
+  },
+  {
+   "n": "mug",
+   "kind": "clip",
+   "src": "experiments/model-benchmark/three/motion/annex_mug__sd15_1080__t2.mp4",
+   "d": 5.0,
+   "speed": 0.8,
+   "grade": "day",
+   "move": [
+    1.0,
+    1.03,
+    0,
+    0
+   ],
+   "t0": 5.0
+  },
+  {
+   "n": "speak",
+   "kind": "clip",
+   "src": "experiments/model-benchmark/three/talk/annex_speak__heygen__t1.mp4",
+   "d": 5.4,
+   "grade": "day",
+   "move": [
+    1.0,
+    1.03,
+    0,
+    0
+   ],
+   "caps": [
+    [
+     0.35,
+     5.3,
+     "My son stopped praying. He listens to you. Talk to him.",
+     "bone"
+    ]
+   ],
+   "t0": 10.0
+  }
+ ]
+}

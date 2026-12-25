@@ -1,0 +1,19 @@
+{
+  "file": "v4__v4turbo__t1.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/tts/eleven-v4-turbo",
+  "request": {
+    "text": "[flat, dry, quiet, close to the mic] When will you open yours?",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0025,
+  "date": "2026-12-25T13:57:49",
+  "seconds": 3.7,
+  "budget": "model-benchmark",
+  "note": "benchmark voice v4 v4turbo take 1",
+  "request_id": "01a2ae90-f905-74a0-bc56-0899bfdb7d00"
+}

@@ -1,0 +1,29 @@
+{
+  "file": "walk__now__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The first reference is the man and the street style, the second is the man. Picture: a narrow city street of old brick houses and small closed shops at night after rain. Low camera behind the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers). He walks away from us in the middle of the wet pavement, seen fully from behind from head to shoes, the back of his head only. Warm light from one side window and a street lamp falls on the wet ground. The air is dry and clear, no falling rain, no white lines. Exactly one man. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/WeIyEMq9s-2ofu0c5F_rz_street.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/NXsWMovOamjVa7kpeqC31_foxback.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "street",
+      "foxback"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:45:25",
+  "seconds": 36.0,
+  "budget": "model-benchmark",
+  "note": "three-way picture walk now take 1",
+  "request_id": "01a2aef2-fefb-7f93-8aa4-314fa59a2443"
+}

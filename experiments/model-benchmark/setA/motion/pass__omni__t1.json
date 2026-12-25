@@ -1,0 +1,22 @@
+{
+  "file": "pass__omni__t1.mp4",
+  "service": "fal.ai",
+  "model": "google/gemini-omni-flash/v1.2/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Slow, steady camera push in. The standing man holds the red book out to the seated man. The seated man lets go of his mug, raises both hands and takes the book. The standing man lets go and lowers his hands to his sides. There is only one book, it keeps its shape, and its cover always faces us, so no page is seen. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/F2UQwnZppak3Qs7sW0UwV_start_pass.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 5
+  },
+  "local_inputs": {
+    "start": "setA/pictures/pass__gpt26__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.4195,
+  "date": "2026-12-25T13:59:50",
+  "seconds": 38.0,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion pass omni take 1",
+  "request_id": "01a2ae92-4a7d-76b1-8ac6-fcd8537816fc"
+}

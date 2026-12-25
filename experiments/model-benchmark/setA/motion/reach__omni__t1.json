@@ -1,0 +1,22 @@
+{
+  "file": "reach__omni__t1.mp4",
+  "service": "fal.ai",
+  "model": "google/gemini-omni-flash/v1.2/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Steady camera, only a very slow push in. The man takes hold of the green cloth-wrapped bundle with both hands, lifts it off the shelf, and slowly brings it down to his chest. The bundle keeps its exact shape and size, stays in his hands and leaves the shelf empty. His head stays turned away from us. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/Ecqrt7632OD2uIAuGZGIS_start_reach.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 5
+  },
+  "local_inputs": {
+    "start": "setA/pictures/reach__gpt26__t2.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.4195,
+  "date": "2026-12-25T13:58:10",
+  "seconds": 38.1,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion reach omni take 1",
+  "request_id": "01a2ae90-c317-7552-a7a6-34ca10a2cdf9"
+}

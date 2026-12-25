@@ -1,0 +1,182 @@
+{
+ "text": "Let him look. A lot told him to. What are you scared of?",
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "words": [
+  {
+   "text": "Let",
+   "start": 0.28,
+   "end": 0.4,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.44,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "him",
+   "start": 0.44,
+   "end": 0.58,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.66,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "look.",
+   "start": 0.66,
+   "end": 1.02,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.02,
+   "end": 1.02,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "A",
+   "start": 1.6,
+   "end": 1.66,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 1.74,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "lot",
+   "start": 1.74,
+   "end": 1.94,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 2.02,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "told",
+   "start": 2.02,
+   "end": 2.24,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.26,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "him",
+   "start": 2.26,
+   "end": 2.4,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 2.4,
+   "end": 2.48,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "to.",
+   "start": 2.48,
+   "end": 2.68,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 2.68,
+   "end": 2.68,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "What",
+   "start": 3.28,
+   "end": 3.36,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 3.36,
+   "end": 3.38,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "are",
+   "start": 3.38,
+   "end": 3.4,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 3.4,
+   "end": 3.42,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "you",
+   "start": 3.42,
+   "end": 3.52,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 3.52,
+   "end": 3.64,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "scared",
+   "start": 3.64,
+   "end": 3.88,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 3.88,
+   "end": 3.96,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "of?",
+   "start": 3.96,
+   "end": 4.12,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  }
+ ]
+}

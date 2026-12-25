@@ -1,0 +1,3 @@
+file 'experiments/model-benchmark/three/edit/cheaper/cache/walk_55492391463379c5.mp4'
+file 'experiments/model-benchmark/three/edit/cheaper/cache/mug_8b4179e10c20c6e8.mp4'
+file 'experiments/model-benchmark/three/edit/cheaper/cache/speak_602250e5b69ae197.mp4'

@@ -1,0 +1,22 @@
+{
+  "file": "fox__heygen__t1.mp4",
+  "service": "fal.ai",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfb3/A1TlXZY4BlqHxBw5VnB-6_talk_fox.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/ZwyFrIXlSDGizzolE8LAL_talk_fox.wav",
+    "motion_prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. The man in the coat is the one speaking. His hand by the table lifts a little and opens, palm up, on the last question, then settles. The other hand holding the red book stays still.",
+    "motion_expressiveness": "less",
+    "resolution": "1080p"
+  },
+  "local_inputs": {
+    "line": "setA/voice/f6__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.1837,
+  "date": "2026-12-25T13:59:56",
+  "seconds": 41.1,
+  "budget": "model-benchmark",
+  "note": "benchmark talk fox heygen take 1",
+  "request_id": "01a2ae92-55d5-78b1-b889-b00ba5a7896b"
+}

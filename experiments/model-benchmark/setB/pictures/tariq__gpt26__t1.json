@@ -1,0 +1,32 @@
+{
+  "file": "tariq__gpt26__t1.png",
+  "service": "fal.ai",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm amber lamplight, cinematic composition, extremely rich painted detail and depth, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man and the kitchen. Picture: low camera at table height looking up. the older man from the reference (knitted dark cap, short white and grey beard, dark wool cardigan over a light collared shirt) sits facing us behind the wooden table, framed from the waist up, one hand around a mug, the other resting on the table. High on the teal wall behind him, a wooden shelf with a book wrapped in plain green cloth tied with thin string. A warm hanging lamp at the top right edge. Only his beard and closed lips are softly edged by dim amber light. Exactly one man, exactly two hands with five fingers each. The room is full of real things: a steaming pot, hanging pans, spice jars, a bowl of oranges, a folded newspaper with no print, a patterned rug, a dark window with a plant, cracked plaster with old green paint. Muted colors: olive, walnut brown, brick red, ochre, deep teal. The cardigan shows its knit. The lamp light fades softly across the table and wall; very little solid black except the face. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/Bdn0vkLb7dZZ1f2yhjRnC_lay_tariq.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/aJHKoyvLJazqAbzSjYStf_tariq.jpg"
+    ],
+    "num_images": 1,
+    "image_size": {
+      "width": 1152,
+      "height": 2048
+    },
+    "quality": "medium",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_tariq",
+      "tariq"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.12,
+  "date": "2026-12-25T14:02:33",
+  "seconds": 13.2,
+  "budget": "model-benchmark",
+  "note": "benchmark B picture tariq gpt26 take 1",
+  "request_id": "01a2ae95-274a-7632-914b-c619766a80e8"
+}

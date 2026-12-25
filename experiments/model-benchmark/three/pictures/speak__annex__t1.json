@@ -1,0 +1,20 @@
+{
+  "file": "speak__annex__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue night shadows, warm sodium-amber lamplight, wet glistening surfaces with glowing reflections, cinematic composition, rich detail, present day, medium shot at table height in a small, old, lived-in family kitchen at night: worn amber wooden cabinets, copper pans, spice jars, an enamel kettle on the stove, a dark window with cold teal night outside, warm lamplight from the left raking across the room. a tired heavy-shouldered man in his sixties in a knitted dark cap and a worn dark wool cardigan over a light collared shirt, short white and grey beard sits facing us behind a scratched wooden table, framed from the waist up, one hand around a steaming mug, the other resting on the wood. The lamp lights his cap, cardigan, hands and beard with warm amber, but the whole upper half of his face under the cap is solid black shadow: no eyes, no nose, no brows, no cheeks; only his beard and closed lips show dimly. Exactly one person, exactly two hands with five fingers each. Completely clear air: no painted rain streaks. vertical 9:16 frame, full-bleed artwork edge to edge, no text, no letters, no numbers, no signs, no logos, no watermark, no border, no panel frame, no speech bubbles",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:52:18",
+  "seconds": 26.0,
+  "budget": "model-benchmark",
+  "note": "three-way picture the Annex way speak take 1",
+  "request_id": "01a2aef9-706e-7381-bc89-ad30da112819"
+}

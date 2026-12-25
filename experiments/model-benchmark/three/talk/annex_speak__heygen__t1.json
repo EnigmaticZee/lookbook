@@ -1,0 +1,22 @@
+{
+  "file": "annex_speak__heygen__t1.mp4",
+  "service": "fal.ai",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7e261/r3zZdofJvhPvKenffOeK1_start_annex_speak.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7e238/0P0Fx0puLUVG_MnBBJfDC_talk_v4speak_now.wav",
+    "motion_prompt": "a tired older man quietly asks someone across the table for help, worried, his free hand lifting slightly off the table, natural small head movement, hands stay low, grave, no smile, no camera movement, clear dry air, no captions. The upper half of his face stays solid black shadow: no eyes, no nose",
+    "motion_expressiveness": "less",
+    "resolution": "1080p"
+  },
+  "local_inputs": {
+    "line": "t3 v4"
+  },
+  "seed": null,
+  "cost_usd_est": 0.2676,
+  "date": "2026-12-25T15:54:46",
+  "seconds": 72.4,
+  "budget": "model-benchmark",
+  "note": "three-way Annex talk heygen",
+  "request_id": "01a2aefa-fcaa-7513-b542-5e2ee31d29dc"
+}

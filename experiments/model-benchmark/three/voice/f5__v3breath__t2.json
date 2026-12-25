@@ -1,0 +1,19 @@
+{
+  "file": "f5__v3breath__t2.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[low, quiet, serious] \u0627\u0644\u0644\u0647 doesn't say, it just is. [soft inhale] He says, [slower, breathy] Won't they think carefully about the \u0642\u0631\u0622\u0646? [breathes] If it came from anyone but \u0627\u0644\u0644\u0647, [firmer, low] they would find many contradictions in it.",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0236,
+  "date": "2026-12-25T16:59:09",
+  "seconds": 7.4,
+  "budget": "model-benchmark",
+  "note": "f5__v3breath__t2",
+  "request_id": "01a2af36-f021-72c2-8e21-ca316c76417e"
+}

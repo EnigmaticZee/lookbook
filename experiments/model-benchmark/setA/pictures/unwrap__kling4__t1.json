@@ -1,0 +1,30 @@
+{
+  "file": "unwrap__kling4__t1.png",
+  "service": "fal.ai",
+  "model": "kling/v4/image-to-image",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man, the third is the kitchen. Picture: close view across the corner of the wooden table. the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers) stands on the far side, framed from chest to thighs so his head is outside the frame. His left hand holds a book wrapped in plain green cloth tied with thin string from below, his right hand has taken hold of the loose end of the string and is pulling it open. At the lower left edge a mug. Warm lamplight falls on the green cloth, his hands and the wood; teal shadow behind. Exactly two hands with five fingers each. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/uqHJKacXS56eQcmNHUZwj_lay_unwrap.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/n1H0XtFSQC4n8ugT0Qfab_fox.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/QgLnNaP-SpbHyJX8elm_c_kitchen.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_unwrap",
+      "fox",
+      "kitchen"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.072,
+  "date": "2026-12-25T13:55:53",
+  "seconds": 50.2,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture unwrap kling4 take 1",
+  "request_id": "01a2ae8e-7c1e-7ac1-8d4f-2d8774dd77fa"
+}

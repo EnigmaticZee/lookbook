@@ -1,0 +1,20 @@
+{
+  "file": "walk__annex__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue night shadows, warm sodium-amber lamplight, wet glistening surfaces with glowing reflections, cinematic composition, rich detail, present day, a narrow old city street at night just after rain: brick houses, small closed shops with striped awnings, iron railings, a parked bicycle, stacked crates, a glowing street lamp, warm light spilling from one shop window across the wet stone. a man in his late twenties in a long black overcoat with the collar turned up, charcoal trousers and black shoes, short dark hair walks away from us down the middle of the street, seen from directly behind from head to shoes. We see only the back of his head, straight on, hair and raised collar, no part of his face. Exactly one person. Completely clear air: no painted rain streaks. vertical 9:16 frame, full-bleed artwork edge to edge, no text, no letters, no numbers, no signs, no logos, no watermark, no border, no panel frame, no speech bubbles",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:52:20",
+  "seconds": 28.2,
+  "budget": "model-benchmark",
+  "note": "three-way picture the Annex way walk take 1",
+  "request_id": "01a2aef9-7075-7750-b587-2f4d67ccdeda"
+}

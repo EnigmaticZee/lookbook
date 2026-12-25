@@ -1,0 +1,23 @@
+{
+  "file": "speak__dark__t1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, one warm amber light source, heavy black ink shadows around the figure and the edges of the frame, cinematic composition, extremely rich painted detail and depth, present day. Repaint this exact picture with darker, more dramatic light. Same composition, same framing, same person, same pose, same clothes, same hands and the same objects in the same places. The old man sits facing us with both hands on the mug. The hanging lamp is the one warm light: it falls on his hands, his beard, the mug and the table. Outside the window night rain falls in cold teal with fine pale streaks. The corners, the ceiling and the room at the edges sink into deep black. Above his beard his face is solid black. The place is full of real things: a steaming pot, hanging copper pans, spice jars, a bowl of oranges, a folded newspaper with no print, cracked plaster with old green paint. Muted colors: olive, walnut brown, brick red, ochre, deep teal. Clothes show their weave, folds and seams. One warm light falls on the people and what matters; it fades into deep black toward the edges, and the real things stay readable in the half light. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e423/3YnImVa2EEkFgHF5vd7hp_speak__rich__t1.png"
+    ]
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T17:09:13",
+  "seconds": 34.8,
+  "budget": "model-benchmark",
+  "note": "speak__dark__t1",
+  "request_id": "01a2af3f-b929-7cf2-88a2-832ab9f21f17"
+}

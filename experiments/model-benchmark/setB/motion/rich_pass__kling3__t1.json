@@ -1,0 +1,21 @@
+{
+  "file": "rich_pass__kling3__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Slow, steady camera push in. The standing man holds the red book out to the seated man. The seated man lets go of his mug, raises both hands and takes the book. The standing man lets go and lowers his hands to his sides. There is only one book, it keeps its shape, and its cover always faces us, so no page is seen. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "start_image_url": "https://v3b.fal.media/files/b/0ab7dfc6/AWEnKzMA2f30yOIxMgt6o_start_rich_pass.jpg",
+    "duration": "5",
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setB/pictures/pass__gpt26__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.42,
+  "date": "2026-12-25T14:04:32",
+  "seconds": 131.0,
+  "budget": "model-benchmark",
+  "note": "benchmark B motion rich_pass kling3 take 1",
+  "request_id": "01a2ae95-2c9b-7090-96f1-7c9843a40238"
+}

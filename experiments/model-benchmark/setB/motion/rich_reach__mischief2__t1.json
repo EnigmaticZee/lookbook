@@ -1,0 +1,23 @@
+{
+  "file": "rich_reach__mischief2__t1.mp4",
+  "service": "fal.ai",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Steady camera, only a very slow push in. The man takes hold of the green cloth-wrapped bundle with both hands, lifts it off the shelf, and slowly brings it down to his chest. The bundle keeps its exact shape and size, stays in his hands and leaves the shelf empty. His head stays turned away from us. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfc6/FgRVRgHEW6UmF-In0xwwM_start_rich_reach.jpg",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "audio": false,
+    "prompt_processing": "original"
+  },
+  "local_inputs": {
+    "start": "setB/pictures/reach__gpt26__t1.png"
+  },
+  "seed": 1012264516,
+  "cost_usd_est": 0.1,
+  "date": "2026-12-25T14:02:49",
+  "seconds": 28.5,
+  "budget": "model-benchmark",
+  "note": "benchmark B motion rich_reach mischief2 take 1",
+  "request_id": "01a2ae95-2c46-72a2-87d7-3c3554b66de2"
+}

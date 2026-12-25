@@ -1,0 +1,19 @@
+{
+  "file": "t3__v4__t1.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/tts/eleven-v4",
+  "request": {
+    "text": "[tired, worried, low] My son stopped praying. He listens to you. Talk to him.",
+    "voice": "Bill",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0062,
+  "date": "2026-12-25T13:57:56",
+  "seconds": 6.7,
+  "budget": "model-benchmark",
+  "note": "benchmark voice t3 v4 take 1",
+  "request_id": "01a2ae91-06ad-7ec2-8dad-3d2fa17f653d"
+}

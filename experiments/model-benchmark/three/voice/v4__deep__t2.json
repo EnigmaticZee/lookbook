@@ -1,0 +1,20 @@
+{
+  "file": "v4__deep__t2.mp3",
+  "service": "fal.ai",
+  "model": "elevenlabs/tts/eleven-v4",
+  "request": {
+    "text": "[deep low chest voice, gravelly, masculine, flat, dry, quiet, close to the mic] When will you open yours?",
+    "voice": "Chris",
+    "stability": 0.5,
+    "similarity_boost": 1.0,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0084,
+  "date": "2026-12-25T16:51:48",
+  "seconds": 3.5,
+  "budget": "model-benchmark",
+  "note": "v4__deep__t2",
+  "request_id": "01a2af30-40a9-7cd2-b507-b4171368a278"
+}

@@ -1,0 +1,23 @@
+{
+  "file": "mug__rich__table1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "Change the table: replace the small table with a big, long, heavy old wooden kitchen table that fills the lower right half of the picture. It starts right in front of the man, reaches past the right edge of the frame, and its wide scratched top catches the warm lamplight. The man sits close at it on a wooden chair whose back we see, his forearm resting on the table and his one visible hand around the handle of the mug standing on the table. The folded newspaper with no readable print and a second empty mug lie on the big table. One empty wooden chair on the far side. We see him only from behind, head straight away from us: only the back of his black cap, grey hair and ear, no face, no nose, no cheek. Keep exactly the same: the window with the night rain and the plant, the copper lamp, the green wrapped book on its shelf, the spice jars, the hanging pans, the steaming pot, the bowl of oranges, the walls, the colors and the painted ink style. No rain inside the room. Exactly one man, correct five-fingered hand. No letters.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e3cc/15NmYZ1gVwkvCM_UYW_2c_mug__rich__rain1.png"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T16:54:32",
+  "seconds": 31.6,
+  "budget": "model-benchmark",
+  "note": "mug__rich__table1",
+  "request_id": "01a2af32-55e5-7542-94c9-df8967149a2f"
+}

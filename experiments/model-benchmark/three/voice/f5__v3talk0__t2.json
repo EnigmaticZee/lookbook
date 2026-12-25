@@ -1,0 +1,19 @@
+{
+  "file": "f5__v3talk0__t2.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[low, natural, like a real conversation, feeling every word] \u0627\u0644\u0644\u0647 doesn't say, it just is. He says, won't they THINK carefully about the \u0642\u0631\u0622\u0646? If it came from ANYONE but \u0627\u0644\u0644\u0647, they would find many contradictions in it.",
+    "voice": "Chris",
+    "stability": 0.0,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0218,
+  "date": "2026-12-25T17:03:00",
+  "seconds": 6.7,
+  "budget": "model-benchmark",
+  "note": "f5__v3talk0__t2",
+  "request_id": "01a2af3a-74f7-7dc0-85d0-d858589db426"
+}

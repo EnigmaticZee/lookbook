@@ -1,0 +1,309 @@
+reviewer,blind_tag,file,set,job,overall,verdict,fault,path
+a438,A-foxstand/A,foxstand__gpt26__t1,A,pictures,7,FAIL,tied bundle still on shelf while its cloth lies open on table,setA/pictures/foxstand__gpt26__t1.png
+ab10,A-foxstand/A,foxstand__gpt26__t1,A,pictures,6,FAIL,second bundle still on shelf; ear-like bump on far cheek,setA/pictures/foxstand__gpt26__t1.png
+a438,A-foxstand/B,foxstand__flux31__t1,A,pictures,5,FAIL,reference kitchen copied; high camera; bundle still on shelf,setA/pictures/foxstand__flux31__t1.png
+ab10,A-foxstand/B,foxstand__flux31__t1,A,pictures,5,FAIL,second bundle on shelf; camera not low; book open,setA/pictures/foxstand__flux31__t1.png
+a438,A-foxstand/C,foxstand__seedream55__t1,A,pictures,4,FAIL,nose line shows; man too small; second table; bundle still on shelf,setA/pictures/foxstand__seedream55__t1.png
+ab10,A-foxstand/C,foxstand__seedream55__t1,A,pictures,5,FAIL,second bundle on shelf; two tables; man too small,setA/pictures/foxstand__seedream55__t1.png
+a438,A-foxstand/D,foxstand__kling4__t1,A,pictures,7,FAIL,tied bundle still on shelf while its cloth lies open on table,setA/pictures/foxstand__kling4__t1.png
+ab10,A-foxstand/D,foxstand__kling4__t1,A,pictures,6,FAIL,second bundle still on shelf,setA/pictures/foxstand__kling4__t1.png
+a438,A-foxstand/E,foxstand__flux31fast__t1,A,pictures,5,FAIL,reference kitchen copied; high camera; bundle still on shelf,setA/pictures/foxstand__flux31fast__t1.png
+ab10,A-foxstand/E,foxstand__flux31fast__t1,A,pictures,4,FAIL,second bundle on shelf; camera not low; book open with page lines showing,setA/pictures/foxstand__flux31fast__t1.png
+a438,A-foxstand/F,foxstand__nb3_1k__t1,A,pictures,3,FAIL,nose and brow and cheek clearly readable,setA/pictures/foxstand__nb3_1k__t1.png
+ab10,A-foxstand/F,foxstand__nb3_1k__t1,A,pictures,3,FAIL,nose eye socket and cheek readable,setA/pictures/foxstand__nb3_1k__t1.png
+a438,A-foxstand/G,foxstand__nbpro__t1,A,pictures,4,FAIL,nose line readable; two tables; reference kitchen copied; bundle still on shelf,setA/pictures/foxstand__nbpro__t1.png
+ab10,A-foxstand/G,foxstand__nbpro__t1,A,pictures,4,FAIL,nose line readable; second bundle; two tables,setA/pictures/foxstand__nbpro__t1.png
+a438,A-foxstand/H,foxstand__muse2__t1,A,pictures,5,FAIL,papers stuck under arm; white shape at leg; muddled hands; flat blue wall,setA/pictures/foxstand__muse2__t1.png
+ab10,A-foxstand/H,foxstand__muse2__t1,A,pictures,3,FAIL,white slabs through the coat and leg; malformed hand on book,setA/pictures/foxstand__muse2__t1.png
+a438,A-pass/A,pass__flux31__t1,A,pictures,6,FAIL,book open and being read not held out; inner page edges show,setA/pictures/pass__flux31__t1.png
+ab10,A-pass/A,pass__flux31__t1,A,pictures,8,PASS,book open and read not held out; coat man's hands very gray,setA/pictures/pass__flux31__t1.png
+a438,A-pass/B,pass__muse2__t1,A,pictures,7,PASS,his hand nearly black; older man lacks ears and moustache,setA/pictures/pass__muse2__t1.png
+ab10,A-pass/B,pass__muse2__t1,A,pictures,8,PASS,coat man's hand almost black; older man's hand slightly large,setA/pictures/pass__muse2__t1.png
+a438,A-pass/C,pass__nb3_1k__t1,A,pictures,5,FAIL,book open and being read not held out; flat pale look,setA/pictures/pass__nb3_1k__t1.png
+ab10,A-pass/C,pass__nb3_1k__t1,A,pictures,7,PASS,flatter and paler; book open and read not held out,setA/pictures/pass__nb3_1k__t1.png
+a438,A-pass/D,pass__kling4__t1,A,pictures,6,FAIL,book open and being read not held out; beard looks gray,setA/pictures/pass__kling4__t1.png
+ab10,A-pass/D,pass__kling4__t1,A,pictures,6,FAIL,coat man has gray beard and old hands; book not held out,setA/pictures/pass__kling4__t1.png
+a438,A-pass/E,pass__seedream55__t1,A,pictures,4,FAIL,nose line readable on both men; book open and being read,setA/pictures/pass__seedream55__t1.png
+ab10,A-pass/E,pass__seedream55__t1,A,pictures,5,FAIL,older man's nose line readable; book not held out,setA/pictures/pass__seedream55__t1.png
+a438,A-pass/F,pass__flux31fast__t1,A,pictures,6,FAIL,book open and being read not held out,setA/pictures/pass__flux31fast__t1.png
+ab10,A-pass/F,pass__flux31fast__t1,A,pictures,8,PASS,book open and read not held out; coat man's hands very gray,setA/pictures/pass__flux31fast__t1.png
+a438,A-pass/G,pass__nbpro__t1,A,pictures,5,FAIL,book open and being read; loose page; temple and cheek lit,setA/pictures/pass__nbpro__t1.png
+ab10,A-pass/G,pass__nbpro__t1,A,pictures,6,FAIL,lit cheek and cartoonish mouths; flat; book not held out,setA/pictures/pass__nbpro__t1.png
+a438,A-pass/H,pass__gpt26__t1,A,pictures,8,PASS,none; room a little bare,setA/pictures/pass__gpt26__t1.png
+ab10,A-pass/H,pass__gpt26__t1,A,pictures,9,PASS,none,setA/pictures/pass__gpt26__t1.png
+a438,A-reach/A,reach__qwen3__t1,A,pictures,4,FAIL,side of face lit and readable; second bundle and shelf copied from reference,setA/pictures/reach__qwen3__t1.png
+ab10,A-reach/A,reach__qwen3__t1,A,pictures,3,FAIL,lit face in profile; second bundle on back shelf,setA/pictures/reach__qwen3__t1.png
+a438,A-reach/B,reach__muse2__t2,A,pictures,8,PASS,none; wall a little bare,setA/pictures/reach__muse2__t2.png
+ab10,A-reach/B,reach__muse2__t2,A,pictures,9,PASS,none,setA/pictures/reach__muse2__t2.png
+a438,A-reach/C,reach__muse2__t1,A,pictures,7,PASS,odd wooden post behind shelf; hands slightly rough,setA/pictures/reach__muse2__t1.png
+ab10,A-reach/C,reach__muse2__t1,A,pictures,6,FAIL,fingers lost and muddled on both hands; odd wooden post,setA/pictures/reach__muse2__t1.png
+a438,A-reach/D,reach__nbpro__t1,A,pictures,2,FAIL,bundle floats in the air; duplicate bundle; reference kitchen copied; profile readable,setA/pictures/reach__nbpro__t1.png
+ab10,A-reach/D,reach__nbpro__t1,A,pictures,2,FAIL,bundle floats in the air; second bundle; profile line,setA/pictures/reach__nbpro__t1.png
+a438,A-reach/E,reach__nbpro__t2,A,pictures,5,FAIL,brow and nose lit in profile,setA/pictures/reach__nbpro__t2.png
+ab10,A-reach/E,reach__nbpro__t2,A,pictures,4,FAIL,strong lit nose and brow profile,setA/pictures/reach__nbpro__t2.png
+a438,A-reach/F,reach__seedream55__t1,A,pictures,5,FAIL,nose and brow profile line readable,setA/pictures/reach__seedream55__t1.png
+ab10,A-reach/F,reach__seedream55__t1,A,pictures,4,FAIL,full profile line; seen from the side,setA/pictures/reach__seedream55__t1.png
+a438,A-reach/G,reach__gpt26__t2,A,pictures,8,PASS,very faint nose bump in shadow only,setA/pictures/reach__gpt26__t2.png
+ab10,A-reach/G,reach__gpt26__t2,A,pictures,8,PASS,none; hands just short of the bundle,setA/pictures/reach__gpt26__t2.png
+a438,A-reach/H,reach__nb2_1k__t1,A,pictures,4,FAIL,brow and nose lit in profile,setA/pictures/reach__nb2_1k__t1.png
+ab10,A-reach/H,reach__nb2_1k__t1,A,pictures,4,FAIL,lit nose and forehead profile,setA/pictures/reach__nb2_1k__t1.png
+a438,A-reach/I,reach__kling4__t2,A,pictures,5,FAIL,duplicate bundle on second shelf; profile line shows,setA/pictures/reach__kling4__t2.png
+ab10,A-reach/I,reach__kling4__t2,A,pictures,4,FAIL,nose and lips profile; second bundle on shelf,setA/pictures/reach__kling4__t2.png
+a438,A-reach/J,reach__flux31fast__t1,A,pictures,8,PASS,small stray wooden object at lower left,setA/pictures/reach__flux31fast__t1.png
+ab10,A-reach/J,reach__flux31fast__t1,A,pictures,9,PASS,none; stray wooden frame at lower left,setA/pictures/reach__flux31fast__t1.png
+a438,A-reach/K,reach__nb3_1k__t1,A,pictures,4,FAIL,clear nose profile; flat bright look; no beard,setA/pictures/reach__nb3_1k__t1.png
+ab10,A-reach/K,reach__nb3_1k__t1,A,pictures,4,FAIL,sharp nose profile; flat and pale,setA/pictures/reach__nb3_1k__t1.png
+a438,A-reach/L,reach__flux31fast__t2,A,pictures,8,PASS,none; faint profile lost in shadow,setA/pictures/reach__flux31fast__t2.png
+ab10,A-reach/L,reach__flux31fast__t2,A,pictures,8,PASS,faint nose bump in the dark,setA/pictures/reach__flux31fast__t2.png
+a438,A-reach/M,reach__flux31__t2,A,pictures,6,FAIL,duplicate bundle and shelf copied from reference,setA/pictures/reach__flux31__t2.png
+ab10,A-reach/M,reach__flux31__t2,A,pictures,6,FAIL,second bundle on back shelf,setA/pictures/reach__flux31__t2.png
+a438,A-reach/N,reach__gpt26__t1,A,pictures,9,PASS,none,setA/pictures/reach__gpt26__t1.png
+ab10,A-reach/N,reach__gpt26__t1,A,pictures,8,PASS,none; hands just short of the bundle,setA/pictures/reach__gpt26__t1.png
+a438,A-reach/O,reach__kling4__t1,A,pictures,5,FAIL,nose and lips profile readable; hair oddly combed,setA/pictures/reach__kling4__t1.png
+ab10,A-reach/O,reach__kling4__t1,A,pictures,5,FAIL,brow nose and lips profile line,setA/pictures/reach__kling4__t1.png
+a438,A-reach/P,reach__nb3__t1,A,pictures,5,FAIL,nose profile readable; no beard; pale flat hands,setA/pictures/reach__nb3__t1.png
+ab10,A-reach/P,reach__nb3__t1,A,pictures,4,FAIL,nose profile in silhouette; loose string end,setA/pictures/reach__nb3__t1.png
+a438,A-reach/Q,reach__flux31__t1,A,pictures,6,FAIL,rim light draws brow nose and lips profile,setA/pictures/reach__flux31__t1.png
+ab10,A-reach/Q,reach__flux31__t1,A,pictures,5,FAIL,rim-lit nose and lips profile,setA/pictures/reach__flux31__t1.png
+a438,A-street/A,street__gpt26__t1,A,pictures,9,PASS,none; hair cropped very short,setA/pictures/street__gpt26__t1.png
+ab10,A-street/A,street__gpt26__t1,A,pictures,8,PASS,hair cropped too short; bundles pale not green,setA/pictures/street__gpt26__t1.png
+a438,A-street/B,street__flux31__t1,A,pictures,3,FAIL,walks toward us; T sign readable; extra person and car lights,setA/pictures/street__flux31__t1.png
+ab10,A-street/B,street__flux31__t1,A,pictures,3,FAIL,walks toward us; extra person; sign letter,setA/pictures/street__flux31__t1.png
+a438,A-street/C,street__flux31fast__t1,A,pictures,7,PASS,clear bundles only in first window; look slightly photographic,setA/pictures/street__flux31fast__t1.png
+ab10,A-street/C,street__flux31fast__t1,A,pictures,8,PASS,three bundles in first window and none clear in the others,setA/pictures/street__flux31fast__t1.png
+a438,A-street/D,street__nbpro__t1,A,pictures,5,FAIL,falling rain in sky; profile turned and lit,setA/pictures/street__nbpro__t1.png
+ab10,A-street/D,street__nbpro__t1,A,pictures,4,FAIL,lit profile; falling rain in sky,setA/pictures/street__nbpro__t1.png
+a438,A-street/E,street__kling4__t1,A,pictures,5,FAIL,nose edge shows; gray color; second window shelf empty,setA/pictures/street__kling4__t1.png
+ab10,A-street/E,street__kling4__t1,A,pictures,4,FAIL,lit nose profile; gray and drained of color,setA/pictures/street__kling4__t1.png
+a438,A-street/F,street__muse2__t1,A,pictures,7,PASS,window objects read as red books more than bundles,setA/pictures/street__muse2__t1.png
+ab10,A-street/F,street__muse2__t1,A,pictures,8,PASS,red bundles are blocky and unclear,setA/pictures/street__muse2__t1.png
+a438,A-tariq/A,tariq__muse2__t1,A,pictures,8,PASS,none; ears lost in shadow,setA/pictures/tariq__muse2__t1.png
+ab10,A-tariq/A,tariq__muse2__t1,A,pictures,8,PASS,none; left hand slightly large,setA/pictures/tariq__muse2__t1.png
+a438,A-tariq/B,tariq__kling4__t1,A,pictures,8,PASS,pose close to reference; room bare,setA/pictures/tariq__kling4__t1.png
+ab10,A-tariq/B,tariq__kling4__t1,A,pictures,8,PASS,none; pose turned square to camera,setA/pictures/tariq__kling4__t1.png
+a438,A-tariq/C,tariq__nb3_1k__t1,A,pictures,7,PASS,slightly flat and pale; bundle small,setA/pictures/tariq__nb3_1k__t1.png
+ab10,A-tariq/C,tariq__nb3_1k__t1,A,pictures,7,PASS,flatter and paler than house look,setA/pictures/tariq__nb3_1k__t1.png
+a438,A-tariq/D,tariq__flux31fast__t1,A,pictures,5,FAIL,reference picture copied almost whole; layout ignored,setA/pictures/tariq__flux31fast__t1.png
+ab10,A-tariq/D,tariq__flux31fast__t1,A,pictures,8,PASS,layout ignored; near copy of the reference,setA/pictures/tariq__flux31fast__t1.png
+a438,A-tariq/E,tariq__flux31__t1,A,pictures,6,FAIL,mostly the reference picture; layout angle ignored,setA/pictures/tariq__flux31__t1.png
+ab10,A-tariq/E,tariq__flux31__t1,A,pictures,8,PASS,layout only partly followed; square to camera,setA/pictures/tariq__flux31__t1.png
+a438,A-tariq/F,tariq__nbpro__t1,A,pictures,5,FAIL,mostly the reference picture; layout angle ignored,setA/pictures/tariq__nbpro__t1.png
+ab10,A-tariq/F,tariq__nbpro__t1,A,pictures,7,PASS,layout only partly followed; square to camera,setA/pictures/tariq__nbpro__t1.png
+a438,A-tariq/G,tariq__gpt26__t1,A,pictures,9,PASS,none,setA/pictures/tariq__gpt26__t1.png
+ab10,A-tariq/G,tariq__gpt26__t1,A,pictures,9,PASS,none,setA/pictures/tariq__gpt26__t1.png
+a438,A-tariq/H,tariq__seedream55__t1,A,pictures,5,FAIL,lit nose line readable,setA/pictures/tariq__seedream55__t1.png
+ab10,A-tariq/H,tariq__seedream55__t1,A,pictures,5,FAIL,nose line readable,setA/pictures/tariq__seedream55__t1.png
+a438,A-unwrap/A,unwrap__gpt26__t1,A,pictures,8,PASS,bundle looks a little like a solid box,setA/pictures/unwrap__gpt26__t1.png
+ab10,A-unwrap/A,unwrap__gpt26__t1,A,pictures,8,PASS,bundle looks like a hard box,setA/pictures/unwrap__gpt26__t1.png
+a438,A-unwrap/B,unwrap__nbpro__t1,A,pictures,5,FAIL,too wide; duplicate bundle on shelf; green book instead of wrapped cloth; blank black head,setA/pictures/unwrap__nbpro__t1.png
+ab10,A-unwrap/B,unwrap__nbpro__t1,A,pictures,4,FAIL,second bundle on shelf; too wide; reads as a green book,setA/pictures/unwrap__nbpro__t1.png
+a438,A-unwrap/C,unwrap__kling4__t1,A,pictures,6,FAIL,page block shows through torn wrap so it reads as a green book,setA/pictures/unwrap__kling4__t1.png
+ab10,A-unwrap/C,unwrap__kling4__t1,A,pictures,7,PASS,bundle oversized; page block shows through cloth,setA/pictures/unwrap__kling4__t1.png
+a438,A-unwrap/D,unwrap__flux31fast__t1,A,pictures,6,FAIL,duplicate bundle on shelf; bundle reads as a small green book,setA/pictures/unwrap__flux31fast__t1.png
+ab10,A-unwrap/D,unwrap__flux31fast__t1,A,pictures,6,FAIL,second bundle on shelf; reads as a green book,setA/pictures/unwrap__flux31fast__t1.png
+a438,A-unwrap/E,unwrap__flux31__t1,A,pictures,6,FAIL,duplicate bundle on shelf; bundle reads as a small green book,setA/pictures/unwrap__flux31__t1.png
+ab10,A-unwrap/E,unwrap__flux31__t1,A,pictures,6,FAIL,second bundle on shelf; reads as a green book,setA/pictures/unwrap__flux31__t1.png
+a438,A-unwrap/F,unwrap__muse2__t1,A,pictures,4,FAIL,stray fingerless mannequin arm behind mug at left edge,setA/pictures/unwrap__muse2__t1.png
+ab10,A-unwrap/F,unwrap__muse2__t1,A,pictures,3,FAIL,smooth handless stump behind the mug,setA/pictures/unwrap__muse2__t1.png
+a9d4,AM-pass/A,pass__sd15__t2,A,motion,9,PASS,none seen,setA/motion/pass__sd15__t2.mp4
+aebf,AM-pass/A,pass__sd15__t2,A,motion,8,PASS,none; slight slow push-in,setA/motion/pass__sd15__t2.mp4
+a9d4,AM-pass/B,pass__h3turbo__t2,A,motion,8,PASS,none clear,setA/motion/pass__h3turbo__t2.mp4
+aebf,AM-pass/B,pass__h3turbo__t2,A,motion,8,PASS,none; slight slow push-in,setA/motion/pass__h3turbo__t2.mp4
+a9d4,AM-pass/C,pass__omni__t1,A,motion,6,PASS,dark blob under older man's arm; book jumps to upright hold,setA/motion/pass__omni__t1.mp4
+aebf,AM-pass/C,pass__omni__t1,A,motion,7,PASS,older man holds book stiffly upright at the end; slight push-in,setA/motion/pass__omni__t1.mp4
+a9d4,AM-pass/D,pass__sd15__t1,A,motion,8,PASS,none clear,setA/motion/pass__sd15__t1.mp4
+aebf,AM-pass/D,pass__sd15__t1,A,motion,8,PASS,none serious; faint face edge on older man mid-clip,setA/motion/pass__sd15__t1.mp4
+a9d4,AM-pass/E,pass__h3turbo__t1,A,motion,8,PASS,slow push crops lamp,setA/motion/pass__h3turbo__t1.mp4
+aebf,AM-pass/E,pass__h3turbo__t1,A,motion,6,FAIL,older man small nose edge around frame 3; mild push-in,setA/motion/pass__h3turbo__t1.mp4
+a9d4,AM-pass/F,pass__kling3__t1,A,motion,5,FAIL,older man's nose edge shows; brown strip appears on table,setA/motion/pass__kling3__t1.mp4
+aebf,AM-pass/F,pass__kling3__t1,A,motion,5,FAIL,older man nose profile frames 3-5; brown strip appears on table behind cloth,setA/motion/pass__kling3__t1.mp4
+a9d4,AM-pass/G,pass__veolite__t1,A,motion,4,FAIL,book goes below table and vanishes; older man's hands gone,setA/motion/pass__veolite__t1.mp4
+aebf,AM-pass/G,pass__veolite__t1,A,motion,5,FAIL,book lowered under the table and gone from view; hands hidden at the end,setA/motion/pass__veolite__t1.mp4
+a9d4,AM-pass/H,pass__mischief2__t2,A,motion,4,FAIL,older man's nose profile readable; heavy push crops him,setA/motion/pass__mischief2__t2.mp4
+aebf,AM-pass/H,pass__mischief2__t2,A,motion,3,FAIL,older man clear nose profile; strong push-in crops him and loses the notebook,setA/motion/pass__mischief2__t2.mp4
+a9d4,AM-pass/I,pass__mischief2__t1,A,motion,5,FAIL,older man's nose edge readable mid clip,setA/motion/pass__mischief2__t1.mp4
+aebf,AM-pass/I,pass__mischief2__t1,A,motion,5,FAIL,older man nose profile frames 3-5; mild push-in,setA/motion/pass__mischief2__t1.mp4
+a9d4,AM-reach/A,reach__sd15__t2,A,motion,5,FAIL,nose and lips profile at end,setA/motion/reach__sd15__t2.mp4
+aebf,AM-reach/A,reach__sd15__t2,A,motion,5,FAIL,nose and brow profile once he lowers bundle (frames 6-8),setA/motion/reach__sd15__t2.mp4
+a9d4,AM-reach/B,reach__sd15__t1,A,motion,7,PASS,slight brow and nose edge; borderline,setA/motion/reach__sd15__t1.mp4
+aebf,AM-reach/B,reach__sd15__t1,A,motion,5,FAIL,small nose profile in frames 7-8,setA/motion/reach__sd15__t1.mp4
+a9d4,AM-reach/C,reach__omni__t1,A,motion,4,FAIL,clear nose profile; far hand jumps to front of bundle,setA/motion/reach__omni__t1.mp4
+aebf,AM-reach/C,reach__omni__t1,A,motion,3,FAIL,clear nose and chin profile; camera pushes in and lamp leaves frame,setA/motion/reach__omni__t1.mp4
+a9d4,AM-reach/D,reach__h3turbo__t1,A,motion,5,FAIL,small nose profile readable at end,setA/motion/reach__h3turbo__t1.mp4
+aebf,AM-reach/D,reach__h3turbo__t1,A,motion,5,FAIL,nose profile frames 6-8,setA/motion/reach__h3turbo__t1.mp4
+a9d4,AM-reach/E,reach__groklite__t1,A,motion,3,FAIL,turns to face us with nose faintly visible; bundle grows; large reframing,setA/motion/reach__groklite__t1.mp4
+aebf,AM-reach/E,reach__groklite__t1,A,motion,3,FAIL,turns to face us with nose edge readable; string tie changes to a bow; big camera push,setA/motion/reach__groklite__t1.mp4
+a9d4,AM-reach/F,reach__h3turbo__t2,A,motion,5,FAIL,small nose profile readable at end,setA/motion/reach__h3turbo__t2.mp4
+aebf,AM-reach/F,reach__h3turbo__t2,A,motion,5,FAIL,nose profile frames 6-8,setA/motion/reach__h3turbo__t2.mp4
+a9d4,AM-reach/G,reach__veolite__t1,A,motion,5,FAIL,small nose profile; then holds nearly still,setA/motion/reach__veolite__t1.mp4
+aebf,AM-reach/G,reach__veolite__t1,A,motion,5,FAIL,slight nose and brow profile from frame 4; camera steady,setA/motion/reach__veolite__t1.mp4
+a9d4,AM-reach/H,reach__kling3__t1,A,motion,5,FAIL,nose profile readable at end,setA/motion/reach__kling3__t1.mp4
+aebf,AM-reach/H,reach__kling3__t1,A,motion,5,FAIL,nose profile frames 7-8; coat smooths out and bundle gets paler,setA/motion/reach__kling3__t1.mp4
+a9d4,AM-reach/I,reach__mischief2__t1,A,motion,3,FAIL,full profile clear; heavy push crops man,setA/motion/reach__mischief2__t1.mp4
+aebf,AM-reach/I,reach__mischief2__t1,A,motion,3,FAIL,large nose profile; strong push-in crops him; string tie becomes a bow,setA/motion/reach__mischief2__t1.mp4
+a9d4,AM-reach/J,reach__mischief2__t2,A,motion,2,FAIL,large clear nose lips and chin profile; heavy push,setA/motion/reach__mischief2__t2.mp4
+aebf,AM-reach/J,reach__mischief2__t2,A,motion,2,FAIL,very clear large face profile; strong push-in; string tie becomes a bow,setA/motion/reach__mischief2__t2.mp4
+a9d4,AM-street/A,street__sd15__t1,A,motion,8,PASS,none clear; window spacing drifts slightly,setA/motion/street__sd15__t1.mp4
+aebf,AM-street/A,street__sd15__t1,A,motion,9,PASS,none; camera follows steadily,setA/motion/street__sd15__t1.mp4
+a9d4,AM-street/B,street__kling3__t1,A,motion,4,FAIL,man shrinks too fast; door and extra windows appear; window object changes,setA/motion/street__kling3__t1.mp4
+aebf,AM-street/B,street__kling3__t1,A,motion,5,FAIL,red door and extra windows appear; white object appears in near window; coat changes sheen,setA/motion/street__kling3__t1.mp4
+a9d4,AM-street/C,street__veolite__t1,A,motion,4,FAIL,pale streak on coat; coat lightens; rain streaks appear,setA/motion/street__veolite__t1.mp4
+aebf,AM-street/C,street__veolite__t1,A,motion,5,FAIL,pale streak appears down coat back; faint rain streaks in sky; wall brightens,setA/motion/street__veolite__t1.mp4
+a9d4,AM-street/D,street__h3turbo__t1,A,motion,9,PASS,none seen,setA/motion/street__h3turbo__t1.mp4
+aebf,AM-street/D,street__h3turbo__t1,A,motion,9,PASS,none; camera follows steadily,setA/motion/street__h3turbo__t1.mp4
+a9d4,AM-street/E,street__mischief2__t1,A,motion,4,FAIL,coat turns gray teal and gains a belt; man grows in frame,setA/motion/street__mischief2__t1.mp4
+aebf,AM-street/E,street__mischief2__t1,A,motion,4,FAIL,coat turns gray and gains a belt; new street and lamps appear; camera closes in on him,setA/motion/street__mischief2__t1.mp4
+a9d4,AM-tariq/A,tariq__groklite__t1,A,motion,8,PASS,slight lean and push only,setA/motion/tariq__groklite__t1.mp4
+aebf,AM-tariq/A,tariq__groklite__t1,A,motion,8,PASS,none; small head bow with slow push-in,setA/motion/tariq__groklite__t1.mp4
+a9d4,AM-tariq/B,tariq__veolite__t1,A,motion,6,PASS,free hand hovers at mug with thumb stuck up,setA/motion/tariq__veolite__t1.mp4
+aebf,AM-tariq/B,tariq__veolite__t1,A,motion,6,FAIL,second hand held stiffly at mug with thumb sticking up,setA/motion/tariq__veolite__t1.mp4
+a9d4,AM-tariq/C,tariq__h3turbo480__t1,A,motion,8,PASS,none seen; very small motion,setA/motion/tariq__h3turbo480__t1.mp4
+aebf,AM-tariq/C,tariq__h3turbo480__t1,A,motion,8,PASS,none; camera still,setA/motion/tariq__h3turbo480__t1.mp4
+a9d4,AM-tariq/D,tariq__mischief2__t1,A,motion,8,PASS,slow push; none otherwise,setA/motion/tariq__mischief2__t1.mp4
+aebf,AM-tariq/D,tariq__mischief2__t1,A,motion,8,PASS,none; slow push-in trims lamp,setA/motion/tariq__mischief2__t1.mp4
+a9d4,AM-tariq/E,tariq__sd15_480__t1,A,motion,8,PASS,head bows; cap band shifts slightly,setA/motion/tariq__sd15_480__t1.mp4
+aebf,AM-tariq/E,tariq__sd15_480__t1,A,motion,8,PASS,none; head lowers gently; camera still,setA/motion/tariq__sd15_480__t1.mp4
+a9d4,AM-tariq/F,tariq__sd1fast__t1,A,motion,8,PASS,none seen; very small motion,setA/motion/tariq__sd1fast__t1.mp4
+aebf,AM-tariq/F,tariq__sd1fast__t1,A,motion,8,PASS,none; very little movement,setA/motion/tariq__sd1fast__t1.mp4
+a9d4,AM-tariq/G,tariq__sd15__t1,A,motion,8,PASS,none seen; very small motion,setA/motion/tariq__sd15__t1.mp4
+aebf,AM-tariq/G,tariq__sd15__t1,A,motion,8,PASS,none; very little movement,setA/motion/tariq__sd15__t1.mp4
+a9d4,AM-unwrap/A,unwrap__mischief2__t1,A,motion,6,PASS,bow stays tied while string pulled; strong push enlarges book,setA/motion/unwrap__mischief2__t1.mp4
+aebf,AM-unwrap/A,unwrap__mischief2__t1,A,motion,4,FAIL,bow stays tied after string is pulled; cloth jumps to flat; gold ornament appears on book; push-in,setA/motion/unwrap__mischief2__t1.mp4
+a9d4,AM-unwrap/B,unwrap__h3turbo__t2,A,motion,5,FAIL,cloth lifts with bow still tied; extra string pieces then vanish,setA/motion/unwrap__h3turbo__t2.mp4
+aebf,AM-unwrap/B,unwrap__h3turbo__t2,A,motion,5,FAIL,bow never unties then string breaks up and vanishes; cloth jumps to open; camera still,setA/motion/unwrap__h3turbo__t2.mp4
+a9d4,AM-unwrap/C,unwrap__h3turbo__t1,A,motion,4,FAIL,string passes through box; bundle floats without a supporting hand,setA/motion/unwrap__h3turbo__t1.mp4
+aebf,AM-unwrap/C,unwrap__h3turbo__t1,A,motion,4,FAIL,bundle floats with no hand under it; second string remains then vanishes,setA/motion/unwrap__h3turbo__t1.mp4
+a9d4,AM-unwrap/D,unwrap__sd15__t1,A,motion,6,PASS,cloth peels with bow still tied; string gone at end,setA/motion/unwrap__sd15__t1.mp4
+aebf,AM-unwrap/D,unwrap__sd15__t1,A,motion,5,FAIL,cloth lifts off like a lid with string still tied; string then vanishes,setA/motion/unwrap__sd15__t1.mp4
+a9d4,AM-unwrap/E,unwrap__mischief2__t2,A,motion,4,FAIL,bundle opens like a lidded box; ribbon appears under book,setA/motion/unwrap__mischief2__t2.mp4
+aebf,AM-unwrap/E,unwrap__mischief2__t2,A,motion,4,FAIL,cloth opens like a box lid with string on; ribbon and gold ornament appear on book; strong push-in,setA/motion/unwrap__mischief2__t2.mp4
+a9d4,AM-unwrap/F,unwrap__sd15__t2,A,motion,5,FAIL,cloth opens through tied string; string mostly vanishes,setA/motion/unwrap__sd15__t2.mp4
+aebf,AM-unwrap/F,unwrap__sd15__t2,A,motion,5,FAIL,cloth opens while string still tied; string then vanishes; camera still,setA/motion/unwrap__sd15__t2.mp4
+a9d4,AM-unwrap/G,unwrap__veolite__t1,A,motion,5,FAIL,tied string vanishes; cloth splits to both sides then right part gone,setA/motion/unwrap__veolite__t1.mp4
+aebf,AM-unwrap/G,unwrap__veolite__t1,A,motion,7,PASS,most believable opening; string still on as cloth opens then vanishes; right part of cloth gone,setA/motion/unwrap__veolite__t1.mp4
+a9d4,AM-unwrap/H,unwrap__kling3__t1,A,motion,2,FAIL,second green box appears beside cloth; book never set down,setA/motion/unwrap__kling3__t1.mp4
+aebf,AM-unwrap/H,unwrap__kling3__t1,A,motion,2,FAIL,extra green box appears; string passes through bundle; book never set down,setA/motion/unwrap__kling3__t1.mp4
+a965,AT-fox/A,fox__ltx__t1,A,talk,2,FAIL,gibberish captions; smoke appears; man slides and turns; nose and cheek edges show,setA/talk/fox__ltx__t1.mp4
+ab85,AT-fox/A,fox__ltx__t1,A,talk,1,FAIL,gibberish captions; man drifts out of place; smoke appears; facial lines show; mouth barely reads,setA/talk/fox__ltx__t1.mp4
+a965,AT-fox/B,fox__h3turbo__t2,A,talk,6,FAIL,floating white teeth bar and pale muzzle-like lip patch,setA/talk/fox__h3turbo__t2.mp4
+ab85,AT-fox/B,fox__h3turbo__t2,A,talk,5,FAIL,bright detached teeth sliver and ring-shaped muzzle-like mouth,setA/talk/fox__h3turbo__t2.mp4
+a965,AT-fox/C,fox__h3turbo480__t1,A,talk,8,PASS,lip patch slightly odd; faint teeth line,setA/talk/fox__h3turbo480__t1.mp4
+ab85,AT-fox/C,fox__h3turbo480__t1,A,talk,7,PASS,mouth patch slightly odd; faint teeth glint in a few frames,setA/talk/fox__h3turbo480__t1.mp4
+a965,AT-fox/D,fox__klingav__t1,A,talk,2,FAIL,large gibberish caption; mouth barely moves,setA/talk/fox__klingav__t1.mp4
+ab85,AT-fox/D,fox__klingav__t1,A,talk,2,FAIL,large gibberish caption; mouth never moves; hand held out almost throughout,setA/talk/fox__klingav__t1.mp4
+a965,AT-fox/E,fox__heygen__t2,A,talk,8,PASS,open palm looks slightly stubby in one frame,setA/talk/fox__heygen__t2.mp4
+ab85,AT-fox/E,fox__heygen__t2,A,talk,7,PASS,mouth small and dim; movement subtle,setA/talk/fox__heygen__t2.mp4
+a965,AT-fox/F,fox__h3turbo__t1,A,talk,5,FAIL,white teeth bar; pale lip patch stays to the end,setA/talk/fox__h3turbo__t1.mp4
+ab85,AT-fox/F,fox__h3turbo__t1,A,talk,4,FAIL,bright detached teeth sliver; ring-shaped mouth stays open at the end,setA/talk/fox__h3turbo__t1.mp4
+a965,AT-fox/G,fox__heygen__t1,A,talk,8,PASS,open palm looks slightly stubby in one frame,setA/talk/fox__heygen__t1.mp4
+ab85,AT-fox/G,fox__heygen__t1,A,talk,7,PASS,mouth small and dim; hand not fully settled at end,setA/talk/fox__heygen__t1.mp4
+a965,AT-fox/H,fox__klingav__t2,A,talk,2,FAIL,large gibberish caption; mouth barely moves,setA/talk/fox__klingav__t2.mp4
+ab85,AT-fox/H,fox__klingav__t2,A,talk,2,FAIL,large gibberish caption; mouth never moves; hand held out almost throughout,setA/talk/fox__klingav__t2.mp4
+a965,AT-tariq/A,tariq__h3turbo__t1,A,talk,8,PASS,tiny speck in face already in start picture,setA/talk/tariq__h3turbo__t1.mp4
+ab85,AT-tariq/A,tariq__h3turbo__t1,A,talk,8,PASS,tiny faint speck in black face; otherwise clean,setA/talk/tariq__h3turbo__t1.mp4
+a965,AT-tariq/B,tariq__klingav__t1,A,talk,2,FAIL,gibberish caption; wide grin; hand waves too much,setA/talk/tariq__klingav__t1.mp4
+ab85,AT-tariq/B,tariq__klingav__t1,A,talk,2,FAIL,gibberish caption; grin-like mouth; large repeated hand waving,setA/talk/tariq__klingav__t1.mp4
+a965,AT-tariq/C,tariq__heygen__t2,A,talk,8,PASS,hand passes close over mug; tiny speck in face from start picture,setA/talk/tariq__heygen__t2.mp4
+ab85,AT-tariq/C,tariq__heygen__t2,A,talk,7,PASS,mouth opens only slightly; tiny light speck in black face; hand passes over mug,setA/talk/tariq__heygen__t2.mp4
+a965,AT-tariq/D,tariq__heygen__t1,A,talk,7,PASS,mouth movement small; speck in face slightly brighter than in others,setA/talk/tariq__heygen__t1.mp4
+ab85,AT-tariq/D,tariq__heygen__t1,A,talk,7,PASS,mouth opens only slightly; tiny light speck in black face,setA/talk/tariq__heygen__t1.mp4
+a965,AT-tariq/E,tariq__ltx__t1,A,talk,1,FAIL,eyes appear; gibberish caption; man looms closer; hat changes; grin with teeth,setA/talk/tariq__ltx__t1.mp4
+ab85,AT-tariq/E,tariq__ltx__t1,A,talk,1,FAIL,eyes visible; gibberish caption; leans and grows in frame; teeth and exaggerated lips; no real gesture,setA/talk/tariq__ltx__t1.mp4
+a965,AT-tariq/F,tariq__h3turbo480__t1,A,talk,8,PASS,tiny speck in face already in start picture,setA/talk/tariq__h3turbo480__t1.mp4
+ab85,AT-tariq/F,tariq__h3turbo480__t1,A,talk,8,PASS,none significant,setA/talk/tariq__h3turbo480__t1.mp4
+a965,AT-tariq/G,tariq__klingav__t2,A,talk,2,FAIL,gibberish caption; hand hovers without purpose; head tilts,setA/talk/tariq__klingav__t2.mp4
+ab85,AT-tariq/G,tariq__klingav__t2,A,talk,2,FAIL,gibberish caption; hand left hovering; head sways; light speck in face,setA/talk/tariq__klingav__t2.mp4
+a965,AT-tariq/H,tariq__h3turbo__t2,A,talk,8,PASS,very slight push in; tiny speck in face from start picture,setA/talk/tariq__h3turbo__t2.mp4
+ab85,AT-tariq/H,tariq__h3turbo__t2,A,talk,8,PASS,faint teeth and tiny speck in black face; slight size drift,setA/talk/tariq__h3turbo__t2.mp4
+a438,B-pass/A,pass__muse2__t1,B,pictures,5,FAIL,older man's hand is a fingerless lump; other man's hand black like a glove,setB/pictures/pass__muse2__t1.png
+ab10,B-pass/A,pass__muse2__t1,B,pictures,4,FAIL,older man's hands are fingerless lumps; coat man's hand black,setB/pictures/pass__muse2__t1.png
+a438,B-pass/B,pass__flux31fast__t1,B,pictures,6,FAIL,book open and being read not held out; wine bottles in kitchen,setB/pictures/pass__flux31fast__t1.png
+ab10,B-pass/B,pass__flux31fast__t1,B,pictures,6,FAIL,wine bottles in kitchen; book open and read not held out,setB/pictures/pass__flux31fast__t1.png
+a438,B-pass/C,pass__flux31__t1,B,pictures,6,FAIL,book open and being read not held out,setB/pictures/pass__flux31__t1.png
+ab10,B-pass/C,pass__flux31__t1,B,pictures,8,PASS,book open and read not held out; faint rim on face edge,setB/pictures/pass__flux31__t1.png
+a438,B-pass/D,pass__gpt26__t1,B,pictures,8,PASS,none; faint shading in his face stays in shadow,setB/pictures/pass__gpt26__t1.png
+ab10,B-pass/D,pass__gpt26__t1,B,pictures,9,PASS,none; faint rim on face edge,setB/pictures/pass__gpt26__t1.png
+a438,B-pass/E,pass__kling4__t1,B,pictures,6,FAIL,book open and being read; book brown not red; dull and dark,setB/pictures/pass__kling4__t1.png
+ab10,B-pass/E,pass__kling4__t1,B,pictures,7,PASS,book open and read not held out; a little dark and flat,setB/pictures/pass__kling4__t1.png
+a438,B-pass/F,pass__nbpro__t1,B,pictures,4,FAIL,his nose edge shows; layout ignored; book open; false lettering on newspaper,setB/pictures/pass__nbpro__t1.png
+ab10,B-pass/F,pass__nbpro__t1,B,pictures,7,PASS,camera too far back; book open and read not held out,setB/pictures/pass__nbpro__t1.png
+a438,B-reach/A,reach__kling4__t1,B,pictures,5,FAIL,hands solid black like gloves; profile outline readable,setB/pictures/reach__kling4__t1.png
+ab10,B-reach/A,reach__kling4__t1,B,pictures,5,FAIL,hands solid black like gloves; odd bulging chin,setB/pictures/reach__kling4__t1.png
+a438,B-reach/B,reach__muse2__t1,B,pictures,7,PASS,hair too light; no shirt cuffs; bundle yellowish,setB/pictures/reach__muse2__t1.png
+ab10,B-reach/B,reach__muse2__t1,B,pictures,8,PASS,bundle more yellow than green,setB/pictures/reach__muse2__t1.png
+a438,B-reach/C,reach__flux31fast__t1,B,pictures,5,FAIL,nose and brow lit in profile,setB/pictures/reach__flux31fast__t1.png
+ab10,B-reach/C,reach__flux31fast__t1,B,pictures,4,FAIL,lit nose and brow profile,setB/pictures/reach__flux31fast__t1.png
+a438,B-reach/D,reach__flux31__t1,B,pictures,4,FAIL,profile readable; duplicate bundle on second shelf,setB/pictures/reach__flux31__t1.png
+ab10,B-reach/D,reach__flux31__t1,B,pictures,3,FAIL,profile line; second bundle on back shelf,setB/pictures/reach__flux31__t1.png
+a438,B-reach/E,reach__gpt26__t1,B,pictures,6,FAIL,nose and lips profile outline readable; no beard,setB/pictures/reach__gpt26__t1.png
+ab10,B-reach/E,reach__gpt26__t1,B,pictures,5,FAIL,nose and lips profile in silhouette,setB/pictures/reach__gpt26__t1.png
+a438,B-reach/F,reach__nbpro__t1,B,pictures,5,FAIL,profile outline shows; false lettering on fridge; flatter comic look,setB/pictures/reach__nbpro__t1.png
+ab10,B-reach/F,reach__nbpro__t1,B,pictures,6,FAIL,nose profile in silhouette; fake lettering on fridge,setB/pictures/reach__nbpro__t1.png
+a438,B-tariq/A,tariq__gpt26__t1,B,pictures,9,PASS,none,setB/pictures/tariq__gpt26__t1.png
+ab10,B-tariq/A,tariq__gpt26__t1,B,pictures,9,PASS,none; newspaper marks unreadable,setB/pictures/tariq__gpt26__t1.png
+a438,B-tariq/B,tariq__flux31fast__t1,B,pictures,6,FAIL,figure and table copied from reference; layout angle ignored; wine bottles; two newspapers,setB/pictures/tariq__flux31fast__t1.png
+ab10,B-tariq/B,tariq__flux31fast__t1,B,pictures,6,FAIL,wine bottles on the counter,setB/pictures/tariq__flux31fast__t1.png
+a438,B-tariq/C,tariq__nbpro__t1,B,pictures,3,FAIL,nose and brow and cheeks readable; false headline lettering,setB/pictures/tariq__nbpro__t1.png
+ab10,B-tariq/C,tariq__nbpro__t1,B,pictures,4,FAIL,nose brow and eye sockets readable; newspaper letters,setB/pictures/tariq__nbpro__t1.png
+a9d4,BM-pass/A,rich_pass__sd15_1080__t1,B,motion,7,PASS,faint cheek lines on coat man from start picture,setB/motion/rich_pass__sd15_1080__t1.mp4
+aebf,BM-pass/A,rich_pass__sd15_1080__t1,B,motion,8,PASS,none serious; slight push-in,setB/motion/rich_pass__sd15_1080__t1.mp4
+a9d4,BM-pass/B,rich_pass__sd15__t1,B,motion,7,PASS,slow push crops lamp and second mug; faint cheek lines,setB/motion/rich_pass__sd15__t1.mp4
+aebf,BM-pass/B,rich_pass__sd15__t1,B,motion,7,PASS,mild push-in; second mug slides out of frame,setB/motion/rich_pass__sd15__t1.mp4
+a9d4,BM-pass/C,rich_pass__h3turbo_1080__t1,B,motion,8,PASS,faint cheek lines on coat man from start picture,setB/motion/rich_pass__h3turbo_1080__t1.mp4
+aebf,BM-pass/C,rich_pass__h3turbo_1080__t1,B,motion,8,PASS,none serious; slight push-in,setB/motion/rich_pass__h3turbo_1080__t1.mp4
+a9d4,BM-pass/D,rich_pass__kling3__t1,B,motion,7,PASS,book color brightens then darkens; pale jar appears by stove,setB/motion/rich_pass__kling3__t1.mp4
+aebf,BM-pass/D,rich_pass__kling3__t1,B,motion,6,FAIL,older man slight nose edge frames 3-5; camera steady,setB/motion/rich_pass__kling3__t1.mp4
+a9d4,BM-pass/E,rich_pass__mischief2__t1,B,motion,4,FAIL,older man's nose profile readable; heavy push crops both men,setB/motion/rich_pass__mischief2__t1.mp4
+aebf,BM-pass/E,rich_pass__mischief2__t1,B,motion,4,FAIL,older man nose profile; strong push-in crops him and loses the notebook,setB/motion/rich_pass__mischief2__t1.mp4
+a9d4,BM-reach/A,rich_reach__mischief2__t1,B,motion,4,FAIL,nose lips and chin profile clear; strong camera push,setB/motion/rich_reach__mischief2__t1.mp4
+aebf,BM-reach/A,rich_reach__mischief2__t1,B,motion,2,FAIL,sharp nose and lips profile; strong push-in crops him,setB/motion/rich_reach__mischief2__t1.mp4
+a9d4,BM-reach/B,rich_reach__kling3__t1,B,motion,5,FAIL,white pot appears on fridge; nose bump late,setB/motion/rich_reach__kling3__t1.mp4
+aebf,BM-reach/B,rich_reach__kling3__t1,B,motion,4,FAIL,small nose profile; white mug appears on fridge,setB/motion/rich_reach__kling3__t1.mp4
+a9d4,BM-reach/C,rich_reach__sd15_1080__t1,B,motion,5,FAIL,nose and lips profile readable at end,setB/motion/rich_reach__sd15_1080__t1.mp4
+aebf,BM-reach/C,rich_reach__sd15_1080__t1,B,motion,4,FAIL,nose and lips profile in last frame,setB/motion/rich_reach__sd15_1080__t1.mp4
+a9d4,BM-reach/D,rich_reach__h3turbo_1080__t1,B,motion,4,FAIL,full profile readable in last frames,setB/motion/rich_reach__h3turbo_1080__t1.mp4
+aebf,BM-reach/D,rich_reach__h3turbo_1080__t1,B,motion,4,FAIL,nose profile frames 6-8,setB/motion/rich_reach__h3turbo_1080__t1.mp4
+a9d4,BM-reach/E,rich_reach__sd15__t1,B,motion,4,FAIL,full profile readable in last frames,setB/motion/rich_reach__sd15__t1.mp4
+aebf,BM-reach/E,rich_reach__sd15__t1,B,motion,4,FAIL,nose profile frames 7-8,setB/motion/rich_reach__sd15__t1.mp4
+a965,BT-tariq/A,rich_tariq__klingav__t1,B,talk,2,FAIL,gibberish caption; picture darkens,setB/talk/rich_tariq__klingav__t1.mp4
+ab85,BT-tariq/A,rich_tariq__klingav__t1,B,talk,2,FAIL,gibberish caption; hand raised repeatedly and left in the air; mouth dim,setB/talk/rich_tariq__klingav__t1.mp4
+a965,BT-tariq/B,rich_tariq__heygen__t1,B,talk,8,PASS,gesture hand crosses mug and is a little soft,setB/talk/rich_tariq__heygen__t1.mp4
+ab85,BT-tariq/B,rich_tariq__heygen__t1,B,talk,8,PASS,hand briefly crosses close to mug; mouth a little dim,setB/talk/rich_tariq__heygen__t1.mp4
+a965,BT-tariq/C,rich_tariq__h3turbo_1080__t1,B,talk,8,PASS,upper teeth show in a few frames; slightly grin-like,setB/talk/rich_tariq__h3turbo_1080__t1.mp4
+ab85,BT-tariq/C,rich_tariq__h3turbo_1080__t1,B,talk,8,PASS,faint teeth in a few frames,setB/talk/rich_tariq__h3turbo_1080__t1.mp4
+a965,BT-tariq/D,rich_tariq__omni15__t1,B,talk,1,FAIL,full face revealed; stray third hand with cup appears; camera pushes in,setB/talk/rich_tariq__omni15__t1.mp4
+ab85,BT-tariq/D,rich_tariq__omni15__t1,B,talk,1,FAIL,full face revealed; extra stranger hand with cup appears; camera pushes in; no gesture,setB/talk/rich_tariq__omni15__t1.mp4
+a965,BT-tariq/E,rich_tariq__omni2__t1,B,talk,5,FAIL,faint brow and forehead lines appear; lower face lightens; mug grip changes,setB/talk/rich_tariq__omni2__t1.mp4
+ab85,BT-tariq/E,rich_tariq__omni2__t1,B,talk,6,PASS,borderline: faint brow-like lines under cap; hand on mug shifts grip late,setB/talk/rich_tariq__omni2__t1.mp4
+a1e8,M2-street/A,street__sd15__t3,A,motion,7,PASS,coat hem flares widely side to side; camera follows,setA/motion/street__sd15__t3.mp4
+a1e8,M2-street/B,street__sd15__t1,A,motion,8,PASS,no clear fault; camera follows gently,setA/motion/street__sd15__t1.mp4
+a1e8,M2-street/C,street__sd1fast__t3,A,motion,6,PASS,coat gains shiny folds; faint thin orange marks appear on wet ground beside him,setA/motion/street__sd1fast__t3.mp4
+a1e8,M2-street/D,street__h3turbo__t3,A,motion,8,PASS,no clear fault; he gains distance naturally,setA/motion/street__h3turbo__t3.mp4
+a1e8,M2-street/E,street__sd1fast__t2,A,motion,6,PASS,belt or waist seam appears on coat from frame 2; coat sheen changes,setA/motion/street__sd1fast__t2.mp4
+a1e8,M2-takedown/A,backfix__sd15__t2,A,motion,4,FAIL,turns side-on; brow and nose profile readable from frame 6 to end,setA/motion/backfix__sd15__t2.mp4
+a1e8,M2-takedown/B,backfix__h3turbo__t2,A,motion,4,FAIL,turns side-on; brow and nose profile readable from frame 6 to end,setA/motion/backfix__h3turbo__t2.mp4
+a1e8,M2-takedown/C,backfix__sd15__t1,A,motion,4,FAIL,turns side-on; nose profile readable from frame 6 to end; thin wall corner line appears in frame 7,setA/motion/backfix__sd15__t1.mp4
+a1e8,M2-takedown/D,backfix__h3turbo__t1,A,motion,4,FAIL,turns side-on; brow and nose profile readable from frame 6 to end,setA/motion/backfix__h3turbo__t1.mp4
+a1e8,M2-tariq/A,tariq__sd1fast__t2,A,motion,8,PASS,small head dip and finger lift; cap crown turns slightly pointed,setA/motion/tariq__sd1fast__t2.mp4
+a1e8,M2-tariq/B,tariq__sd15__t1,A,motion,8,PASS,small head dip and finger lift; cap crown turns slightly pointed,setA/motion/tariq__sd15__t1.mp4
+a1e8,M2-tariq/C,tariq__sd1fast__t1,A,motion,7,PASS,very little movement; cap crown turns slightly pointed,setA/motion/tariq__sd1fast__t1.mp4
+affc,P2-foxstand/A,foxstand__gpt26__t3,A,pictures,8,PASS,second bundle on shelf from reference; lamp touches his head; thin rim light on cheek,setA/pictures/foxstand__gpt26__t3.png
+affc,P2-foxstand/B,foxstand__nbpro__t2,A,pictures,3,FAIL,big shelf plank floats across the room into his head; lit profile and nose line; extra table and stray panels by his legs; second bundle; kitchen reference copied,setA/pictures/foxstand__nbpro__t2.png
+affc,P2-foxstand/C,foxstand__gpt26__t2,A,pictures,8,PASS,second bundle on top of cabinet from reference; thin rim light on cheek,setA/pictures/foxstand__gpt26__t2.png
+affc,P2-pass/A,pass__nbpro__t2,A,pictures,5,FAIL,red book is open with inner pages showing; he reads it instead of offering it; flatter color,setA/pictures/pass__nbpro__t2.png
+affc,P2-pass/B,pass__gpt26__t2,A,pictures,6,FAIL,coat man's nose and lips faintly readable; older man's nose edge and lip show; book held not offered,setA/pictures/pass__gpt26__t2.png
+affc,P2-pass/C,pass__gpt26__t3,A,pictures,8,PASS,book held close rather than held out; red a little bright,setA/pictures/pass__gpt26__t3.png
+affc,P2-reach/A,reach__gpt26__t3,A,pictures,5,FAIL,nose and lip profile line readable against the lit counter; hands touch shelf edge not bundle,setA/pictures/reach__gpt26__t3.png
+affc,P2-street/A,street__gpt26__t3,A,pictures,9,PASS,bundles pale instead of green,setA/pictures/street__gpt26__t3.png
+affc,P2-street/B,street__gpt26__t2,A,pictures,9,PASS,bundles pale and upright like books,setA/pictures/street__gpt26__t2.png
+affc,P2-street/C,street__nbpro__t2,A,pictures,4,FAIL,head turned with lit profile and nose readable; stands still instead of walking; faint rain streaks in sky,setA/pictures/street__nbpro__t2.png
+affc,P2-tariq/A,tariq__nbpro__t2,A,pictures,6,FAIL,bundle reads as a book with page edges and tips off the shelf; straight-on camera instead of layout; flat wall,setA/pictures/tariq__nbpro__t2.png
+affc,P2-tariq/B,tariq__gpt26__t2,A,pictures,9,PASS,none (mouth in shadow only),setA/pictures/tariq__gpt26__t2.png
+affc,P2-tariq/C,tariq__gpt26__t3,A,pictures,9,PASS,none (mouth in shadow only),setA/pictures/tariq__gpt26__t3.png
+affc,P2-unwrap/A,unwrap__nbpro__t2,A,pictures,4,FAIL,lit nose and lip profile at top; second table with cup behind; odd bottle or sleeve shape at left; kitchen reference copied,setA/pictures/unwrap__nbpro__t2.png
+affc,P2-unwrap/B,unwrap__gpt26__t2,A,pictures,9,PASS,none (face out of frame),setA/pictures/unwrap__gpt26__t2.png
+affc,P2-unwrap/C,unwrap__gpt26__t3,A,pictures,9,PASS,none (only beard edge shows),setA/pictures/unwrap__gpt26__t3.png
+a1e8,T2-fox/A,foxlong__heygen__t1,A,talk,7,PASS,thin teeth glints; mouth subtle; gesture brief,setA/talk/foxlong__heygen__t1.mp4
+a1e8,T2-fox/B,fox__h3turbo480__t2,A,talk,6,FAIL,fingers stubby and fused in frame 7; pale chin patch grows and shrinks while talking,setA/talk/fox__h3turbo480__t2.mp4
+a1e8,T2-fox/C,fox__heygen__t3,A,talk,5,FAIL,hand curls into mitten shape with stubby fingers in frame 7; mouth movement faint,setA/talk/fox__heygen__t3.mp4
+a1e8,T2-fox/D,foxlong__h3turbo__t1,A,talk,6,FAIL,bright pale patch under lip pops in and out; bright teeth sliver; ends with hand still raised,setA/talk/foxlong__h3turbo__t1.mp4

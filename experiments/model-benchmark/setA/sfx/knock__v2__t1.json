@@ -1,0 +1,17 @@
+{
+  "file": "knock__v2__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/sound-effects/v2",
+  "request": {
+    "text": "Three calm knocks of a knuckle on an old wooden bedroom door, close, quiet hallway at night, no voices, no music",
+    "duration_seconds": 3
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.006,
+  "date": "2026-12-25T14:03:07",
+  "seconds": 3.6,
+  "budget": "model-benchmark",
+  "note": "knock__v2__t1",
+  "request_id": "01a2ae95-d16b-7272-ac6f-b4fcb17af2c6"
+}

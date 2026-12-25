@@ -1,0 +1,406 @@
+{
+ "text": "Allah doesn't say, it just is. He says, \"Won't they think carefully about the Quran? If it came from anyone but Allah, they would find many contradictions in it",
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "words": [
+  {
+   "text": "Allah",
+   "start": 0.12,
+   "end": 0.46,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.5,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "doesn't",
+   "start": 0.52,
+   "end": 0.8,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 0.9,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "say,",
+   "start": 0.9,
+   "end": 1.2,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.54,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "it",
+   "start": 1.54,
+   "end": 1.6,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.68,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "just",
+   "start": 1.68,
+   "end": 1.94,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 2.08,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "is.",
+   "start": 2.08,
+   "end": 2.44,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 2.44,
+   "end": 2.44,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "He",
+   "start": 3.6,
+   "end": 3.7,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 3.7,
+   "end": 3.78,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "says,",
+   "start": 3.78,
+   "end": 4.08,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 4.08,
+   "end": 4.1,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "\"Won't",
+   "start": 4.1,
+   "end": 5.56,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 5.56,
+   "end": 5.6,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "they",
+   "start": 5.6,
+   "end": 5.74,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 5.74,
+   "end": 5.8,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "think",
+   "start": 5.8,
+   "end": 6.02,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 6.02,
+   "end": 6.12,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "carefully",
+   "start": 6.12,
+   "end": 6.52,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 6.52,
+   "end": 6.54,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "about",
+   "start": 6.54,
+   "end": 6.7,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 6.7,
+   "end": 6.72,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "the",
+   "start": 6.72,
+   "end": 6.8,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 6.8,
+   "end": 6.84,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "Quran?",
+   "start": 6.84,
+   "end": 7.24,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 7.24,
+   "end": 7.26,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "If",
+   "start": 8.4,
+   "end": 8.46,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 8.46,
+   "end": 8.48,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "it",
+   "start": 8.48,
+   "end": 8.54,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 8.54,
+   "end": 8.6,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "came",
+   "start": 8.6,
+   "end": 8.76,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 8.76,
+   "end": 8.78,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "from",
+   "start": 8.78,
+   "end": 8.88,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 8.88,
+   "end": 8.92,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "anyone",
+   "start": 8.92,
+   "end": 9.14,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 9.14,
+   "end": 9.18,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "but",
+   "start": 9.18,
+   "end": 9.26,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 9.26,
+   "end": 9.32,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "Allah,",
+   "start": 9.32,
+   "end": 9.64,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 9.64,
+   "end": 9.64,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "they",
+   "start": 10.42,
+   "end": 10.52,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 10.52,
+   "end": 10.54,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "would",
+   "start": 10.54,
+   "end": 10.66,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 10.66,
+   "end": 10.72,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "find",
+   "start": 10.72,
+   "end": 10.96,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 10.96,
+   "end": 11.1,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "many",
+   "start": 11.1,
+   "end": 11.34,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 11.34,
+   "end": 11.4,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "contradictions",
+   "start": 11.4,
+   "end": 12.04,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 12.04,
+   "end": 12.08,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "in",
+   "start": 12.08,
+   "end": 12.14,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 12.14,
+   "end": 12.18,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "it",
+   "start": 12.18,
+   "end": 12.24,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  }
+ ]
+}

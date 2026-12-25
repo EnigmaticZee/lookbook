@@ -1,0 +1,23 @@
+{
+  "file": "fox__h3turbo480__t2.mp4",
+  "service": "fal.ai",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "request": {
+    "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. The man in the coat is the one speaking. His hand by the table lifts a little and opens, palm up, on the last question, then settles. The other hand holding the red book stays still.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfb3/j-EjtNALWt8d5Y0sB8XFr_talk_fox.jpg",
+    "target_audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/ZwyFrIXlSDGizzolE8LAL_talk_fox.wav",
+    "resolution": "480P",
+    "prompt_expansion_mode": "disabled",
+    "duration": 3.67
+  },
+  "local_inputs": {
+    "line": "setA/voice/f6__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.1093,
+  "date": "2026-12-25T14:09:45",
+  "seconds": 7.3,
+  "budget": "model-benchmark",
+  "note": "benchmark talk fox h3turbo480 take 2",
+  "request_id": "01a2ae9b-d8b1-7e41-992e-cf21b4300aef"
+}

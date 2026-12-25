@@ -1,0 +1,25 @@
+{
+  "file": "mug__annex__t1_fix.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "Painted-noir graphic-novel style exactly as in the image. Edit this image: change only the head of the man in the cap: he now looks straight away from us toward the far cabinets, so we see only the back of his knitted cap, grey hair under it and his collar: no ear, no cheek, no face, no profile. Keep everything else exactly the same. No text, letters or numbers. No borders, no signature.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e25c/O5ltdq98Z6HxpUS7ib3A0_mug__annex__t1.png"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "from": "mug__annex__t1"
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:53:15",
+  "seconds": 32.4,
+  "budget": "model-benchmark",
+  "note": "three-way Annex head turned away",
+  "request_id": "01a2aefa-3628-76c2-afaf-e58ea0aad819"
+}

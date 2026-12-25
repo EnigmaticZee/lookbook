@@ -1,0 +1,17 @@
+{
+  "file": "unwrap__sonilo__t1.m4a",
+  "service": "fal.ai",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "request": {
+    "prompt": "Thin string pulled loose, then soft cotton cloth folded open around a hardback book on a wooden table, close and quiet, no voices, no music",
+    "duration": 4
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0072,
+  "date": "2026-12-25T14:03:20",
+  "seconds": 9.8,
+  "budget": "model-benchmark",
+  "note": "unwrap__sonilo__t1",
+  "request_id": "01a2ae95-eda2-7431-b66c-045f7d47a730"
+}

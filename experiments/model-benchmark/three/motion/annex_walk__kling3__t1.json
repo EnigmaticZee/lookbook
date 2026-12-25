@@ -1,0 +1,23 @@
+{
+  "file": "annex_walk__kling3__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. The man in the long coat, seen from behind, walks slowly away down the wet street with natural steps, coat hem moving, reflections shimmering on the stone. He never turns around. Static camera, very slow push in. Clear air.",
+    "start_image_url": "https://v3b.fal.media/files/b/0ab7e261/LyZZRFhm_5j08RZ6hwDuv_start_annex_walk.jpg",
+    "duration": "5",
+    "generate_audio": false,
+    "negative_prompt": "morphing, warped face, extra fingers, extra hands, extra people, text, letters, captions, rain streaks indoors, smile",
+    "cfg_scale": 0.5
+  },
+  "local_inputs": {
+    "start": "walk__annex__t1"
+  },
+  "seed": null,
+  "cost_usd_est": 0.42,
+  "date": "2026-12-25T15:54:46",
+  "seconds": 72.3,
+  "budget": "model-benchmark",
+  "note": "three-way Annex motion walk kling3",
+  "request_id": "01a2aefa-fca0-7c72-b21c-650d99662c5d"
+}

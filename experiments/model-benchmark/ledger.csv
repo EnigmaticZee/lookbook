@@ -1,0 +1,389 @@
+date,budget,model,cost_usd,running_usd,outputs,note
+2026-12-25T13:52:55,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.1200,setA/pictures/reach__gpt26__t1.png,benchmark A picture reach gpt26 take 1
+2026-12-25T13:52:55,model-benchmark,google/nano-banana-3/edit,0.0500,0.0500,setA/pictures/reach__nb3_1k__t1.png,benchmark A picture reach nb3_1k take 1
+2026-12-25T13:52:55,model-benchmark,fal-ai/nano-banana-2/edit,0.0800,0.0800,setA/pictures/reach__nb2_1k__t1.png,benchmark A picture reach nb2_1k take 1
+2026-12-25T13:52:55,model-benchmark,meta/muse-image-2/edit,0.0100,0.0100,setA/pictures/reach__muse2__t1.png,benchmark A picture reach muse2 take 1
+2026-12-25T13:53:01,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.0400,setA/pictures/reach__flux31fast__t1.png,benchmark A picture reach flux31fast take 1
+2026-12-25T13:53:05,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.0600,setA/pictures/reach__flux31__t1.png,benchmark A picture reach flux31 take 1
+2026-12-25T13:53:07,model-benchmark,google/nano-banana-3/edit,0.0700,0.0700,setA/pictures/reach__nb3__t1.png,benchmark A picture reach nb3 take 1
+2026-12-25T13:53:13,model-benchmark,bytedance/seedream/v5.5/edit,0.0885,0.0885,setA/pictures/reach__seedream55__t1.png,benchmark A picture reach seedream55 take 1
+2026-12-25T13:53:17,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.1500,setA/pictures/reach__nbpro__t1.png,benchmark A picture reach nbpro take 1
+2026-12-25T13:53:32,model-benchmark,kling/v4/image-to-image,0.0720,0.0720,setA/pictures/reach__kling4__t1.png,benchmark A picture reach kling4 take 1
+2026-12-25T13:54:50,model-benchmark,alibaba/qwen-image-3/edit,0.0750,0.0750,setA/pictures/reach__qwen3__t1.png,benchmark A picture reach qwen3 take 1
+2026-12-25T13:55:14,model-benchmark,google/nano-banana-3/edit,0.0550,0.8705,setA/pictures/pass__nb3_1k__t1.png,benchmark A picture pass nb3_1k take 1
+2026-12-25T13:55:16,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.9355,setA/pictures/unwrap__gpt26__t1.png,benchmark A picture unwrap gpt26 take 1
+2026-12-25T13:55:16,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.9355,setA/pictures/street__gpt26__t1.png,benchmark A picture street gpt26 take 1
+2026-12-25T13:55:17,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.9355,setA/pictures/tariq__gpt26__t1.png,benchmark A picture tariq gpt26 take 1
+2026-12-25T13:55:18,model-benchmark,meta/muse-image-2/edit,0.0100,0.8255,setA/pictures/reach__muse2__t2.png,benchmark A picture reach muse2 take 2
+2026-12-25T13:55:18,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.9355,setA/pictures/reach__gpt26__t2.png,benchmark A picture reach gpt26 take 2
+2026-12-25T13:55:19,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,0.9355,setA/pictures/pass__gpt26__t1.png,benchmark A picture pass gpt26 take 1
+2026-12-25T13:55:19,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.8755,setA/pictures/tariq__flux31__t1.png,benchmark A picture tariq flux31 take 1
+2026-12-25T13:55:20,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.8555,setA/pictures/pass__flux31fast__t1.png,benchmark A picture pass flux31fast take 1
+2026-12-25T13:55:20,model-benchmark,meta/muse-image-2/edit,0.0100,0.8255,setA/pictures/street__muse2__t1.png,benchmark A picture street muse2 take 1
+2026-12-25T13:55:20,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.8555,setA/pictures/street__flux31fast__t1.png,benchmark A picture street flux31fast take 1
+2026-12-25T13:55:21,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.8755,setA/pictures/reach__flux31__t2.png,benchmark A picture reach flux31 take 2
+2026-12-25T13:55:21,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.8555,setA/pictures/reach__flux31fast__t2.png,benchmark A picture reach flux31fast take 2
+2026-12-25T13:55:22,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.8555,setA/pictures/unwrap__flux31fast__t1.png,benchmark A picture unwrap flux31fast take 1
+2026-12-25T13:55:22,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.8755,setA/pictures/street__flux31__t1.png,benchmark A picture street flux31 take 1
+2026-12-25T13:55:22,model-benchmark,meta/muse-image-2/edit,0.0100,0.8255,setA/pictures/unwrap__muse2__t1.png,benchmark A picture unwrap muse2 take 1
+2026-12-25T13:55:23,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,0.8555,setA/pictures/tariq__flux31fast__t1.png,benchmark A picture tariq flux31fast take 1
+2026-12-25T13:55:25,model-benchmark,meta/muse-image-2/edit,0.0100,0.8255,setA/pictures/pass__muse2__t1.png,benchmark A picture pass muse2 take 1
+2026-12-25T13:55:26,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.8755,setA/pictures/pass__flux31__t1.png,benchmark A picture pass flux31 take 1
+2026-12-25T13:55:28,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,0.8755,setA/pictures/unwrap__flux31__t1.png,benchmark A picture unwrap flux31 take 1
+2026-12-25T13:55:31,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.9655,setA/pictures/street__nbpro__t1.png,benchmark A picture street nbpro take 1
+2026-12-25T13:55:32,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.9655,setA/pictures/tariq__nbpro__t1.png,benchmark A picture tariq nbpro take 1
+2026-12-25T13:55:33,model-benchmark,meta/muse-image-2/edit,0.0100,1.2405,setA/pictures/tariq__muse2__t1.png,benchmark A picture tariq muse2 take 1
+2026-12-25T13:55:34,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.9655,setA/pictures/unwrap__nbpro__t1.png,benchmark A picture unwrap nbpro take 1
+2026-12-25T13:55:35,model-benchmark,bytedance/seedream/v5.5/edit,0.0885,0.9040,setA/pictures/pass__seedream55__t1.png,benchmark A picture pass seedream55 take 1
+2026-12-25T13:55:35,model-benchmark,google/nano-banana-3/edit,0.0550,1.5955,setA/pictures/tariq__nb3_1k__t1.png,benchmark A picture tariq nb3_1k take 1
+2026-12-25T13:55:36,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.9655,setA/pictures/pass__nbpro__t1.png,benchmark A picture pass nbpro take 1
+2026-12-25T13:55:36,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,0.9655,setA/pictures/reach__nbpro__t2.png,benchmark A picture reach nbpro take 2
+2026-12-25T13:55:41,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,1.9305,setA/pictures/foxstand__flux31fast__t1.png,benchmark A picture foxstand flux31fast take 1
+2026-12-25T13:55:42,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,2.0705,setA/pictures/foxstand__gpt26__t1.png,benchmark A picture foxstand gpt26 take 1
+2026-12-25T13:55:48,model-benchmark,bytedance/seedream/v5.5/edit,0.0765,1.5570,setA/pictures/tariq__seedream55__t1.png,benchmark A picture tariq seedream55 take 1
+2026-12-25T13:55:48,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,1.9405,setA/pictures/foxstand__flux31__t1.png,benchmark A picture foxstand flux31 take 1
+2026-12-25T13:55:49,model-benchmark,meta/muse-image-2/edit,0.0100,2.3305,setA/pictures/foxstand__muse2__t1.png,benchmark A picture foxstand muse2 take 1
+2026-12-25T13:55:52,model-benchmark,google/nano-banana-3/edit,0.0550,2.6690,setA/pictures/foxstand__nb3_1k__t1.png,benchmark A picture foxstand nb3_1k take 1
+2026-12-25T13:55:52,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,1.7805,setA/pictures/foxstand__nbpro__t1.png,benchmark A picture foxstand nbpro take 1
+2026-12-25T13:55:52,model-benchmark,kling/v4/image-to-image,0.0720,0.8875,setA/pictures/reach__kling4__t2.png,benchmark A picture reach kling4 take 2
+2026-12-25T13:55:53,model-benchmark,kling/v4/image-to-image,0.0720,0.8875,setA/pictures/unwrap__kling4__t1.png,benchmark A picture unwrap kling4 take 1
+2026-12-25T13:55:53,model-benchmark,kling/v4/image-to-image,0.0690,0.8845,setA/pictures/street__kling4__t1.png,benchmark A picture street kling4 take 1
+2026-12-25T13:55:57,model-benchmark,kling/v4/image-to-image,0.0720,0.8875,setA/pictures/pass__kling4__t1.png,benchmark A picture pass kling4 take 1
+2026-12-25T13:56:01,model-benchmark,kling/v4/image-to-image,0.0690,0.9395,setA/pictures/tariq__kling4__t1.png,benchmark A picture tariq kling4 take 1
+2026-12-25T13:56:07,model-benchmark,bytedance/seedream/v5.5/edit,0.0885,2.6475,setA/pictures/foxstand__seedream55__t1.png,benchmark A picture foxstand seedream55 take 1
+2026-12-25T13:56:38,model-benchmark,kling/v4/image-to-image,0.0720,2.3825,setA/pictures/foxstand__kling4__t1.png,benchmark A picture foxstand kling4 take 1
+2026-12-25T13:57:35,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0088,3.9488,setA/voice/f6__v3__t2.mp3,benchmark voice f6 v3 take 2
+2026-12-25T13:57:35,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0035,3.9435,setA/voice/f6__v4turbo__t2.mp3,benchmark voice f6 v4turbo take 2
+2026-12-25T13:57:35,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0035,3.9435,setA/voice/f6__v4turbo__t1.mp3,benchmark voice f6 v4turbo take 1
+2026-12-25T13:57:35,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0088,3.9488,setA/voice/f6__v3__t1.mp3,benchmark voice f6 v3 take 1
+2026-12-25T13:57:38,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1175,4.0575,setA/motion/tariq__h3turbo480__t1.mp4,benchmark A motion tariq h3turbo480 take 1
+2026-12-25T13:57:38,model-benchmark,elevenlabs/tts/eleven-v4,0.0070,3.9470,setA/voice/f6__v4__t2.mp3,benchmark voice f6 v4 take 2
+2026-12-25T13:57:38,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.0461,3.9861,setA/motion/tariq__sd15_480__t1.mp4,benchmark A motion tariq sd15_480 take 1
+2026-12-25T13:57:38,model-benchmark,elevenlabs/tts/eleven-v4,0.0070,3.9470,setA/voice/f6__v4__t1.mp3,benchmark voice f6 v4 take 1
+2026-12-25T13:57:39,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,4.1680,setA/motion/reach__h3turbo__t1.mp4,benchmark A motion reach h3turbo take 1
+2026-12-25T13:57:42,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1037,4.0437,setA/motion/tariq__sd15__t1.mp4,benchmark A motion tariq sd15 take 1
+2026-12-25T13:57:42,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0074,4.0965,setA/voice/f5__v4turbo__t1.mp3,benchmark voice f5 v4turbo take 1
+2026-12-25T13:57:42,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0185,3.9673,setA/voice/f5__v3__t1.mp3,benchmark voice f5 v3 take 1
+2026-12-25T13:57:42,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0074,4.1496,setA/voice/f5__v4turbo__t2.mp3,benchmark voice f5 v4turbo take 2
+2026-12-25T13:57:42,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0185,3.9708,setA/voice/f5__v3__t2.mp3,benchmark voice f5 v3 take 2
+2026-12-25T13:57:42,model-benchmark,elevenlabs/tts/eleven-v4,0.0148,3.9706,setA/voice/f5__v4__t1.mp3,benchmark voice f5 v4 take 1
+2026-12-25T13:57:42,model-benchmark,elevenlabs/tts/eleven-v4,0.0148,3.9794,setA/voice/f5__v4__t2.mp3,benchmark voice f5 v4 take 2
+2026-12-25T13:57:45,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,4.0400,setA/motion/tariq__mischief2__t1.mp4,benchmark A motion tariq mischief2 take 1
+2026-12-25T13:57:46,model-benchmark,elevenlabs/tts/eleven-v4,0.0043,4.5115,setA/voice/v1__v4__t1.mp3,benchmark voice v1 v4 take 1
+2026-12-25T13:57:46,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0054,4.5052,setA/voice/v1__v3__t2.mp3,benchmark voice v1 v3 take 2
+2026-12-25T13:57:46,model-benchmark,elevenlabs/tts/eleven-v4,0.0043,4.5300,setA/voice/v1__v4__t2.mp3,benchmark voice v1 v4 take 2
+2026-12-25T13:57:46,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0054,4.5052,setA/voice/v1__v3__t1.mp3,benchmark voice v1 v3 take 1
+2026-12-25T13:57:46,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0022,4.5575,setA/voice/v1__v4turbo__t2.mp3,benchmark voice v1 v4turbo take 2
+2026-12-25T13:57:46,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0022,4.5427,setA/voice/v1__v4turbo__t1.mp3,benchmark voice v1 v4turbo take 1
+2026-12-25T13:57:46,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,4.0696,setA/motion/reach__sd15__t1.mp4,benchmark A motion reach sd15 take 1
+2026-12-25T13:57:49,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0062,4.6658,setA/voice/v4__v3__t1.mp3,benchmark voice v4 v3 take 1
+2026-12-25T13:57:49,model-benchmark,elevenlabs/tts/eleven-v4,0.0050,4.6743,setA/voice/v4__v4__t1.mp3,benchmark voice v4 v4 take 1
+2026-12-25T13:57:49,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0062,4.6712,setA/voice/v4__v3__t2.mp3,benchmark voice v4 v3 take 2
+2026-12-25T13:57:49,model-benchmark,elevenlabs/tts/eleven-v4,0.0050,4.6797,setA/voice/v4__v4__t2.mp3,benchmark voice v4 v4 take 2
+2026-12-25T13:57:49,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0025,4.6816,setA/voice/v4__v4turbo__t2.mp3,benchmark voice v4 v4turbo take 2
+2026-12-25T13:57:49,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0025,4.6794,setA/voice/v4__v4turbo__t1.mp3,benchmark voice v4 v4turbo take 1
+2026-12-25T13:57:52,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,4.0400,setA/motion/reach__mischief2__t1.mp4,benchmark A motion reach mischief2 take 1
+2026-12-25T13:57:53,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0077,4.8226,setA/voice/t3__v3__t1.mp3,benchmark voice t3 v3 take 1
+2026-12-25T13:57:53,model-benchmark,elevenlabs/tts/eleven-v4,0.0062,4.8373,setA/voice/t3__v4__t2.mp3,benchmark voice t3 v4 take 2
+2026-12-25T13:57:53,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0031,4.8367,setA/voice/t3__v4turbo__t1.mp3,benchmark voice t3 v4turbo take 1
+2026-12-25T13:57:53,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0031,4.8392,setA/voice/t3__v4turbo__t2.mp3,benchmark voice t3 v4turbo take 2
+2026-12-25T13:57:54,model-benchmark,xai/grok-imagine-video/v1.5/lite/image-to-video,0.1700,4.1100,setA/motion/reach__groklite__t1.mp4,benchmark A motion reach groklite take 1
+2026-12-25T13:57:56,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0077,4.8276,setA/voice/t3__v3__t2.mp3,benchmark voice t3 v3 take 2
+2026-12-25T13:57:56,model-benchmark,elevenlabs/tts/eleven-v4,0.0062,4.8323,setA/voice/t3__v4__t1.mp3,benchmark voice t3 v4 take 1
+2026-12-25T13:57:56,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0072,4.9510,setA/voice/t5__v3__t1.mp3,benchmark voice t5 v3 take 1
+2026-12-25T13:57:56,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0072,4.9572,setA/voice/t5__v3__t2.mp3,benchmark voice t5 v3 take 2
+2026-12-25T13:57:56,model-benchmark,elevenlabs/tts/eleven-v4,0.0058,4.9589,setA/voice/t5__v4__t1.mp3,benchmark voice t5 v4 take 1
+2026-12-25T13:57:56,model-benchmark,elevenlabs/tts/eleven-v4,0.0058,4.9620,setA/voice/t5__v4__t2.mp3,benchmark voice t5 v4 take 2
+2026-12-25T13:57:57,model-benchmark,xai/grok-imagine-video/v1.5/lite/image-to-video,0.1100,4.0500,setA/motion/tariq__groklite__t1.mp4,benchmark A motion tariq groklite take 1
+2026-12-25T13:57:59,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0029,5.1368,setA/voice/t5__v4turbo__t1.mp3,benchmark voice t5 v4turbo take 1
+2026-12-25T13:57:59,model-benchmark,elevenlabs/tts/eleven-v4-turbo,0.0029,5.1430,setA/voice/t5__v4turbo__t2.mp3,benchmark voice t5 v4turbo take 2
+2026-12-25T13:58:01,model-benchmark,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,0.0648,4.0048,setA/motion/tariq__sd1fast__t1.mp4,benchmark A motion tariq sd1fast take 1
+2026-12-25T13:58:10,model-benchmark,fal-ai/veo3.1/lite/image-to-video,0.1200,4.0600,setA/motion/tariq__veolite__t1.mp4,benchmark A motion tariq veolite take 1
+2026-12-25T13:58:10,model-benchmark,google/gemini-omni-flash/v1.2/image-to-video,0.4195,4.3595,setA/motion/reach__omni__t1.mp4,benchmark A motion reach omni take 1
+2026-12-25T13:58:19,model-benchmark,fal-ai/veo3.1/lite/image-to-video,0.1800,4.1200,setA/motion/reach__veolite__t1.mp4,benchmark A motion reach veolite take 1
+2026-12-25T13:58:50,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,4.3600,setA/motion/reach__kling3__t1.mp4,benchmark A motion reach kling3 take 1
+2026-12-25T13:59:20,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,6.7142,setA/motion/pass__h3turbo__t1.mp4,benchmark A motion pass h3turbo take 1
+2026-12-25T13:59:21,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1748,6.6610,setA/talk/fox__h3turbo__t1.mp4,benchmark talk fox h3turbo take 1
+2026-12-25T13:59:22,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1675,6.6537,setA/talk/tariq__h3turbo480__t1.mp4,benchmark talk tariq h3turbo480 take 1
+2026-12-25T13:59:22,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1093,6.5955,setA/talk/fox__h3turbo480__t1.mp4,benchmark talk fox h3turbo480 take 1
+2026-12-25T13:59:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,6.6158,setA/motion/unwrap__sd15__t1.mp4,benchmark A motion unwrap sd15 take 1
+2026-12-25T13:59:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,6.6158,setA/motion/street__sd15__t1.mp4,benchmark A motion street sd15 take 1
+2026-12-25T13:59:23,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,6.7142,setA/motion/unwrap__h3turbo__t1.mp4,benchmark A motion unwrap h3turbo take 1
+2026-12-25T13:59:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,6.6158,setA/motion/pass__sd15__t1.mp4,benchmark A motion pass sd15 take 1
+2026-12-25T13:59:25,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2680,6.7542,setA/talk/tariq__h3turbo__t1.mp4,benchmark talk tariq h3turbo take 1
+2026-12-25T13:59:32,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,6.5862,setA/motion/unwrap__mischief2__t1.mp4,benchmark A motion unwrap mischief2 take 1
+2026-12-25T13:59:33,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,7.5234,setA/motion/street__h3turbo__t1.mp4,benchmark A motion street h3turbo take 1
+2026-12-25T13:59:39,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,6.5862,setA/motion/pass__mischief2__t1.mp4,benchmark A motion pass mischief2 take 1
+2026-12-25T13:59:47,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,7.8826,setA/motion/street__mischief2__t1.mp4,benchmark A motion street mischief2 take 1
+2026-12-25T13:59:50,model-benchmark,google/gemini-omni-flash/v1.2/image-to-video,0.4195,6.9057,setA/motion/pass__omni__t1.mp4,benchmark A motion pass omni take 1
+2026-12-25T13:59:56,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2999,6.7861,setA/talk/tariq__heygen__t1.mp4,benchmark talk tariq heygen take 1
+2026-12-25T13:59:56,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.1837,6.6699,setA/talk/fox__heygen__t1.mp4,benchmark talk fox heygen take 1
+2026-12-25T14:00:00,model-benchmark,fal-ai/veo3.1/lite/image-to-video,0.1800,6.6662,setA/motion/unwrap__veolite__t1.mp4,benchmark A motion unwrap veolite take 1
+2026-12-25T14:00:03,model-benchmark,fal-ai/veo3.1/lite/image-to-video,0.1800,6.6662,setA/motion/pass__veolite__t1.mp4,benchmark A motion pass veolite take 1
+2026-12-25T14:00:10,model-benchmark,fal-ai/veo3.1/lite/image-to-video,0.1800,6.8942,setA/motion/street__veolite__t1.mp4,benchmark A motion street veolite take 1
+2026-12-25T14:00:13,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,6.9062,setA/motion/unwrap__kling3__t1.mp4,benchmark A motion unwrap kling3 take 1
+2026-12-25T14:00:16,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,6.9062,setA/motion/pass__kling3__t1.mp4,benchmark A motion pass kling3 take 1
+2026-12-25T14:00:16,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,6.9062,setA/motion/street__kling3__t1.mp4,benchmark A motion street kling3 take 1
+2026-12-25T14:00:59,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,11.4017,setB/pictures/pass__gpt26__t1.png,benchmark B picture pass gpt26 take 1
+2026-12-25T14:00:59,model-benchmark,meta/muse-image-2/edit,0.0100,11.2917,setB/pictures/reach__muse2__t1.png,benchmark B picture reach muse2 take 1
+2026-12-25T14:01:00,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,11.4017,setB/pictures/reach__gpt26__t1.png,benchmark B picture reach gpt26 take 1
+2026-12-25T14:01:02,model-benchmark,meta/muse-image-2/edit,0.0100,11.2917,setB/pictures/pass__muse2__t1.png,benchmark B picture pass muse2 take 1
+2026-12-25T14:01:15,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,11.4317,setB/pictures/reach__nbpro__t1.png,benchmark B picture reach nbpro take 1
+2026-12-25T14:01:18,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,11.3217,setB/pictures/pass__flux31fast__t1.png,benchmark B picture pass flux31fast take 1
+2026-12-25T14:01:21,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,11.3417,setB/pictures/pass__flux31__t1.png,benchmark B picture pass flux31 take 1
+2026-12-25T14:01:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,11.4317,setB/pictures/pass__nbpro__t1.png,benchmark B picture pass nbpro take 1
+2026-12-25T14:01:33,model-benchmark,blackforestlabs/flux-3.1/edit-image,0.0600,11.3417,setB/pictures/reach__flux31__t1.png,benchmark B picture reach flux31 take 1
+2026-12-25T14:01:38,model-benchmark,fal-ai/ltx-2.3-22b/distilled/audio-to-video,0.0991,6.5853,setA/talk/fox__ltx__t1.mp4,benchmark talk fox ltx take 1
+2026-12-25T14:01:43,model-benchmark,kling/v4/image-to-image,0.0720,11.3537,setB/pictures/reach__kling4__t1.png,benchmark B picture reach kling4 take 1
+2026-12-25T14:01:49,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,11.3217,setB/pictures/reach__flux31fast__t1.png,benchmark B picture reach flux31fast take 1
+2026-12-25T14:01:49,model-benchmark,kling/v4/image-to-image,0.0720,11.3537,setB/pictures/pass__kling4__t1.png,benchmark B picture pass kling4 take 1
+2026-12-25T14:02:06,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.2065,6.6927,setA/talk/fox__klingav__t1.mp4,benchmark talk fox klingav take 1
+2026-12-25T14:02:15,model-benchmark,fal-ai/ltx-2.3-22b/distilled/audio-to-video,0.1611,6.6473,setA/talk/tariq__ltx__t1.mp4,benchmark talk tariq ltx take 1
+2026-12-25T14:02:27,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,12.8804,setA/motion/reach__h3turbo__t2.mp4,benchmark A motion reach h3turbo take 2
+2026-12-25T14:02:27,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,12.8804,setA/motion/unwrap__h3turbo__t2.mp4,benchmark A motion unwrap h3turbo take 2
+2026-12-25T14:02:27,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,12.8804,setA/motion/pass__h3turbo__t2.mp4,benchmark A motion pass h3turbo take 2
+2026-12-25T14:02:30,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,12.7820,setA/motion/pass__sd15__t2.mp4,benchmark A motion pass sd15 take 2
+2026-12-25T14:02:30,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,12.7820,setA/motion/reach__sd15__t2.mp4,benchmark A motion reach sd15 take 2
+2026-12-25T14:02:30,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,12.7820,setA/motion/unwrap__sd15__t2.mp4,benchmark A motion unwrap sd15 take 2
+2026-12-25T14:02:31,model-benchmark,minimax/h3-max-turbo/image-to-video,0.4560,13.1084,setB/motion/rich_reach__h3turbo_1080__t1.mp4,benchmark B motion rich_reach h3turbo_1080 take 1
+2026-12-25T14:02:31,model-benchmark,minimax/h3-max-turbo/image-to-video,0.4560,13.1084,setB/motion/rich_pass__h3turbo_1080__t1.mp4,benchmark B motion rich_pass h3turbo_1080 take 1
+2026-12-25T14:02:33,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,12.7724,setB/pictures/tariq__gpt26__t1.png,benchmark B picture tariq gpt26 take 1
+2026-12-25T14:02:33,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,12.7524,setA/motion/reach__mischief2__t2.mp4,benchmark A motion reach mischief2 take 2
+2026-12-25T14:02:34,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,12.7820,setB/motion/rich_reach__sd15__t1.mp4,benchmark B motion rich_reach sd15 take 1
+2026-12-25T14:02:34,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,12.9440,setB/motion/rich_reach__sd15_1080__t1.mp4,benchmark B motion rich_reach sd15_1080 take 1
+2026-12-25T14:02:34,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,12.9440,setB/motion/rich_pass__sd15_1080__t1.mp4,benchmark B motion rich_pass sd15_1080 take 1
+2026-12-25T14:02:35,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,12.7820,setB/motion/rich_pass__sd15__t1.mp4,benchmark B motion rich_pass sd15 take 1
+2026-12-25T14:02:36,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,12.7524,setA/motion/pass__mischief2__t2.mp4,benchmark A motion pass mischief2 take 2
+2026-12-25T14:02:39,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1748,13.5112,setA/talk/fox__h3turbo__t2.mp4,benchmark talk fox h3turbo take 2
+2026-12-25T14:02:39,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2680,13.6044,setA/talk/tariq__h3turbo__t2.mp4,benchmark talk tariq h3turbo take 2
+2026-12-25T14:02:46,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,12.7524,setA/motion/unwrap__mischief2__t2.mp4,benchmark A motion unwrap mischief2 take 2
+2026-12-25T14:02:49,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,12.7524,setB/motion/rich_reach__mischief2__t1.mp4,benchmark B motion rich_reach mischief2 take 1
+2026-12-25T14:02:56,model-benchmark,tbc/mischief/mischief-2/image-to-video,0.1000,12.7524,setB/motion/rich_pass__mischief2__t1.mp4,benchmark B motion rich_pass mischief2 take 1
+2026-12-25T14:02:56,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,12.8024,setB/pictures/tariq__nbpro__t1.png,benchmark B picture tariq nbpro take 1
+2026-12-25T14:03:01,model-benchmark,blackforestlabs/flux-3.1/fast/edit-image,0.0400,12.6924,setB/pictures/tariq__flux31fast__t1.png,benchmark B picture tariq flux31fast take 1
+2026-12-25T14:03:07,model-benchmark,fal-ai/elevenlabs/sound-effects/v2,0.0060,16.7384,setA/sfx/knock__v2__t1.mp3,knock__v2__t1
+2026-12-25T14:03:07,model-benchmark,elevenlabs/sound-effects/v3,0.0060,16.7384,setA/sfx/knock__v3__t1.mp3,knock__v3__t1
+2026-12-25T14:03:10,model-benchmark,fal-ai/elevenlabs/sound-effects/v2,0.0080,16.7464,setA/sfx/unwrap__v2__t1.mp3,unwrap__v2__t1
+2026-12-25T14:03:10,model-benchmark,elevenlabs/sound-effects/v3,0.0080,16.7524,setA/sfx/unwrap__v3__t1.mp3,unwrap__v3__t1
+2026-12-25T14:03:11,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2999,13.6363,setA/talk/tariq__heygen__t2.mp4,benchmark talk tariq heygen take 2
+2026-12-25T14:03:11,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.1837,13.5201,setA/talk/fox__heygen__t2.mp4,benchmark talk fox heygen take 2
+2026-12-25T14:03:13,model-benchmark,sonilo/v1.1/text-to-sound-effects,0.0054,16.7378,setA/sfx/knock__sonilo__t1.m4a,knock__sonilo__t1
+2026-12-25T14:03:14,model-benchmark,fal-ai/elevenlabs/sound-effects/v2,0.0160,16.7764,setA/sfx/rain__v2__t1.mp3,rain__v2__t1
+2026-12-25T14:03:14,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3371,6.8233,setA/talk/tariq__klingav__t1.mp4,benchmark talk tariq klingav take 1
+2026-12-25T14:03:17,model-benchmark,elevenlabs/sound-effects/v3,0.0160,17.2654,setA/sfx/rain__v3__t1.mp3,rain__v3__t1
+2026-12-25T14:03:20,model-benchmark,sonilo/v1.1/text-to-sound-effects,0.0072,16.7596,setA/sfx/unwrap__sonilo__t1.m4a,unwrap__sonilo__t1
+2026-12-25T14:03:21,model-benchmark,sonilo/v1.1/text-to-sound-effects,0.0144,17.2798,setA/sfx/rain__sonilo__t1.m4a,rain__sonilo__t1
+2026-12-25T14:03:42,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0278,17.6679,,wordcheck
+2026-12-25T14:03:47,model-benchmark,minimax/h3-max-turbo/image-to-video,0.5360,18.1761,setB/talk/rich_tariq__h3turbo_1080__t1.mp4,benchmark B talk h3turbo 1080
+2026-12-25T14:04:13,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,13.0724,setB/motion/rich_reach__kling3__t1.mp4,benchmark B motion rich_reach kling3 take 1
+2026-12-25T14:04:28,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2999,17.9400,setB/talk/rich_tariq__heygen__t1.mp4,benchmark talk rich_tariq heygen take 1
+2026-12-25T14:04:32,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,13.0724,setB/motion/rich_pass__kling3__t1.mp4,benchmark B motion rich_pass kling3 take 1
+2026-12-25T14:05:02,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.2065,13.5429,setA/talk/fox__klingav__t2.mp4,benchmark talk fox klingav take 2
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_v1__v4turbo__t2
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_f6__v4turbo__t1
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_f5__v3__t2
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_f6__v3__t1
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_f6__v3__t2
+2026-12-25T14:05:04,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,19.3518,,wc_t3__v3__t2
+2026-12-25T14:05:26,model-benchmark,bytedance/omnihuman/v2,0.6299,18.2700,setB/talk/rich_tariq__omni2__t1.mp4,benchmark talk rich_tariq omni2 take 1
+2026-12-25T14:05:43,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3371,13.6735,setA/talk/tariq__klingav__t2.mp4,benchmark talk tariq klingav take 2
+2026-12-25T14:06:46,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3371,17.9772,setB/talk/rich_tariq__klingav__t1.mp4,benchmark talk rich_tariq klingav take 1
+2026-12-25T14:07:10,model-benchmark,fal-ai/bytedance/omnihuman/v1.5,0.9598,19.1637,setB/talk/rich_tariq__omni15__t1.mp4,benchmark talk rich_tariq omni15 take 1
+2026-12-25T14:08:20,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,22.0902,setA/motion/backfix__h3turbo__t1.mp4,"benchmark A motion reach, back to us h3turbo take 1"
+2026-12-25T14:08:20,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,22.0902,setA/motion/backfix__h3turbo__t2.mp4,"benchmark A motion reach, back to us h3turbo take 2"
+2026-12-25T14:08:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,21.9918,setA/motion/backfix__sd15__t1.mp4,"benchmark A motion reach, back to us sd15 take 1"
+2026-12-25T14:08:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,21.9918,setA/motion/backfix__sd15__t2.mp4,"benchmark A motion reach, back to us sd15 take 2"
+2026-12-25T14:08:27,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/unwrap__gpt26__t3.png,benchmark A picture unwrap gpt26 take 3
+2026-12-25T14:08:28,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/street__gpt26__t3.png,benchmark A picture street gpt26 take 3
+2026-12-25T14:08:28,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/tariq__gpt26__t2.png,benchmark A picture tariq gpt26 take 2
+2026-12-25T14:08:28,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/reach__gpt26__t3.png,benchmark A picture reach gpt26 take 3
+2026-12-25T14:08:28,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/street__gpt26__t2.png,benchmark A picture street gpt26 take 2
+2026-12-25T14:08:29,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/tariq__gpt26__t3.png,benchmark A picture tariq gpt26 take 3
+2026-12-25T14:08:29,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/foxstand__gpt26__t3.png,benchmark A picture foxstand gpt26 take 3
+2026-12-25T14:08:29,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/foxstand__gpt26__t2.png,benchmark A picture foxstand gpt26 take 2
+2026-12-25T14:08:29,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/unwrap__gpt26__t2.png,benchmark A picture unwrap gpt26 take 2
+2026-12-25T14:08:30,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/pass__gpt26__t2.png,benchmark A picture pass gpt26 take 2
+2026-12-25T14:08:30,model-benchmark,openai/gpt-image-2.6/flare/edit,0.1200,21.9822,setA/pictures/pass__gpt26__t3.png,benchmark A picture pass gpt26 take 3
+2026-12-25T14:08:45,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,22.0122,setA/pictures/pass__nbpro__t2.png,benchmark A picture pass nbpro take 2
+2026-12-25T14:08:45,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,22.0122,setA/pictures/street__nbpro__t2.png,benchmark A picture street nbpro take 2
+2026-12-25T14:08:45,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,22.0122,setA/pictures/tariq__nbpro__t2.png,benchmark A picture tariq nbpro take 2
+2026-12-25T14:08:55,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,22.0122,setA/pictures/foxstand__nbpro__t2.png,benchmark A picture foxstand nbpro take 2
+2026-12-25T14:08:55,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,22.0122,setA/pictures/unwrap__nbpro__t2.png,benchmark A picture unwrap nbpro take 2
+2026-12-25T14:08:59,model-benchmark,minimax/h3-max-turbo/image-to-video,0.2280,24.5754,setA/motion/street__h3turbo__t3.mp4,benchmark A motion street h3turbo take 3
+2026-12-25T14:09:02,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,24.4770,setA/motion/street__sd15__t3.mp4,benchmark A motion street sd15 take 3
+2026-12-25T14:09:24,model-benchmark,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,0.1080,24.4554,setA/motion/tariq__sd1fast__t2.mp4,benchmark A motion tariq sd1fast take 2
+2026-12-25T14:09:30,model-benchmark,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,0.1080,24.4554,setA/motion/street__sd1fast__t2.mp4,benchmark A motion street sd1fast take 2
+2026-12-25T14:09:33,model-benchmark,fal-ai/bytedance/seedance/v1/pro/fast/image-to-video,0.1080,24.4554,setA/motion/street__sd1fast__t3.mp4,benchmark A motion street sd1fast take 3
+2026-12-25T14:09:45,model-benchmark,minimax/h3-max-turbo/image-to-video,0.1093,25.4383,setA/talk/fox__h3turbo480__t2.mp4,benchmark talk fox h3turbo480 take 2
+2026-12-25T14:09:53,model-benchmark,minimax/h3-max-turbo/image-to-video,0.4280,25.7570,setA/talk/foxlong__h3turbo__t1.mp4,benchmark talk foxlong h3turbo take 1
+2026-12-25T14:10:32,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.1837,25.5127,setA/talk/fox__heygen__t3.mp4,benchmark talk fox heygen take 3
+2026-12-25T14:10:32,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2999,25.6289,setA/talk/tariq__heygen__t3.mp4,benchmark talk tariq heygen take 3
+2026-12-25T14:10:35,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.5511,25.8801,setA/talk/foxlong__heygen__t1.mp4,benchmark talk foxlong heygen take 1
+2026-12-25T14:14:22,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.6194,25.9484,setA/talk/foxlong__klingav__t1.mp4,benchmark talk foxlong klingav take 1
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/speak__now__t1.png,three-way picture speak now take 1
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/speak__rich__t1.png,three-way picture speak rich take 1
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/walk__now__t2.png,three-way picture walk now take 2
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/mug__now__t2.png,three-way picture mug now take 2
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/mug__now__t1.png,three-way picture mug now take 1
+2026-12-25T15:45:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/mug__rich__t1.png,three-way picture mug rich take 1
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/walk__now__t1.png,three-way picture walk now take 1
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/walk__rich__t2.png,three-way picture walk rich take 2
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/mug__rich__t2.png,three-way picture mug rich take 2
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/speak__now__t2.png,three-way picture speak now take 2
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/walk__rich__t1.png,three-way picture walk rich take 1
+2026-12-25T15:45:25,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,27.6704,three/pictures/speak__rich__t2.png,three-way picture speak rich take 2
+2026-12-25T15:46:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,29.4704,three/pictures/mug__now__t1_fix.png,three-way head turned away mug__now__t1
+2026-12-25T15:46:22,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,29.4704,three/pictures/walk__now__t1_fix.png,three-way head turned away walk__now__t1
+2026-12-25T15:46:26,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,29.4704,three/pictures/mug__rich__t2_fix.png,three-way head turned away mug__rich__t2
+2026-12-25T15:46:27,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,29.4704,three/pictures/walk__rich__t2_fix.png,three-way head turned away walk__rich__t2
+2026-12-25T15:46:58,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,30.0500,three/motion/mug_now__sd15__t1.mp4,three-way motion mug_now sd15
+2026-12-25T15:46:58,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,30.2120,three/motion/mug_rich__sd15_1080__t1.mp4,three-way motion mug_rich sd15_1080
+2026-12-25T15:46:59,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,30.2120,three/motion/walk_rich__sd15_1080__t1.mp4,three-way motion walk_rich sd15_1080
+2026-12-25T15:46:59,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,30.0500,three/motion/walk_now__sd15__t1.mp4,three-way motion walk_now sd15
+2026-12-25T15:47:27,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2676,30.1880,three/talk/v4speak_rich__heygen__t1.mp4,benchmark talk v4speak_rich heygen take 1
+2026-12-25T15:48:35,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,30.3404,three/motion/walk_rich__kling3__t1.mp4,three-way motion walk_rich kling3
+2026-12-25T15:48:47,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,30.3404,three/motion/mug_rich__kling3__t1.mp4,three-way motion mug_rich kling3
+2026-12-25T15:51:04,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3007,30.2211,three/talk/v4speak_now__klingav__t1.mp4,benchmark talk v4speak_now klingav take 1
+2026-12-25T15:51:20,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3007,30.2211,three/talk/v4speak_rich__klingav__t1.mp4,benchmark talk v4speak_rich klingav take 1
+2026-12-25T15:52:18,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/speak__annex__t1.png,three-way picture the Annex way speak take 1
+2026-12-25T15:52:18,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/mug__annex__t2.png,three-way picture the Annex way mug take 2
+2026-12-25T15:52:20,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/speak__annex__t2.png,three-way picture the Annex way speak take 2
+2026-12-25T15:52:20,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/walk__annex__t1.png,three-way picture the Annex way walk take 1
+2026-12-25T15:52:20,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/mug__annex__t1.png,three-way picture the Annex way mug take 1
+2026-12-25T15:52:20,model-benchmark,fal-ai/nano-banana-pro,0.1500,32.6218,three/pictures/walk__annex__t2.png,three-way picture the Annex way walk take 2
+2026-12-25T15:53:15,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,33.5218,three/pictures/mug__annex__t1_fix.png,three-way Annex head turned away
+2026-12-25T15:53:47,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,33.8134,three/motion/annex_mug__sd15_1080__t1.mp4,three-way Annex motion mug sd15_1080
+2026-12-25T15:53:47,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,33.8134,three/motion/annex_walk__sd15_1080__t1.mp4,three-way Annex motion walk sd15_1080
+2026-12-25T15:54:42,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,33.9418,three/motion/annex_mug__kling3__t1.mp4,three-way Annex motion mug kling3
+2026-12-25T15:54:46,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,33.9418,three/motion/annex_walk__kling3__t1.mp4,three-way Annex motion walk kling3
+2026-12-25T15:54:46,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.2676,33.7894,three/talk/annex_speak__heygen__t1.mp4,three-way Annex talk heygen
+2026-12-25T15:57:02,model-benchmark,fal-ai/kling-video/ai-avatar/v2/standard,0.3007,33.8225,three/talk/annex_speak__klingav__t1.mp4,three-way Annex talk klingav
+2026-12-25T15:59:53,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,35.6429,three/motion/mug_now__sd15__t2.mp4,"three-way mug remake, head still: mug_now__sd15__t2"
+2026-12-25T15:59:56,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.2916,35.8049,three/motion/annex_mug__sd15_1080__t2.mp4,"three-way mug remake, head still: annex_mug__sd15_1080__t2"
+2026-12-25T16:01:23,model-benchmark,fal-ai/kling-video/v3/standard/image-to-video,0.4200,35.9333,three/motion/annex_mug__kling3__t2.mp4,"three-way mug remake, head still: annex_mug__kling3__t2"
+2026-12-25T16:01:47,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,36.4841,three/motion/mug_now__sd15__t3.mp4,"three-way mug today, same first and last frame"
+2026-12-25T16:28:52,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,36.6137,three/motion/up_mug__sd15__t1.mp4,upgraded current look mug
+2026-12-25T16:28:55,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,36.6137,three/motion/up_walk__sd15__t1.mp4,upgraded current look walk
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0105,36.7538,three/voice/f6__deepsteady__t1.mp3,f6__deepsteady__t1
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0070,36.7503,three/voice/f6__sim1__t1.mp3,f6__sim1__t1
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0105,36.7538,three/voice/f6__deep__t1.mp3,f6__deep__t1
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0105,36.7538,three/voice/f6__deepsteady__t2.mp3,f6__deepsteady__t2
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0070,36.7503,three/voice/f6__sim1__t2.mp3,f6__sim1__t2
+2026-12-25T16:51:41,model-benchmark,elevenlabs/tts/eleven-v4,0.0105,36.7538,three/voice/f6__deep__t2.mp3,f6__deep__t2
+2026-12-25T16:51:44,model-benchmark,elevenlabs/tts/eleven-v4,0.0182,36.7615,three/voice/f5__deep__t1.mp3,f5__deep__t1
+2026-12-25T16:51:44,model-benchmark,elevenlabs/tts/eleven-v4,0.0148,36.7581,three/voice/f5__sim1__t2.mp3,f5__sim1__t2
+2026-12-25T16:51:44,model-benchmark,elevenlabs/tts/eleven-v4,0.0148,36.7581,three/voice/f5__sim1__t1.mp3,f5__sim1__t1
+2026-12-25T16:51:44,model-benchmark,elevenlabs/tts/eleven-v4,0.0182,36.7615,three/voice/f5__deepsteady__t1.mp3,f5__deepsteady__t1
+2026-12-25T16:51:45,model-benchmark,elevenlabs/tts/eleven-v4,0.0084,36.7972,three/voice/v4__deepsteady__t1.mp3,v4__deepsteady__t1
+2026-12-25T16:51:45,model-benchmark,elevenlabs/tts/eleven-v4,0.0050,36.7763,three/voice/v4__sim1__t1.mp3,v4__sim1__t1
+2026-12-25T16:51:45,model-benchmark,elevenlabs/tts/eleven-v4,0.0050,36.8043,three/voice/v4__sim1__t2.mp3,v4__sim1__t2
+2026-12-25T16:51:45,model-benchmark,elevenlabs/tts/eleven-v4,0.0084,36.7902,three/voice/v4__deep__t1.mp3,v4__deep__t1
+2026-12-25T16:51:48,model-benchmark,elevenlabs/tts/eleven-v4,0.0084,36.8259,three/voice/v4__deep__t2.mp3,v4__deep__t2
+2026-12-25T16:51:48,model-benchmark,elevenlabs/tts/eleven-v4,0.0182,36.7720,three/voice/f5__deep__t2.mp3,f5__deep__t2
+2026-12-25T16:51:48,model-benchmark,elevenlabs/tts/eleven-v4,0.0084,36.8407,three/voice/v4__deepsteady__t2.mp3,v4__deepsteady__t2
+2026-12-25T16:51:48,model-benchmark,elevenlabs/tts/eleven-v4,0.0182,36.7790,three/voice/f5__deepsteady__t2.mp3,f5__deepsteady__t2
+2026-12-25T16:51:49,model-benchmark,fal-ai/elevenlabs/voice-changer,0.3000,37.1921,three/voice/f6__changer__t1.mp3,f6__changer__t1
+2026-12-25T16:52:54,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,37.3953,three/pictures/mug__rich__rain1.png,mug__rich__rain1
+2026-12-25T16:53:23,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,37.5249,three/motion/up_mug_rain__sd15__t1.mp4,upgraded kitchen with rain
+2026-12-25T16:54:32,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,37.6749,three/pictures/mug__rich__table1.png,mug__rich__table1
+2026-12-25T16:54:58,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,37.8045,three/motion/up_mug_table__sd15__t1.mp4,upgraded kitchen with rain and big table
+2026-12-25T16:59:06,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3free__t2.mp3,f6__v3free__t2
+2026-12-25T16:59:09,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,37.8281,three/voice/f5__v3breath__t2.mp3,f5__v3breath__t2
+2026-12-25T16:59:09,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,37.8281,three/voice/f5__v3breath__t3.mp3,f5__v3breath__t3
+2026-12-25T16:59:09,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3breath__t1.mp3,f6__v3breath__t1
+2026-12-25T16:59:09,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3breath__t3.mp3,f6__v3breath__t3
+2026-12-25T16:59:09,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3free__t3.mp3,f6__v3free__t3
+2026-12-25T16:59:10,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.8255,,f6__v3free__t2
+2026-12-25T16:59:12,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3free__t1.mp3,f6__v3free__t1
+2026-12-25T16:59:12,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,37.8281,three/voice/f5__v3breath__t1.mp3,f5__v3breath__t1
+2026-12-25T16:59:12,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0130,37.8175,three/voice/f6__v3breath__t2.mp3,f6__v3breath__t2
+2026-12-25T16:59:13,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9117,,f5__v3breath__t3
+2026-12-25T16:59:13,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9117,,f5__v3breath__t2
+2026-12-25T16:59:13,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9197,,f6__v3free__t3
+2026-12-25T16:59:13,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9197,,f6__v3breath__t3
+2026-12-25T16:59:13,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9197,,f6__v3breath__t1
+2026-12-25T16:59:16,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9693,,f6__v3free__t1
+2026-12-25T16:59:16,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,37.9693,,f5__v3breath__t1
+2026-12-25T16:59:17,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.0093,,f6__v3breath__t2
+2026-12-25T16:59:17,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,38.0030,three/voice/v4__v3breath__t2.mp3,v4__v3breath__t2
+2026-12-25T16:59:17,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,37.9950,three/voice/v4__v3breath__t1.mp3,v4__v3breath__t1
+2026-12-25T16:59:17,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,37.9353,three/voice/f5__v3free__t1.mp3,f5__v3free__t1
+2026-12-25T16:59:17,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,38.0110,three/voice/v4__v3breath__t3.mp3,v4__v3breath__t3
+2026-12-25T16:59:20,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,38.0190,three/voice/v4__v3free__t1.mp3,v4__v3free__t1
+2026-12-25T16:59:20,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,38.0009,three/voice/f5__v3free__t3.mp3,f5__v3free__t3
+2026-12-25T16:59:20,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0236,37.9929,three/voice/f5__v3free__t2.mp3,f5__v3free__t2
+2026-12-25T16:59:20,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,38.0270,three/voice/v4__v3free__t2.mp3,v4__v3free__t2
+2026-12-25T16:59:20,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0097,38.0350,three/voice/v4__v3free__t3.mp3,v4__v3free__t3
+2026-12-25T16:59:21,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.0860,,v4__v3breath__t2
+2026-12-25T16:59:21,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.0860,,v4__v3breath__t3
+2026-12-25T16:59:21,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.0860,,v4__v3breath__t1
+2026-12-25T16:59:21,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.0860,,f5__v3free__t1
+2026-12-25T16:59:24,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.1526,,f5__v3free__t3
+2026-12-25T16:59:24,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.1623,,f5__v3free__t2
+2026-12-25T16:59:24,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.1623,,v4__v3free__t1
+2026-12-25T16:59:24,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.1623,,v4__v3free__t2
+2026-12-25T16:59:24,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.1863,,v4__v3free__t3
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,v4__v3breath__t1_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f6__v3breath__t3_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f5__v3free__t2_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f5__v3breath__t3_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f6__v3breath__t2_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f5__v3breath__t2_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,v4__v3free__t1_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,f6__v3free__t3_words
+2026-12-25T16:59:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.2343,,v4__v3breath__t3_words
+2026-12-25T17:02:49,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/f6__swapb__t1.wav,f6__swapb__t1
+2026-12-25T17:02:50,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/v4__swapb__t2.wav,v4__swapb__t2
+2026-12-25T17:02:50,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/f5__swapb__t1.wav,f5__swapb__t1
+2026-12-25T17:02:50,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/f5__swapb__t2.wav,f5__swapb__t2
+2026-12-25T17:02:53,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/v4__swapb__t1.wav,v4__swapb__t1
+2026-12-25T17:02:53,model-benchmark,fal-ai/chatterbox/speech-to-speech,0.0150,38.3133,three/voice/f6__swapb__t2.wav,f6__swapb__t2
+2026-12-25T17:02:53,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0131,38.3264,three/voice/f6__v3talk0__t1.mp3,f6__v3talk0__t1
+2026-12-25T17:02:53,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0131,38.3414,three/voice/f6__v3talk5__t1.mp3,f6__v3talk5__t1
+2026-12-25T17:02:53,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0131,38.3564,three/voice/f6__v3talk0__t2.mp3,f6__v3talk0__t2
+2026-12-25T17:02:54,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0131,38.3714,three/voice/f6__v3talk5__t2.mp3,f6__v3talk5__t2
+2026-12-25T17:02:57,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0067,38.4343,three/voice/v4__v3talk0__t1.mp3,v4__v3talk0__t1
+2026-12-25T17:02:57,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0067,38.4474,three/voice/v4__v3talk5__t1.mp3,v4__v3talk5__t1
+2026-12-25T17:02:59,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0218,38.4101,three/voice/f5__v3talk5__t1.mp3,f5__v3talk5__t1
+2026-12-25T17:02:59,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0218,38.3951,three/voice/f5__v3talk0__t1.mp3,f5__v3talk0__t1
+2026-12-25T17:03:00,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0218,38.4232,three/voice/f5__v3talk0__t2.mp3,f5__v3talk0__t2
+2026-12-25T17:03:00,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0218,38.4363,three/voice/f5__v3talk5__t2.mp3,f5__v3talk5__t2
+2026-12-25T17:03:00,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0067,38.4541,three/voice/v4__v3talk0__t2.mp3,v4__v3talk0__t2
+2026-12-25T17:03:01,model-benchmark,fal-ai/elevenlabs/tts/eleven-v3,0.0067,38.4608,three/voice/v4__v3talk5__t2.mp3,v4__v3talk5__t2
+2026-12-25T17:03:08,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/f6__swap__t2.wav,f6__swap__t2
+2026-12-25T17:03:08,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/f6__swap__t1.wav,f6__swap__t1
+2026-12-25T17:03:20,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/f5__swap__t1.wav,f5__swap__t1
+2026-12-25T17:03:20,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/v4__swap__t1.wav,v4__swap__t1
+2026-12-25T17:03:23,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/v4__swap__t2.wav,v4__swap__t2
+2026-12-25T17:03:27,model-benchmark,resemble-ai/chatterboxhd/speech-to-speech,0.0200,38.3183,three/voice/f5__swap__t2.wav,f5__swap__t2
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__v3talk5__t1_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__v3talk0__t1_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__v3talk0__t2_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__swapb__t1_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__swap__t2_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__swapb__t2_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f6__swap__t1_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__swap__t1_words
+2026-12-25T17:03:41,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.6827,,f5__v3talk5__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__v3talk5__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__swapb__t1_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,v4__swap__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__v3talk5__t1_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__swapb__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__v3talk0__t1_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__v3talk0__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,f6__swap__t2_words
+2026-12-25T17:03:45,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.7547,,v4__swap__t1_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__swapb__t1_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__v3talk5__t2_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__swapb__t2_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__v3talk0__t2_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__v3talk5__t1_words
+2026-12-25T17:03:49,model-benchmark,fal-ai/elevenlabs/speech-to-text/scribe-v2,0.0080,38.8267,,v4__v3talk0__t1_words
+2026-12-25T17:09:10,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,39.0167,three/pictures/mug__dark__t1.png,mug__dark__t1
+2026-12-25T17:09:13,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,39.0167,three/pictures/speak__dark__t1.png,speak__dark__t1
+2026-12-25T17:09:13,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,39.0167,three/pictures/walk__dark__t1.png,walk__dark__t1
+2026-12-25T17:09:39,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,39.4463,three/motion/dark_mug__sd15__t1.mp4,dark_mug__sd15__t1
+2026-12-25T17:09:41,model-benchmark,fal-ai/bytedance/seedance/v1.5/pro/image-to-video,0.1296,39.4463,three/motion/dark_walk__sd15__t1.mp4,dark_walk__sd15__t1
+2026-12-25T17:09:58,model-benchmark,fal-ai/nano-banana-pro/edit,0.1500,39.4667,three/pictures/speak__dark__t2.png,speak__dark__t2
+2026-12-25T17:10:40,model-benchmark,heygen/avatar-6/turbo/image-to-video,0.3000,40.0259,three/talk/v4speak_dark__heygen__t1.mp4,v4speak_dark__heygen__t1

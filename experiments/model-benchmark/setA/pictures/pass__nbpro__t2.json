@@ -1,0 +1,31 @@
+{
+  "file": "pass__nbpro__t2.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man in the coat, the third is the older man and the kitchen. Picture: across a wooden kitchen table at night under a low warm hanging lamp. On the left the older man from the reference (knitted dark cap, short white and grey beard, dark wool cardigan over a light collared shirt) sits at the table, hands on the table by a mug. On the right the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers) stands beside him and holds an open hardback book with a plain dark red cover; the cover faces us, so its pages are never seen, held out in both hands toward the seated man. A loose green cloth and a closed black notebook lie on the table. An empty wooden shelf on the teal wall. Exactly two men, exactly four hands with five fingers each. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/s7O2LHnaggXccv1wlTTle_lay_pass.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/kJKN7HLpP9B3_EZJO1AMD_fox.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/aJHKoyvLJazqAbzSjYStf_tariq.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_pass",
+      "fox",
+      "tariq"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T14:08:45",
+  "seconds": 32.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture pass nbpro take 2",
+  "request_id": "01a2ae9a-8c67-72b0-934d-08b3f7cf58bc"
+}

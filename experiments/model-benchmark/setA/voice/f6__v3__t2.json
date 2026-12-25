@@ -1,0 +1,19 @@
+{
+  "file": "f6__v3__t2.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[dry, unhurried, across a table] Let him look. \u0627\u0644\u0644\u0647 told him to. What are you scared of?",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0088,
+  "date": "2026-12-25T13:57:35",
+  "seconds": 3.8,
+  "budget": "model-benchmark",
+  "note": "benchmark voice f6 v3 take 2",
+  "request_id": "01a2ae90-c2c0-7f51-b271-b66cbb6a60ce"
+}

@@ -1,0 +1,29 @@
+{
+  "file": "tariq__nbpro__t2.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man and the kitchen. Picture: low camera at table height looking up. the older man from the reference (knitted dark cap, short white and grey beard, dark wool cardigan over a light collared shirt) sits facing us behind the wooden table, framed from the waist up, one hand around a mug, the other resting on the table. High on the teal wall behind him, a wooden shelf with a book wrapped in plain green cloth tied with thin string. A warm hanging lamp at the top right edge. Only his beard and closed lips are softly edged by dim amber light. Exactly one man, exactly two hands with five fingers each. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9a/Bdn0vkLb7dZZ1f2yhjRnC_lay_tariq.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/aJHKoyvLJazqAbzSjYStf_tariq.jpg"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_tariq",
+      "tariq"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T14:08:45",
+  "seconds": 32.6,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture tariq nbpro take 2",
+  "request_id": "01a2ae9a-8c96-74c3-b1d9-ab591ab4fbf2"
+}

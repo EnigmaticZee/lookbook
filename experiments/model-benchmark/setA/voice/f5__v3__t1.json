@@ -1,0 +1,19 @@
+{
+  "file": "f5__v3__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/tts/eleven-v3",
+  "request": {
+    "text": "[quiet, serious, unhurried] \u0627\u0644\u0644\u0647 doesn't say, it just is. He says, Won't they think carefully about the \u0642\u0631\u0622\u0646? If it came from anyone but \u0627\u0644\u0644\u0647, they would find many contradictions in it.",
+    "voice": "Chris",
+    "stability": 0.5,
+    "output_format": "mp3_44100_192"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0185,
+  "date": "2026-12-25T13:57:42",
+  "seconds": 6.8,
+  "budget": "model-benchmark",
+  "note": "benchmark voice f5 v3 take 1",
+  "request_id": "01a2ae90-d050-7412-b72e-280c13352a6e"
+}

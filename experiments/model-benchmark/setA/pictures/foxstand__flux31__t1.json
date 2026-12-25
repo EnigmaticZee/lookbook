@@ -1,0 +1,30 @@
+{
+  "file": "foxstand__flux31__t1.png",
+  "service": "fal.ai",
+  "model": "blackforestlabs/flux-3.1/edit-image",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man, the third is the kitchen. Picture: low camera at table height looking up at the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers), who stands on the right side of the table, framed from the thighs up, turned slightly toward the left, one hand resting near the table. At the left edge, cropped by the frame, part of an open hardback book with a plain dark red cover; the cover faces us, so its pages are never seen, held by one older hand in a dark wool sleeve. A loose green cloth lies on the table in front. the same small old kitchen as in the reference, at night: teal walls, worn wooden cabinets, one warm hanging lamp. Only his beard and closed lips are softly edged by dim amber light. His head is about a quarter of the picture width. Exactly one man, plus the one hand at the left edge. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df9c/Y-bh4A_KznUAfVktTJyhw_lay_foxstand.jpg",
+      "https://v3b.fal.media/files/b/0ab7df9a/kJKN7HLpP9B3_EZJO1AMD_fox.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/QgLnNaP-SpbHyJX8elm_c_kitchen.jpg"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_foxstand",
+      "fox",
+      "kitchen"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.06,
+  "date": "2026-12-25T13:55:48",
+  "seconds": 25.5,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture foxstand flux31 take 1",
+  "request_id": "01a2ae8e-c9e0-7291-b2b9-cde8b1712794"
+}

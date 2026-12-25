@@ -1,0 +1,23 @@
+{
+  "file": "unwrap__veolite__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/veo3.1/lite/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. His upper hand pulls the string loose; the bow opens and the string falls away. Then he folds back the green cloth and it opens and drops onto the table, showing a closed hardback book with a plain dark red cover with nothing written on it. The book stays closed. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/yqsKhosvhOtjSPYn_EU1c_start_unwrap.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "6s",
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setA/pictures/unwrap__gpt26__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.18,
+  "date": "2026-12-25T14:00:00",
+  "seconds": 48.4,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion unwrap veolite take 1",
+  "request_id": "01a2ae92-4eb3-79f0-969d-8574181ac258"
+}

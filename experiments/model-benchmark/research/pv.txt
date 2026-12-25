@@ -1,0 +1,336 @@
+minimax/h3-max/image-to-video E 26-08 Billing is calculated per second of generated video. Video costs $0.05 per second at 480p, $0.08 per second at 768p and $0.16 per second at 1080p. A 5-second video at 768p costs $0.40.
+meta/muse-video-2/image-to-video - 26-12 Your request will cost $0.08 per second of video generated. A 5-second video will cost $0.40, and a 10-second video will cost $0.80.
+kling/v4.5-preview/image-to-video E 26-12 Video generation costs $0.066 per second of output at 480p (Draft Mode) and $0.246 per second at 1080p. A 5-second video costs $0.33 in Draft Mode or $1.23 at 1080p.
+minimax/h3-max-turbo/image-to-video E 26-09 Billing is calculated per second of generated video. Video costs $0.025 per second at 480p, $0.04 per second at 768p and $0.08 per second at 1080p. A 5-second video at 768p costs $0.20.
+fal-ai/kling-video/v3/pro/image-to-video E 26-02 For every second of video you generated, you will be charged $0.112 (audio off) or $0.168 (audio on), if voice control is used while generating audio you will be charged $0.196. For example, a 5s video with audio on and voice control will cost $0.98
+alibaba/happy-wan/image-to-video E 26-12 Billing is calculated per second of video generated: $0.05 at 480p, $0.10 at 720p, and $0.20 at 1080p. Audio and input frames incur no additional charge. A 5-second video costs $0.25, $0.50, or $1.00, respectively. Limited-time offer: Get 50% off this endpoint
+kling/v4/image-to-video E 26-10 Each second of output costs $0.157 at 720p, $0.235 at 1080p, or $0.549 at 4K. HDR adds $0.047 per output second at 1080p or $0.078 per output second at 4K. For example, a 5-second 4K video costs $2.745 in SDR or $3.135 in HDR.
+fal-ai/kling-video/v2.5-turbo/pro/image-to-video E 25-09 For 5s video your request will cost $0.35. For every additional second you will be charged $0.07.
+alibaba/happy-wan/prime/image-to-video E 26-12 Before discounts, each second of output costs $0.068 at 480p, $0.14 at 720p, $0.28 at 1080p, $0.51 at 4K, or $0.59 at 4K HDR. Input images are free. A 5-second video costs $2.55 at 4K or $2.95 at 4K HDR. Limited-time offer: Get 50% off this endpoint until Janu
+fal-ai/kling-video/v3/standard/image-to-video E 26-02 For every second of video you generated, you will be charged $0.084 (audio off) or $0.126 (audio on), if voice control is used while generating audio you will be charged $0.154. For example, a 5s video with audio on and voice control will cost $0.77
+fal-ai/kling-video/ai-avatar/v2/standard - 25-12 
+fal-ai/kling-video/v2.6/pro/image-to-video E 25-12 Videos generated without audio cost $0.07 per second. Videos with native audio cost $0.14 per second, and videos with native audio and voice control cost $0.168 per second. For example, a 5-second video with audio costs $0.70, while a 10-second video with audi
+minimax/h3-max/lip-sync/image-to-video - 26-09 Billing is calculated per second of generated video. Video costs $0.05 per second at 480p, $0.08 per second at 768p, $0.16 per second at 1080p, and $0.32 per second at 2K. A 1.2x multiplier is added to videos over 15 seconds. A 5-second video at 768p costs $0.
+fal-ai/veo3.1/fast/image-to-video - 25-10 For every second of video you generate you will be charged $0.10 without audio or $0.15 with audio for 720p or 1080p. At 4k, you will be charged $0.30 per second without audio, or $0.35 with. For example, a 5 second video at 1080p with audio on will cost $0.75
+fal-ai/kling-video/ai-avatar/v2/pro - 25-12 
+fal-ai/veo3.1/lite/image-to-video - 26-03 For every second of video you generate you will be charged $0.05 for 720p with audio, $0.03 for 720p without audio, $0.08 for 1080p with audio or $0.05 for 1080p without audio. For example, a 4 second video at 720p with audio will cost $0.20.
+alibaba/wan-3.0/image-to-video E 26-08 For every second of video you generate, you will be charged $0.05 480p, $0.10 720p, or $0.20 1080p. For example, a 5s video at 720p will cost $0.50. Pricing is subject to change.
+google/gemini-omni-flash/v1.2/image-to-video E 26-11 Billing is calculated per second of output video, by resolution. For 360p, your request will cost $0.0273 per second; for 720p, $0.0819 per second; for 1080p, $0.1229 per second; and for 4K, $0.2457 per second. Native audio is included, and the input images ar
+minimax/h3/image-to-video E 26-07 Video costs $0.05 per second at 480p, $0.06 per second at 768p, $0.13 per second at 2K and $0.16 per second at 4K.
+bytedance/seedance-2.5/image-to-video E 26-07 For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, for 1080p, roughly $1.164 per second of generated video, and for 4K, roughly $1.840 per second of gener
+bytedance/seedance-2.6/image-to-video E 26-12 Your request will cost $0.0234 per 1,000 tokens for 720p, $0.0256 per 1,000 tokens for 1080p and $0.0104 per 1,000 tokens for 4K video. The number of tokens is roughly given by (height of output video  width of output video  output video duration  24) / 1024.
+heygen/avatar-6/image-to-video - 26-11 Billing is calculated per second of video generated, at $0.10 per second for 1080p and $0.145 per second for 2K. Video length follows the input speech audio. A 10-second video costs $1.00 at 1080p or $1.45 at 2K.
+bytedance/omnihuman/v2 - 26-10 
+fal-ai/bytedance/omnihuman/v1.5 - 25-09 
+heygen/avatar-6/turbo/image-to-video - 26-11 Billing is calculated per second of video generated, at $0.05 per second for 1080p and $0.0875 per second for 2K. Video length follows the input speech audio. A 10-second video costs $0.50 at 1080p or $0.875 at 2K.
+fal-ai/kling-video/v2.5-turbo/standard/image-to-video - 25-10 For 5s video your request will cost $0.21. For every additional second you will be charged $0.042.
+xai/grok-imagine-video/v1.5/lite/image-to-video E 26-09 Priced per second of output video and per input image, by resolution: 480p at $0.02/sec, 720p at $0.03/sec, 1080p at $0.14/sec. Each input image costs $0.01. A 5-second clip with one input image costs $0.11 at 480p, $0.16 at 720p, or $0.71 at 1080p.
+fal-ai/veo3.1/image-to-video - 25-10 For every second of video you generate you will be charged $0.20 without audio or $0.40 with audio for 720p or 1080p. At 4k, you will be charged $0.40 per second without audio, or $0.60 with. For example, a 5 second video at 1080p with audio on will cost $2.00
+bytedance/seedance-2.6/flash/image-to-video E 26-12 Your request will cost $0.0094 per 1,000 tokens for 720p video and $0.0084 per 1,000 tokens for 1080p video. The number of tokens is roughly given by (height of output video  width of output video  output video duration  24) / 1024.
+fal-ai/kling-video/o3/pro/image-to-video E 26-02 For every second of video you generated, you will be charged $0.112 (audio off) or $0.14 (audio on). For example, a 5s video with audio on will cost $0.70
+bytedance/seedance-2.5/us/image-to-video E 26-09 For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, for 1080p, roughly $1.164 per second of generated video, and for 4K, roughly $1.840 per second of gener
+pixverse/v7/image-to-video - 26-12 Your request costs $0.03552 per second at 480p, $0.07104 at 720p, $0.14208 at 1080p, or $0.26640 at 2K. Audio generation is included at no additional charge. For example, a 5-second video costs $0.3552 at 720p or $0.7104 at 1080p.
+xai/grok-imagine-video/image-to-video - 26-01 A 6s 480p video will cost $0.302 ($0.05 per second of 480p video + $0.002 for image input). At an output resolution of 480p, every second costs $0.05, and at 720p, every second costs $0.07.
+xai/grok-imagine-video/v1.5/image-to-video E 26-05 Priced per second of output video, by resolution: 480p at $0.08/sec, 720p at $0.14/sec, 1080p at $0.25/sec. A 5-second clip costs $0.40 at 480p, $0.70 at 720p, and $1.25 at 1080p. Cost scales linearly with duration. Each reference image adds $0.01 (1–7 support
+sand-ai/magi-2/image-to-video E 26-11 Billing is calculated per requested second of video. 1080p video costs $0.10 per second. A 5-second video costs $0.50.
+kling/v4/flash/image-to-video - 26-09 Video costs $0.094 per second at 720p.
+fal-ai/kling-video/o3/standard/image-to-video E 26-02 For every second of video you generated, you will be charged $0.084 (audio off) or $0.112 (audio on). For example, a 5s video with audio on will cost $0.56.
+blackforestlabs/flux-3-max/image-to-video E 26-10 Billing is calculated per second of generated video. Video costs $0.17 per second at 720p, $0.29 per second at 1080p, $0.40 per second at 2K and $0.80 per second at 4K. A 10-second video at 720p costs $1.70.
+fal-ai/pixverse/v6/image-to-video - 26-03 Billing is calculated per second of video generated. Rates without audio / with audio are 360p: $0.025 / $0.035; 540p: $0.035 / $0.045; 720p: $0.045 / $0.060; 1080p: $0.090 / $0.115. For example, a 5-second video at 720p costs $0.225 without audio or $0.300 wi
+bytedance/seedance-2.0/fast/image-to-video E 26-04 For every second of 720p video you generated, you will be charged $0.2419/second. Your request will cost $0.0112 per 1,000 tokens. The number of tokens is given by (height of output video  width of output video  duration  24) / 1024.
+heygen/heygen-video/image-to-video - 26-10 Video costs $0.02 per second at 480p, $0.035 per second at 768p, and $0.075 per second at 1080p and 2K.
+fal-ai/veo3.1/fast/first-last-frame-to-video E 25-10 For every second of video you generate you will be charged $0.10 without audio or $0.15 with audio for 720p or 1080p. At 4k, you will be charged $0.30 per second without audio, or $0.35 with. For example, a 5 second video at 1080p with audio on will cost $0.75
+veed/fabric-1.0 - 25-09 480p - $0.08 per second, 720p - $0.15 per second
+fal-ai/minimax/hailuo-02/standard/image-to-video E 25-06 For each second of video generated at 768P, it will cost $0.045/sec. For each second of video generated at 512P, it will cost roughly $0.017/sec. A single 6 second 768p video will cost $0.27/video.
+alibaba/wan-3.0-prime/image-to-video E 26-08 Billing is calculated per second of video generated: $0.068 at 480p, $0.14 at 720p, or $0.28 at 1080p. For example, a 5-second video at 720p costs $0.70. Pricing is subject to change.
+fal-ai/wan/v2.7/image-to-video E 26-03 Your request will cost $0.10 per second for 720p resolution. For 1080p your request will cost $0.15 per second.
+bytedance/seedance-2.5/flash/image-to-video E 26-11 For 480p, your request will cost roughly $0.1345 per second of generated video, and for 720p, you will be charged roughly $0.3024 per second of generated video. Your request will cost $0.014 per 1,000 tokens. The number of tokens is roughly given by (height of
+tbc/mischief/mischief-2/image-to-video E 26-12 Billing is calculated per second of video generated. At 768p, your request will cost $0.02 per second, with or without audio. A 5-second video will cost $0.10, and a 10-second video will cost $0.20.
+google/gemini-omni-flash/v1.1/image-to-video E 26-08 Billing is calculated per second of output video, by resolution. For 360p, your request will cost $0.03 per second; for 720p, $0.10 per second; for 1080p, $0.15 per second; and for 4K, $0.30 per second. A 10-second 1080p clip costs $1.50, while the same clip a
+fal-ai/ltx-2.3/image-to-video/fast E 26-03 Your request will cost $0.06 per second for 1080p, $0.12 per second for 1440p or $0.24 per second for 2160p.
+fal-ai/veo3.1/lite/first-last-frame-to-video E 26-03 For every second of video you generate you will be charged $0.05 for 720p with audio, $0.03 for 720p without audio, $0.08 for 1080p with audio or $0.05 for 1080p without audio. For example, a 4 second video at 720p with audio will cost $0.20.
+bytedance/seedance-2.0/mini/image-to-video E 26-06 For every second of video generated, you will be charged roughly $0.0721/second for 480p and $0.1547/second for 720p. Actual cost calculations are based on token prices, with token costs being $0.007 per 1,000 tokens for both 480p and 720p. The number of token
+fal-ai/minimax/hailuo-2.3-fast/standard/image-to-video - 25-10 Your request will cost $0.19 per 6 second video generation, and $0.32 per 10 second video generation.
+fal-ai/veo3.1/first-last-frame-to-video E 25-10 For every second of video you generate you will be charged $0.20 without audio or $0.40 with audio for 720p or 1080p. At 4k, you will be charged $0.40 per second without audio, or $0.60 with. For example, a 5 second video at 1080p with audio on will cost $2.00
+blackforestlabs/flux-3.1/image-to-video - 26-12 Your request will cost $0.12 per second at 720p, $0.22 at 1080p, $0.28 at 1440p, and $0.41 at 4K. A 5-second video at 720p costs $0.60. The price depends only on the selected `resolution` and the video length; aspect ratio does not change it. Limited-time offe
+fal-ai/pixverse/swap - 25-11 For 5s video your request will cost $0.15 for 360p and 540p, $0.20 for 720p and $0.40 for 1080p. If input video duration is greater than 5 s the cost will double. For $1 you can generate 6 five-second clips at 360p/540p, 5 at 720p or 2 at 1080p (fewer if the i
+minimax/h3-max/camera-controls - 26-09 Billing is calculated per second of generated video. Video costs $0.05 per second at 480p, $0.08 per second at 768p and $0.16 per second at 1080p. A 5-second video at 768p costs $0.40.
+fal-ai/kling-video/v3/turbo/pro/image-to-video - 26-06 For every second of video you generate, you will be charged $0.14. For example, a 5s video will cost $0.70.
+fal-ai/kling-video/v3/turbo/standard/image-to-video - 26-06 For every second of video you generate, you will be charged $0.112. For example, a 5s video will cost $0.56
+fal-ai/heygen/avatar4/image-to-video - 26-02 Your request will cost $0.1 per output video second.
+lightricks/ltx-2.5/image-to-video/fast E 26-08 Billing is calculated per second of video generated: $0.09 at 720p, $0.13 at 1080p, $0.19 at 1440p, and $0.30 at 4K. Native audio is included at every resolution. For example, a 10-second video at 1080p costs $1.30.
+blackforestlabs/flux-3/image-to-video - 26-07 Your request will be charged at $0.17 per second of generated video at 720p, $0.29 per second at 1080p, $0.32 per second at 2K (1440p), and $0.47 per second at 4K (2160p).
+fal-ai/wan-25-preview/image-to-video - 25-09 Your request will cost $0.05 per second for 480p, $0.10 per second for 720p, $0.15 per second for 1080p.
+fal-ai/kling-video/o1/image-to-video E 25-12 
+fal-ai/kling-video/v1/pro/ai-avatar - 25-09 
+fal-ai/ffmpeg-api/images-to-video - 26-05 [Check current pricing in the playground](https://fal.ai/models/fal-ai/ffmpeg-api/images-to-video).
+wan/v2.6/image-to-video/flash - 26-01 Your request will cost $0.05 per second for 720p, $0.075 per second for 1080p.
+luma/agent/ray/v3.2/image-to-video E 26-06 For 5s video your request will cost $0.15 for 540p, $0.30 for 720p and $1.20 for 1080p. 10s is not available for image-to-video (start-frame requirement). HDR (5s) costs $0.60 at 720p and $2.40 at 1080p; HDR + EXR (5s) costs $0.90 at 720p and $3.60 at 1080p (5
+fal-ai/sync-lipsync/v3/image-to-video - 26-06 Your request will cost $0.1333 per output second.
+google/gemini-omni-flash/image-to-video - 26-06 Billing is based on total token consumption. Input tokens (text/audio/video) cost $1.875 per 1 million tokens. Output tokens cost $21.875 per 1 million tokens. For 720p video this costs approximately $0.13 per second of video.
+fal-ai/minimax/hailuo-2.3/standard/image-to-video - 25-10 Your request will cost $0.28 per 6 second video generation, and $0.56 per 10 second video generation.
+veed/fabric-2.0 - 26-12 Billing is based on output video duration at $0.10 per second at 720p. A 10-second video costs $1.00.
+fal-ai/kling-video/v3/4k/image-to-video E 26-04 For every second of video you generated, you will be charged $0.42 regardless of whether audio is on or off. For example, a 5s video will cost $2.10.
+lightricks/ltx-2.5/image-to-video/pro E 26-08 Your request will cost $0.12 per second for 720p or $0.17 per second for 1080p.
+fal-ai/pixverse/v6/transition E 26-03 Billing is calculated per second of video generated. Rates without audio / with audio are 360p: $0.025 / $0.035; 540p: $0.035 / $0.045; 720p: $0.045 / $0.060; 1080p: $0.090 / $0.115. For example, a 5-second video at 720p costs $0.225 without audio or $0.300 wi
+fal-ai/kling-video/v1/standard/ai-avatar - 25-09 
+blackforestlabs/flux-3-max/keyframes-to-video - 26-10 Billing is calculated per second of generated video. Video costs $0.17 per second at 720p, $0.29 per second at 1080p, $0.40 per second at 2K and $0.80 per second at 4K. A 10-second video at 720p costs $1.70.
+fal-ai/ltx-2.3-22b/distilled/image-to-video E 26-03 Your request will cost $0.001205 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.1344.
+fal-ai/ltx-2.3/image-to-video E 26-03 Your request will cost $0.08 per second for 1080p, $0.16 per second for 1440p or $0.32 per second for 2160p.
+wan/v2.6/image-to-video - 25-12 Your request will cost $0.10 per second for 720p, $0.15 per second for 1080p.
+fal-ai/minimax/hailuo-02-fast/image-to-video - 25-08 Estimated pricing is $0.017 per second of video generated at 512p. For example, 6 seconds would cost approximately $0.102.
+alibaba/happy-horse/v1.1/image-to-video - 26-06 For every second of 720p video you generated, you will be charged $0.14/second. For 1080p video you will be charged $0.18/second.
+fal-ai/vidu/q4/image-to-video - 26-10 Your request will cost $0.045 per second at 540p, $0.095 at 720p, $0.12 at 1080p, $0.19 at 2K and $0.39 at 4K. For example, a 5-second video at 720p costs $0.475.
+fal-ai/longcat-video/distilled/image-to-video/720p - 25-10 Your request will cost $0.01 per generated second of video. Generated seconds are calculated at 30 frames per second.
+fal-ai/veo3/fast/image-to-video - 25-07 For every second of video you generated, you will be charged $0.10 (audio off) or $0.15 (audio on). For example, a 5s video with audio on will cost $0.75.
+bytedance/seedance-2.0/us/image-to-video E 26-09 For every second of 720p video you generated, you will be charged $0.3024/second and for 1080p you will be charged $0.7484/second. For 480p you will be charged $0.1406/second and for 4k you will be charged $1.5552/second. Your request will cost $0.014 per 1000
+blackforestlabs/flux-3.1/fast/image-to-video - 26-12 Your request will cost $0.10 per second at 720p, $0.20 at 1080p, $0.26 at 1440p, and $0.39 at 4K. A 5-second video at 720p costs $0.50. The price depends only on the selected `resolution` and the video length; aspect ratio does not change it. Limited-time offe
+tbc/mischief/mischief-1/image-to-video - 26-12 Billing is calculated per second of video generated. For 480p, your request will cost $0.005 per second; for 720p, $0.01 per second. A 5-second video will cost $0.025 at 480p or $0.05 at 720p.
+fal-ai/vidu/q3/image-to-video/turbo E 26-02 Your request will cost $0.035 per video second for 360p and 540 p, cost will be 2.2x for 720p and 1080p resolution.
+fal-ai/kling-video/o1/standard/image-to-video E 25-12 
+fal-ai/vidu/q3/image-to-video E 26-01 Your request will cost $0.07 per video second for 360p and 540 p, cost will be 2.2x for 720p and 1080p resolution.
+tbc/mischief-1/image-to-video - 26-10 Billing is calculated per second of video generated. For 480p, the cost is $0.005 per second; for 720p, $0.01 per second. A 5-second video costs $0.025 at 480p or $0.05 at 720p.
+blackforestlabs/flux-3/first-last-frame-to-video E 26-07 Your request will be charged at $0.17 per second of generated video at 720p, and $0.29 per second at 1080p.
+alibaba/happy-wan/us/prime/image-to-video E 26-12 Generated video costs $0.068/sec at 480p, $0.14/sec at 720p, and $0.28/sec at 1080p. Still images incur no input charge. A 5-second video costs $0.34, $0.70, or $1.40, respectively. Limited-time offer: Get 50% off this endpoint until January 14, 2027 at 00:00 
+alibaba/happy-horse/image-to-video - 26-04 For every second of 720p video you generated, you will be charged $0.14/second. For 1080p video you will be charged $0.28/second.
+fal-ai/minimax/hailuo-2.3/pro/image-to-video - 25-10 Your request will cost $0.49 per video generation.
+fal-ai/minimax/hailuo-02/pro/image-to-video E 25-06 For each second of video generated, it will cost $0.08/sec. A single 6 second video will cost $0.48/video.
+fal-ai/pixverse/c1/image-to-video - 26-04 Billing is calculated per second of video generated. Rates without audio / with audio are 360p: $0.030 / $0.040; 540p: $0.040 / $0.050; 720p: $0.050 / $0.065; 1080p: $0.095 / $0.120. For example, a 5-second video at 720p costs $0.250 without audio or $0.325 wi
+fal-ai/veo3/image-to-video - 25-08 For every second of video you generated, you will be charged $0.20 (audio off) or $0.40 (audio on). For example, a 5s video with audio on will cost $2.
+fal-ai/longcat-video/distilled/image-to-video/480p - 25-10 Your request will cost $0.005 per generated second of video. Generated seconds are calculated at 15 frames per second.
+fal-ai/kling-video/o3/4k/image-to-video E 26-04 For every second of video you generated, you will be charged $0.42 regardless of whether audio is on or off. For example, a 5s video will cost $2.10.
+blackforestlabs/flux-3/image-to-video/draft - 26-08 Your request will be charged at $0.06 per second of generated draft video (720p).
+veed/fabric-1.0/fast - 25-10 480p - $0.10 per second, 720p - $0.20 per second
+fal-ai/bytedance/omnihuman - 25-07 
+fal-ai/pixverse/v5/image-to-video - 25-08 For 5s video your request will cost $0.15 for 360p and 540p, $0.20 for 720p and $0.40 for 1080p. For $1 you can generate 6 clips at 360p/540p, 5 at 720p or 2 at 1080p.
+fal-ai/ltxv-13b-098-distilled/image-to-video - 25-07 Your request will cost $0.02 per second, billed at 24 frames per second. For $1 you can generate 50 seconds of video. Enabling `detail_pass` will double the billed seconds.
+fal-ai/ltx-2.3-22b/image-to-video E 26-03 Your request will cost $0.001605 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.179.
+fal-ai/minimax/hailuo-2.3-fast/pro/image-to-video - 25-10 
+fal-ai/pixverse/v5.5/image-to-video - 25-12 Video costs $0.20 for 360p and 540p, $0.267 for 720p and $0.533 for 1080p for a 5-second single clip without audio. 8-second videos cost $0.40, $0.533 and $1.067. 10-second videos cost $0.44 and $0.587, and 1080p supports up to 8 seconds. Audio adds $0.044, mu
+blackforestlabs/flux-3/keyframes-to-video - 26-07 Your request will be charged at $0.17 per second of generated video at 720p, and $0.29 per second at 1080p.
+fal-ai/pixverse/c1/transition E 26-04 Billing is calculated per second of video generated. Rates without audio / with audio are 360p: $0.030 / $0.040; 540p: $0.040 / $0.050; 720p: $0.050 / $0.065; 1080p: $0.095 / $0.120. For example, a 5-second video at 720p costs $0.250 without audio or $0.325 wi
+fal-ai/ltx-2.3-quality/image-to-video - 26-06 Your request will cost $0.0024075 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.270.
+pixelcut/looping-video - 26-09 Pricing per second of output video is $0.04 at 480p, $0.08 at 768p and $0.16 at 1080p. Motion style and audio don't change the price. For example, a 5-second loop at 1080p would cost $0.80.
+fal-ai/vidu/q2/image-to-video/pro E 25-10 For 720 p your video request would cost $0.10 along with a $0.05 for every video second. For 1080 p each request will cost $0.30 along with $0.10 for every video second.
+pixverse/v6/max/image-to-video - 26-10 Billing is calculated per second of video generated. For 360p, your request will cost $0.054 per second without audio and $0.081 with audio; for 540p, $0.081 without audio and $0.099 with audio; for 720p, $0.099 without audio and $0.135 with audio; and for 108
+minimax/h3-max/image-to-video/loop - 26-10 Video costs $0.0325 per second at 480p, $0.052 per second at 768p, and $0.104 per second at 1080p. Note: these are promotional rates, 35% off for a limited time. The discount ends October 31, after which 480p is $0.05/second, 768p is $0.08/second, and 1080p is
+blackforestlabs/flux-3/keyframes-to-video/draft - 26-08 Your request will be charged at $0.06 per second of generated draft video (720p).
+fal-ai/pixverse/v5/transition E 25-08 For 5s video your request will cost $0.15 for 360p and 540p, $0.20 for 720p and $0.40 for 1080p. For $1 you can generate 6 clips at 360p/540p, 5 at 720p or 2 at 1080p.
+fal-ai/pixverse/v5.6/image-to-video - 26-01 Video costs $0.156 for 360p and 540p, $0.20 for 720p and $0.333 for 1080p for a 5-second video without audio. 8-second videos cost $0.311, $0.40 and $0.667. 10-second videos cost $0.342 and $0.44, and 1080p supports up to 8 seconds. Audio adds $0.20. A 5-secon
+fal-ai/vidu/q2/image-to-video/turbo E 25-10 For 720 p each video second will cost $0.05. For 1080 p each request will cost $0.20 along with $0.05 for every video second.
+fal-ai/pixverse/v5.5/transition E 25-12 Video costs $0.20 for 360p and 540p, $0.267 for 720p and $0.533 for 1080p for a 5-second video without audio. 8-second videos cost $0.40, $0.533 and $1.067. 10-second videos cost $0.44 and $0.587, and 1080p supports up to 8 seconds. Audio adds $0.044. A 5-seco
+blackforestlabs/flux-3/first-last-frame-to-video/draft E 26-08 Your request will be charged at $0.06 per second of generated draft video (720p).
+fal-ai/ovi/image-to-video - 25-10 
+fal-ai/longcat-video/image-to-video/720p - 25-10 Your request will cost $0.04 per generated second of video. Generated seconds are calculated at 30 frames per second.
+fal-ai/kandinsky6-pro/image-to-video - 26-10 A 5-second 480p video costs $1.40 at the default 50 steps. 20 steps cost $0.58, 8 steps cost $0.25, and each step adds about $0.027. Upscaling (16:9) adds $0.14 for 2×, $0.18 for 1080p and $0.58 for 4×, so at 50 steps these cost $1.54, $1.58 and $1.98 (square 
+fal-ai/pixverse/v5.6/transition E 26-01 Video costs $0.156 for 360p and 540p, $0.20 for 720p and $0.333 for 1080p for a 5-second video without audio. 8-second videos cost $0.311, $0.40 and $0.667. 10-second videos cost $0.342 and $0.44, and 1080p supports up to 8 seconds. Audio adds $0.20. A 5-secon
+fal-ai/longcat-video/image-to-video/480p - 25-10 Your request will cost $0.025 per generated second of video. Generated seconds are calculated at 15 frames per second.
+fal-ai/ltx-2.3-quality/ingredient - 26-06 Your request will cost $0.0024075 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.270.
+fal-ai/creatify/aurora - 25-12 Your request will cost $0.07 per video second for 480p, $0.14 per video second for 720p generation. Video seconds will be rounded upwards, meaning that a generation with an output video of 9.4 seconds will be billed as a 10 second video.
+fal-ai/decart/lucy-5b/image-to-video - 25-08 
+fal-ai/wan/v2.2-a14b/image-to-video/turbo E 25-07 Your request will cost $0.10 per video for 720p, $0.075 per video for 580p, $0.05 per video for 480p.
+fal-ai/wan/v2.2-5b/image-to-video - 25-07 
+fal-ai/wan/v2.2-a14b/image-to-video E 25-07 Your request will cost $0.08 per video second for 720p, $0.06 per video second for 580p, $0.04 per video second for 480p. Video seconds are calculated at 16 frames per second.
+fal-ai/sync-lipsync/v3 - 26-04 
+fal-ai/sync-lipsync/v2 - 25-04 Your request will cost $3 per minute of video.
+fal-ai/sync-lipsync/v2/pro - 25-09 
+veed/lipsync - 25-05 
+fal-ai/pixverse/lipsync - 25-06 For every second of output videos your request will cost $0.04. If audio is not provided for every 100 characters your request will cost $0.24.
+veed/lipsync/v2 - 26-07 Your request will cost $0.07 for every second of output video.
+fal-ai/heygen/v3/lipsync/precision - 26-04 
+fal-ai/sync-lipsync - 25-01 
+descript/lipsync/v2.5 - 26-12 Your request costs $0.08 per second of output video. For example, 30 seconds of output costs $2.40.
+fal-ai/heygen/v3/lipsync/speed - 26-04 
+fal-ai/sync-lipsync/react-1 - 25-12 
+lightricks/ltx-2.5/audio-to-video/pro - 26-08 Billing is calculated at $0.17 per second of input audio at 1080p. Native audio is included. For example, 10 seconds of input audio cost $1.70.
+fal-ai/elevenlabs/dubbing - 26-01 Your request will cost $0.6 per minute. The calculation will be based on the closest minute after rounding upwards.
+fal-ai/ltx-2.3-22b/distilled/audio-to-video E 26-03 Your request will cost $0.001205 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.1344.
+fal-ai/ltx-2.3/audio-to-video - 26-03 Your request will cost $0.10 per second.
+lightricks/ltx-2.5/audio-to-video/fast - 26-08 Billing is calculated at $0.13 per second of input audio at 1080p. Native audio is included. For example, 10 seconds of input audio cost $1.30.
+pixverse/music-video/vibemv - 26-09 For 720p, your request will cost $0.06 per second; for 1080p, $0.09 per second. Audio is billed in whole seconds, rounded up, with a 10-second minimum and a 6-minute maximum.
+fal-ai/ltx-2.3-quality/audio-to-video - 26-06 Your request will cost $0.0024075 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.270.
+fal-ai/ltx-2.3-22b/audio-to-video E 26-03 Your request will cost $0.001605 per megapixel of generated video data (width × height × frames), rounded up. For example, if you generate a video that is 121 frames long at 1280 × 720, your total generated video is ≈112 MP, and your request will cost $0.179.
+mureka/api/generate/lyrics-video - 26-09 Billing is calculated per generated video. Your request will cost $0.10 per lyrics video. For $1 you can generate 10 videos.
+fal-ai/wan/v2.2-14b/speech-to-video - 25-08 Your request will cost $0.20 per video second for 720p, $0.15 per video second for 580p, $0.10 per video second for 480p. Video seconds are calculated at 16 frames per second.
+=====
+google/nano-banana-3/edit 26-12 Text/thinking tokens (per 1M): $1.764 input, $8.823 output. Image tokens (per 1M): $1.764 input, $35.294 output. Changing the resolution parameter significantly affects cost; by default we use 1K.
+fal-ai/nano-banana-pro/edit 25-11 Pricing per output image is $0.15 at 1K and 2K and $0.30 at 4K. If web search is used, an additional $0.015 will be charged. The same rates apply to generation and editing; for example, 4 images at 2K would cost $0.60.
+fal-ai/nano-banana-2/edit 26-02 Pricing per output image is $0.06 at 0.5K (512px), $0.08 at 1K, $0.12 at 2K and $0.16 at 4K. Web or image search adds $0.015 per image, and high thinking adds $0.002 per image. The same rates apply to generation and editing; for e
+openai/gpt-image-2.6/sunburst/edit 26-11 Text tokens (per 1M): $5.00 input, $1.25 cached, $10.00 output. Image tokens (per 1M): $8.00 input, $2.00 cached, $30.00 output. Changing the quality parameter significantly affects cost; by default we use high. Adjust it to your 
+fal-ai/nano-banana/edit 25-08 Each image costs $0.0398. For $1.00, you can generate 25 images.
+google/nano-banana-2.1/edit 26-10 Text/thinking tokens (per 1M): $1.764 input, $8.823 output. Image tokens (per 1M): $1.764 input, $35.294 output. Changing the resolution parameter significantly affects cost; by default we use 1K. See the description at the bottom
+bytedance/seedream/v5.5/edit 26-11 Billing is calculated per output image, including an input-image fee for each output generated. Each output costs $0.03 at 1K or 1.5K, $0.0525 at 2K, or $0.1185 at 4K, plus $0.012 per input image per output. For custom dimensions,
+openai/gpt-image-2/edit 26-04 Text tokens (per 1M): $5.00 input, $1.25 cached, $10.00 output. Image tokens (per 1M): $8.00 input, $2.00 cached, $30.00 output. Changing the quality parameter significantly affects cost; by default we use high. Adjust it to your 
+openai/gpt-image-2.5/sunburst/edit 26-09 Text tokens (per 1M): $5.00 input, $1.25 cached, $10.00 output. Image tokens (per 1M): $8.00 input, $2.00 cached, $30.00 output. Changing the quality parameter significantly affects cost; by default we use high. Adjust it to your 
+meta/muse-image-2/edit 26-12 Your request will cost $0.01 per generated image.
+openai/gpt-image-2.5/flare/edit 26-09 Text tokens (per 1M): $5.00 input, $1.25 cached, $10.00 output. Image tokens (per 1M): $8.00 input, $2.00 cached, $30.00 output. Changing the quality parameter significantly affects cost; by default we use high. Adjust it to your 
+openai/gpt-image-2.6/flare/edit 26-11 Text tokens (per 1M): $5.00 input, $1.25 cached, $10.00 output. Image tokens (per 1M): $8.00 input, $2.00 cached, $30.00 output. Changing the quality parameter significantly affects cost; by default we use high. Adjust it to your 
+fal-ai/seedvr/upscale/image 25-09 0.001 megapixels
+fal-ai/bytedance/seedream/v4.5/edit 25-12 0.04 images
+fal-ai/esrgan 23-10 Your request will cost $0.00111 per compute second
+bytedance/seedream/v5/pro/edit 26-07 You will be charged for both input and output images. The first input image is not charged, and every additional input image will cost $0.0045. Tentative pricing is $0.0675+ $(0.0045 x number of additional input images) per output
+fal-ai/flux-2-pro/edit 25-11 Your request will cost $0.03 for the first megapixel of output, plus $0.015 per extra megapixel of input and output, rounded up to the nearest megapixel. For example, a 1024x1024 image will cost $0.03, and a 1920x1080 image will c
+blackforestlabs/flux-3.1/edit-image 26-12 Your request will cost $0.03 at 1K, $0.06 at 2K, and $0.28 at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not change it.
+meta/muse-image/edit 26-08 0.01 images
+blackforestlabs/flux-3/klein/edit-image 26-10 Pricing per output image is $0.008 at 768 × 768, $0.009 at 1K, $0.011 at 1.5K, $0.014 at 2K, and $0.036 at 4K. The same rates apply to generation and editing; for example, 10 images at 1K would cost $0.09.
+topaz/upscale/image/precision 26-08 Your request will cost $0.08 per started 24 megapixels of output for every precision model. For example, an output up to 24 MP costs $0.08, over 24 MP and up to 48 MP costs $0.16, and over 48 MP and up to 72 MP costs $0.24.
+fal-ai/bytedance/seedream/v4/edit 25-09 0.03 images
+blackforestlabs/flux-3/edit-image 26-10 Your request will cost $0.041 at 768×768, $0.048 at 1K, $0.07 at 1.5K, $0.10 at 2K, and $0.607 at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not
+fal-ai/flux-2/klein/9b/edit 26-01 Requests cost $0.011 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024×1024 generation with a 512×512 input image will cost $0.022 (1 MP input + 1 MP output, each costing $0.011).
+xai/grok-imagine-image/edit 26-01 Your request will cost $0.022 per image ($0.02 for image output + $0.002 for image input).
+fal-ai/recraft/upscale/crisp 25-05 0.004 images
+xai/grok-imagine-image/v2.0/edit 26-08 Your request will cost $0.04 (low) or $0.06 (medium) per image for 1K, and $0.06 (low) or $0.08 (medium) per image for 2K, plus $0.01 per input image.
+blackforestlabs/flux-3.1/fast/edit-image 26-12 Your request will cost $0.015 at 1K, $0.04 at 2K, and $0.11 at 4K per image. The price depends only on the selected `resolution`; aspect ratio and the number of reference images (up to 10) do not change it.
+ideogram/v4.6/edit 26-11 Billing is per output image. At 2K or below, very low costs $0.008, low $0.03, medium $0.06, and high $0.22. Above 2K, low costs $0.06, medium $0.20, and high $0.60; very low is limited to 2K. Reference images, masks, transparency
+fal-ai/flux-2/edit 25-11 Requests cost $0.012 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512512 size image input will cost $0.024 (1 MP input + 1 MP output, each costing $0.012).
+fal-ai/clarity-upscaler 24-02 0.03 megapixels
+bytedance/seedream/v5/flash/edit 26-09 0.027 images
+fal-ai/qwen-image-edit-2511 25-12 0.03 megapixels
+fal-ai/flux-2/klein/4b/edit 26-01 0.01 megapixels
+fal-ai/flux-2/flash/edit 25-12 Requests cost $0.005 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512512 size image input will cost $0.010 (1 MP input + 1 MP output, each costing $0.005).
+microsoft/mai-image-2.7/edit 26-11 Billing is calculated from token usage at $5 per million text input tokens, $8 per million image input tokens, and $34 per million image output tokens. For 1,024 input image tokens and 1,024 output image tokens, image-token charge
+krea/v3/edit 26-10 Your request will cost $0.03 at 1K and $0.06 above 1K per output image. Each reference image adds $0.02 at 1K and $0.07 above 1K. High reasoning adds $0.02. Ultra reasoning adds $0.20, always bills the output at $0.06, and charges
+google/nano-banana-lite/edit 26-06 Text tokens (per 1M): $0.3125 input, $1.875 output. Image tokens (per 1M): $0.3125 input, $37.50 output. Output images are generated at a fixed 1K (1024x1024px)
+fal-ai/qwen-image-edit-2511-multiple-angles 26-01 0.035 megapixels
+alibaba/qwen-image-3/edit 26-07 Your request will cost $0.04 per generated image at 1K resolution, and $0.075 per generated image at 2K resolution.
+topaz/upscale/image/generative 26-08 Your request will cost $0.08 per started 8 megapixels of output with Wonder 4, Wonder 3.5, or Wonder 3, and $0.08 per started 4 megapixels with Wonder, Wonder 2, Recover 3, Standard MAX, Redefine, Recovery, or Recovery V2. A 24 MP
+fal-ai/gemini-3-pro-image-preview/edit 25-11 Pricing per output image is $0.15 at 1K and 2K and $0.30 at 4K. If web search is used, an additional $0.015 will be charged. The same rates apply to generation and editing; for example, 4 images at 2K would cost $0.60.
+fal-ai/gemini-25-flash-image/edit 25-08 Each image costs $0.0398. For $1.00, you can generate 25 images.
+kling/v4/image-to-image 26-11 Your request will cost $0.063 per image at 2K, $0.094 at 4K and $0.157 at 8K, plus $0.003 per reference image or element. You pay for each image returned, so a request for 4 images at 2K with 1 reference image costs $0.255. Failed
+google/nano-banana-3/upsample 26-12 Text/thinking tokens (per 1M): $1.764 input, $8.823 output. Image tokens (per 1M): $1.764 input, $35.294 output. Changing the resolution parameter significantly affects cost; by default we use 2K.
+microsoft/mai-image-2.7/flash/edit 26-11 Billing is calculated from token usage at $1.75 per million text input tokens, $2.50 per million image input tokens, and $10 per million image output tokens. For 1,024 input image tokens and 1,024 output image tokens, image-token 
+ideogram/v4.5/edit 26-09 Your request will cost $0.008 per image with Very Low, $0.03 with Low, $0.06 with Medium, and $0.22 with High quality. The image size does not change the price.
+minimax/h3-image/edit 26-11 Billed on MiniMax token usage: $2.30 per 1M input text tokens, $1.50 per 1M input image tokens and $3.80 per 1M output image tokens.
+bytedance/seedream/v5/lite/edit 26-07 0.035 images
+clarityai/crystal-upscaler 25-11 0.016 megapixels
+fal-ai/flux-2-max/edit 25-12 The first processed megapixel will cost $0.07. Each additional megapixel will cost $0.03. Input images counted as processed megapixel.
+fal-ai/gemini-3.1-flash-image-preview/edit 26-02 Pricing per output image is $0.06 at 0.5K (512px), $0.08 at 1K, $0.12 at 2K and $0.16 at 4K. Web or image search adds $0.015 per image, and high thinking adds $0.002 per image. The same rates apply to generation and editing; for e
+bria/fibo-edit-1.5/expand 26-10 Your request will cost $0.04 per image.
+fal-ai/z-image/turbo/image-to-image 25-12 0.005 megapixels
+fal-ai/flux-2/turbo/edit 25-12 Requests cost $0.008 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024x1024 generation with 512512 size image input will cost $0.016 (1 MP input + 1 MP output, each costing $0.008).
+xai/grok-imagine-image/quality/edit 26-04 Your request will cost $0.05 per output image for 1K and $0.07 per output image for 2K in addition to $0.01 per input image.
+fal-ai/kling-image/o3/image-to-image 26-02 Your request will cost $0.028 per image for 1K/2K, price will be double for 4K
+fal-ai/wan/v2.7/edit 26-04 0.03 images
+bria/upscale/image/exact 26-11 Your request will cost $0.08 for output images up to 24 MP, $0.16 for outputs above 24 MP and up to 48 MP, and $0.24 for outputs above 48 MP and up to 72 MP.
+fal-ai/wan/v2.7/pro/edit 26-04 0.075 images
+fal-ai/qwen-image-edit-plus 25-09 0.03 megapixels
+bria/fibo-2/edit 26-10 Billing is calculated per edited image. Your request will cost $0.04 per image. For example, editing 10 images costs $0.40.
+kandinsky/image-sr/v2 26-12 Your request will cost $0.001 per output megapixel (1024×1024 pixels), rounded up to the next whole megapixel.
+fal-ai/seedvr/upscale/image/seamless 26-03 0.0025 megapixels
+bria/increase-resolution 26-09 Your request will cost $0.04 per image.
+topaz/upscale/image/creative 26-08 Your request will cost $0.08 per started 2 megapixels of output with Bloom 2, Bloom, or Bloom Realism. For example, a 24 MP output costs $0.96.
+fal-ai/flux-2-flex/edit 25-11 Your request will cost $0.05 per megapixel on both input and output side, rounded up to the nearest megapixel. For example, a 1024x1024 image will cost $0.05, and a 1920x1080 image will cost $0.10 ($0.05 × 2 megapixels). Similarly
+topaz/upscale/image/transparent 26-08 Transparent Upscale always produces a fixed 4× enlargement in width and height (16× the source pixel area) and preserves the alpha channel in PNG. Your request will cost $0.08 per started 24 megapixels of output. For example, 1024
+fal-ai/kling-image/o1 25-12 0.028 images
+fal-ai/kling-image/v3/image-to-image 26-02 0.028 images
+fal-ai/qwen-image-edit/inpaint 25-09 0.03 megapixels
+minimax/h3-image/highspeed/edit 26-11 Billing is based on actual token usage: $23 per 10 million input text tokens, $30 per 10 million input image tokens, and $76 per 10 million output image tokens. Prompt enhancement is included in reported input text token usage.
+fal-ai/flux-2/klein/9b/base/edit 26-01 Requests cost $0.011 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024×1024 generation with a 512×512 input image will cost $0.022 (1 MP input + 1 MP output, each costing $0.011).
+wan/v2.6/image-to-image 25-12 0.03 images
+bytedance/seedream/v5/pro/us/edit 26-11 You will be charged for both input and output images. The first input image is not charged, and every additional input image will cost $0.0045. Tentative pricing is $0.0675+ $(0.0045 x number of additional input images) per output
+fal-ai/hunyuan-image/v3/instruct/edit 26-01 0.09 megapixels
+luma/agent/uni-1/v1/edit 26-06 Each edit costs $0.042, plus $0.003 per reference or source image. For example, an edit using 1 source image costs $0.045.
+fal-ai/phota/edit 26-03 Your request will cost $0.09 per 1K image and $0.18 per 4K image. Each 1K image costs 1 unit, and each 4K image charges 2 units, with each unit costing $0.09.
+ideogram/v4/image-to-image 26-06 Your request will cost $0.0075 per megapixel in TURBO mode, $0.015 per megapixel in BALANCED mode, or $0.025 per megapixel in QUALITY mode. For example, a 2048 x 2048 image will cost $0.03, $0.06 or $0.10 based on the mode.
+fal-ai/flux-2/klein/4b/base/edit 26-01 Requests cost $0.009 per megapixel of input and output. Input images will be resized to 1MP. For example, a 1024×1024 generation with a 512×512 input image will cost $0.018 (1 MP input + 1 MP output, each costing $0.009).
+fal-ai/qwen-image-edit/image-to-image 25-09 0.03 megapixels
+fal-ai/ideogram/character/edit 25-08 Each image costs $0.10 with TURBO, $0.15 with BALANCED, and $0.20 with QUALITY.
+bria/fibo-edit/relight 26-01 0.04 images
+luma/agent/uni-1/v1/max/edit 26-06 Each edit costs $0.102, plus $0.003 per reference or source image. For example, an edit using 1 source image costs $0.105.
+bria/fibo-edit/colorize 26-01 0.04 images
+bria/fibo-edit-1.5/edit 26-08 0.04 images
+bria/fibo-edit/edit 26-01 0.04 images
+fal-ai/hidream-o1-image/edit 26-05 0.01 megapixels
+fal-ai/recraft/upscale/creative 25-05 0.25 images
+fal-ai/qwen-image/image-to-image 25-08 Your request will cost $0.02 per megapixel.
+fal-ai/wan-25-preview/image-to-image 25-09 Your request will cost $0.05 per image.
+bria/fibo-edit/restore 26-01 0.04 images
+fal-ai/ideogram/upscale 25-02 0.06 images
+fal-ai/hidream-o1-image/dev/edit 26-05 0.005 megapixels
+bria/upscale/creative 26-02 0.04 images
+fal-ai/boogu-image/edit 26-06 Your request will cost $0.04 per megapixel of each generated image (a 1024×1024 image is 1 megapixel). For example, a 1MP image costs $0.04 and a 2048×2048 (4MP) image costs $0.16. Generating multiple images multiplies the cost by
+fal-ai/creative-upscaler 24-02 This model uses GPU-based pricing on GPU-A100 machines.
+fal-ai/qwen-image-edit-2509 25-12 0.03 megapixels
+bria/fibo-edit/erase_by_text 26-01 None None
+bria/fibo-edit/sketch_to_colored_image 26-01 None None
+bria/fibo-edit/reseason 26-01 None None
+bria/fibo-edit/restyle 26-01 None None
+bria/fibo-edit/replace_object_by_text 26-01 None None
+bria/fibo-edit/add_object_by_text 26-01 None None
+bria/fibo-edit/blend 26-01 None None
+fal-ai/flux/srpo/image-to-image 25-09 None None
+fal-ai/flux-1/srpo/image-to-image 25-09 None None
+bria/fibo-edit/rewrite_text 26-01 None None
+fal-ai/wan/v2.2-a14b/image-to-image 25-09 None None
+elevenlabs/tts/eleven-v4 26-09 None None
+google/gemini-3.8-flash-tts 26-09 Billing is based on Google's token counts: $0.59 per 1M input text tokens and $10.59 per 1M output audio tokens. Audio is about 25 tokens per second, so a minute of audio output costs about $0.0159. From January 1, 2027 at 00:00 U
+fal-ai/minimax/speech-2.8-hd 26-02 None None
+fal-ai/minimax/speech-02-hd 25-05 Your request will cost $0.1 per 1000 characters.
+fal-ai/elevenlabs/tts/turbo-v2.5 25-02 None None
+elevenlabs/tts/eleven-v4-turbo 26-09 None None
+fal-ai/minimax/voice-clone 25-05 Each voice clone request will cost $1.5, with preview inputs costing $0.3 per 1000 characters.
+fal-ai/qwen-3-tts/text-to-speech/1.7b 26-01 None None
+fal-ai/qwen-3-tts/voice-design/1.7b 26-01 None None
+heygen/heygen-voice 26-10 Speech costs $0.03 per 1,000 characters of input text.
+fal-ai/chatterbox/text-to-speech 25-06 Your request will cost $0.025 per 1000 characters.
+fal-ai/chatterbox/text-to-speech/multilingual 25-09 None None
+fal-ai/minimax/speech-2.8-turbo 26-02 None None
+fal-ai/minimax/speech-2.6-hd 25-10 None None
+fal-ai/inworld-tts 26-03 Your request will cost $0.01 per 1,000 characters.
+microsoft/mai-voice-2.1/text-to-speech 26-12 Your request will cost $0.022 per 1,000 characters.
+xai/tts/v1 26-03 Your request will cost $0.015 per 1000 characters.
+fal-ai/zonos2 26-06 None None
+resemble-ai/chatterboxhd/text-to-speech 25-06 Your request will cost $0.04 per 1000 characters.
+fal-ai/minimax/voice-design 25-07 Designing a voice will cost $3 per created voice, with $0.03 per 1,000 preview characters
+fal-ai/index-tts-2/text-to-speech 25-10 Your request will cost $0.002 per second of generated audio.
+google/gemini-3.8-flash-lite-tts 26-09 None None
+heygen/heygen-voice/turbo 26-10 Speech costs $0.004 per 1,000 characters of input text.
+alibaba/qwen-audio-3.1-tts/plus 26-12 Usage is billed at $0.03 per 1,000 input characters. Each Chinese character (including Japanese kanji) counts as 2 characters, and spaces at the start and end aren't billed. The instruction text is not billed.
+fal-ai/minimax/speech-02-turbo 25-05 Your request will cost $0.06 per 1,000 characters.
+fal-ai/bytedance/seed-speech/tts/v2 26-06 None None
+microsoft/mai-voice-2.1/flash/text-to-speech 26-12 Your request will cost $0.015 per 1,000 characters.
+alibaba/qwen-audio-3.1-tts/flash 26-12 Usage is billed at $0.23 per million input tokens plus $1.87 per million output tokens.
+fal-ai/vibevoice/7b 25-08 Billing is calculated at $0.04 per minute of generated speech, with duration rounded to the nearest 15 seconds. For example, 5 minutes cost $0.20.
+alibaba/qwen-audio-3-tts 26-07 0.05 1000 characters
+fal-ai/minimax/speech-2.6-turbo 25-10 None None
+fal-ai/kling-video/v1/tts 25-09 None None
+fal-ai/orpheus-tts 25-03 None None
+fal-ai/qwen-3-tts/text-to-speech/0.6b 26-01 None None
+fal-ai/minimax/preview/speech-2.5-hd 25-08 None None
+fal-ai/vibevoice 25-08 Billing is calculated at $0.04 per minute of generated speech, with duration rounded to the nearest 15 seconds. For example, 5 minutes cost $0.20.
+fal-ai/minimax/preview/speech-2.5-turbo 25-08 None None
+kotoba-technologies/kotoba-tts/v2/tts/ws 26-10 Billing is per 1,000 UTF-8 bytes of input text. See the model page for the current rate. Tags: commercial-use, text-to-speech, japanese, streaming
+fal-ai/vibevoice/0.5b 25-12 None None
+async/tts-pro/v1.0 26-06 You are going to be billed by the length of the input text, at a flat rate of $0.01 per 1,000 characters.
+fal-ai/elevenlabs/speech-to-text/scribe-v2 26-01 Your request will cost $0.008 per minute of input audio. If keyterm is used, your request will cost 30% more.
+fal-ai/wizper 24-04 This model uses GPU-based pricing on GPU-A100 machines.
+fal-ai/elevenlabs/speech-to-text 25-02 None None
+fal-ai/elevenlabs/forced-alignment 26-09 Your request will cost $0.22 per hour of audio input. It will be rounded upwards to the nearest hour.
+microsoft/mai-transcribe-2/speech-to-text 26-12 Your request will cost $0.10 per hour of input audio, billed per second.
+kotoba-technologies/kotoba-stt/v1/speech-to-text 26-10 Kotoba STT: $0.25 per hour of input audio
+fal-ai/cohere-transcribe 26-04 None None
+microsoft/mai-transcribe-2-streaming/realtime 26-12 Your request will cost $0.00015 per second of session time.
+microsoft/mai-transcribe-2-streaming/speech-to-text 26-12 Your request will cost $0.54 per hour of input audio, billed per second.
+fal-ai/speech-to-text 25-04 None None
+fal-ai/speech-to-text/turbo 25-04 None None
+fal-ai/speech-to-text/stream 25-04 None None
+kotoba-technologies/kotoba-streaming-stt/v1/realtime 26-10 Billing is per second of input audio. See the model page for the current rate. Tags: commercial-use, speech-to-text, japanese, realtime, streaming
+fal-ai/speech-to-text/turbo/stream 25-04 None None
+fal-ai/bytedance-upscaler/upscale/video 25-10 Upscaling to 1080p costs $0.0072/s, 2K costs $0.0144/s, 4K costs $0.0288/s, 6K costs $0.0574/s, and 8K costs $0.1148/s at a 30fps rate. Processing at 30-60fps (excluding 30fps, including 60fps) doubles the cost for any resolution.
+topaz/upscale/video/precision 26-08 Your request will cost $0.10 per 10 seconds of output at 720p, $0.20 at 1080p, and $0.50 at 4K with the precision models (Proteus, Artemis, Iris, Dione, Theia, Gaia HQ/CG, and Rhea). Proteus Natural (2x only) costs the same. Gaia 
+fal-ai/seedvr/upscale/video 25-09 Your request will cost $0.001 per megapixel of video data (width × height × frames). For example, if your upscaled video is 1920×1080 with 121 frames, the total cost will be $0.25.
+topaz/upscale/video/generative 26-08 Pricing uses the selected model, output resolution, frame rate, and duration. At 30 fps, 10 seconds costs $1.20 up to 1080p or $2.60 at 4K with Starlight 2.7 (default), Starlight Precise 2.6, Starlight Fast 3, HQ, Mini, or Sharp; 
+blackforestlabs/flux-video-upscale 26-08 Billing is calculated per second of output video, by resolution and mode. In precise mode, 1080p costs $0.084 per second, 2K costs $0.15 per second, and 4K costs $0.33 per second. Creative mode costs more at each tier: $0.12, $0.2
+topaz/interpolate/video 26-08 For a 10-second 30→60 fps job, Apollo or Chronos costs $0.20 at 1080p or $0.60 at 4K; Aion costs $0.40 or $1.50. Slow motion bills the input frames: with Slowdown Factor 4, the same 1080p job costs $0.60 with Apollo, $0.90 with Ch
+topaz/upscale/video/creative 26-08 Pricing uses the output resolution, frame rate, and duration. With Astra 2 at 30 fps, 10 seconds costs $3.00 up to 1080p or $5.00 at 4K. At 60 fps, the same job costs $6.00 or $10.00.
+google/gemini-omni-flash/v1.2/upscale 26-11 Billing is calculated per second of upscaled output video, based on the source and target resolution. Upscaling 360p to 720p or 720p to 1080p costs about $0.041 per second; 360p to 1080p costs $0.0819 per second; and 720p or 1080p
+fal-ai/video-upscaler 24-12 None None
+sonilo/v1.1/video-to-video-sound-effects 26-07 Your request will cost $0.009 per second of output and per sample.
+lightricks/ltx-2.5/upscale 26-11 Billing is calculated per second of input video, based on the output resolution: $0.08 at 1080p, $0.30 at 4K, and $1.20 at 8K. A 5-second input costs $0.40, $1.50, or $6.00, respectively.
+clarityai/crystal-video-upscaler 25-12 Pricing is $0.10 per megapixel per second. The total cost is multiplied based on the video’s frame rate (FPS), using 30-FPS increments: - Up to 30 FPS → 1× multiplier - Up to 60 FPS → 2× multiplier - Up to 90 FPS → 3× multiplier F
+fal-ai/pixverse/sound-effects 25-07 None None
+cassetteai/video-sound-effects-generator 25-04 None None
+elevenlabs/sound-effects/v3 26-11 None None
+fal-ai/elevenlabs/sound-effects/v2 25-09 None None
+sonilo/v1.1/text-to-sound-effects 26-07 Your request will cost $0.0018 per second of output and per sample.
+cassetteai/sound-effects-generator 25-04 None None

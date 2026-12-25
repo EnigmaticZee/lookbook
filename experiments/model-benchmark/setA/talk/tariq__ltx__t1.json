@@ -1,0 +1,25 @@
+{
+  "file": "tariq__ltx__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+  "request": {
+    "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. His free hand lifts slightly off the table in a small tired gesture, then rests again. The other hand stays on the mug.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfb3/YFZ0DXxVbIVXsdUYNDBFP_talk_tariq.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/PEcGhMIrdHTyY9E25XyuU_talk_tariq.wav",
+    "video_size": {
+      "width": 720,
+      "height": 1280
+    },
+    "enable_prompt_expansion": false
+  },
+  "local_inputs": {
+    "line": "setA/voice/t3__v3__t1.mp3"
+  },
+  "seed": 1749819963,
+  "cost_usd_est": 0.1611,
+  "date": "2026-12-25T14:02:15",
+  "seconds": 180.4,
+  "budget": "model-benchmark",
+  "note": "benchmark talk tariq ltx take 1",
+  "request_id": "01a2ae92-55b1-73c2-90fd-8cac34c2d840"
+}

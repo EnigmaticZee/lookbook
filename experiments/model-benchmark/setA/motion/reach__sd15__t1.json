@@ -1,0 +1,24 @@
+{
+  "file": "reach__sd15__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Steady camera, only a very slow push in. The man takes hold of the green cloth-wrapped bundle with both hands, lifts it off the shelf, and slowly brings it down to his chest. The bundle keeps its exact shape and size, stays in his hands and leaves the shelf empty. His head stays turned away from us. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/Ecqrt7632OD2uIAuGZGIS_start_reach.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "5",
+    "camera_fixed": false,
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setA/pictures/reach__gpt26__t2.png"
+  },
+  "seed": 1135340099,
+  "cost_usd_est": 0.1296,
+  "date": "2026-12-25T13:57:46",
+  "seconds": 14.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion reach sd15 take 1",
+  "request_id": "01a2ae90-c319-7101-a4a9-87fa280eea56"
+}

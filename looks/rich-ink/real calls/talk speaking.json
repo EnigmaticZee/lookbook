@@ -1,0 +1,22 @@
+{
+  "file": "v4speak_rich__heygen__t1.mp4",
+  "service": "fal.ai",
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7e238/qn6kaFjK240Fmv3n5kqJ0_talk_v4speak_rich.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7e238/FxksziH2qyT1YR5_f2hOo_talk_v4speak_rich.wav",
+    "motion_prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. His free hand lifts slightly off the table in a small tired gesture, then rests again. The other hand stays on the mug.",
+    "motion_expressiveness": "less",
+    "resolution": "1080p"
+  },
+  "local_inputs": {
+    "line": "setA/voice/t3__v4__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.2676,
+  "date": "2026-12-25T15:47:27",
+  "seconds": 41.2,
+  "budget": "model-benchmark",
+  "note": "benchmark talk v4speak_rich heygen take 1",
+  "request_id": "01a2aef4-c401-7080-96e6-e91e2a7757ad"
+}

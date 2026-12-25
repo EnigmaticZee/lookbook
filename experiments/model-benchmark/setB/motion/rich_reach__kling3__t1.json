@@ -1,0 +1,21 @@
+{
+  "file": "rich_reach__kling3__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Steady camera, only a very slow push in. The man takes hold of the green cloth-wrapped bundle with both hands, lifts it off the shelf, and slowly brings it down to his chest. The bundle keeps its exact shape and size, stays in his hands and leaves the shelf empty. His head stays turned away from us. Hands keep five normal fingers. Smooth, natural, unhurried.",
+    "start_image_url": "https://v3b.fal.media/files/b/0ab7dfc6/EhPT5gE8mRC_JO6QF7tdN_start_rich_reach.jpg",
+    "duration": "5",
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "setB/pictures/reach__gpt26__t1.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.42,
+  "date": "2026-12-25T14:04:13",
+  "seconds": 112.3,
+  "budget": "model-benchmark",
+  "note": "benchmark B motion rich_reach kling3 take 1",
+  "request_id": "01a2ae95-2ae3-7953-982a-ef1a0fe18f76"
+}

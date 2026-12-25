@@ -1,0 +1,25 @@
+{
+  "file": "fox__ltx__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+  "request": {
+    "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. The man in the coat is the one speaking. His hand by the table lifts a little and opens, palm up, on the last question, then settles. The other hand holding the red book stays still.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfb3/DG20AIQ1fT2gThqa3atUi_talk_fox.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/C9U4rkD_QZZJxH0vkS6d3_talk_fox.wav",
+    "video_size": {
+      "width": 720,
+      "height": 1280
+    },
+    "enable_prompt_expansion": false
+  },
+  "local_inputs": {
+    "line": "setA/voice/f6__v3__t1.mp3"
+  },
+  "seed": 687934530,
+  "cost_usd_est": 0.0991,
+  "date": "2026-12-25T14:01:38",
+  "seconds": 143.8,
+  "budget": "model-benchmark",
+  "note": "benchmark talk fox ltx take 1",
+  "request_id": "01a2ae92-54e7-7f12-a548-b47c7532c18b"
+}

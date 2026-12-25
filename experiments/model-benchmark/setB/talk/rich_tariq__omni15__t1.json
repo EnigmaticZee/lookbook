@@ -1,0 +1,19 @@
+{
+  "file": "rich_tariq__omni15__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/omnihuman/v1.5",
+  "request": {
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfcd/P2CZGcrjfS3WflsuIsYmQ_talk_rich_tariq.jpg",
+    "audio_url": "https://v3b.fal.media/files/b/0ab7dfb3/y1DHDf7EWlZshPuKe93fM_talk_tariq.wav"
+  },
+  "local_inputs": {
+    "line": "setA/voice/t3__v3__t1.mp3"
+  },
+  "seed": null,
+  "cost_usd_est": 0.9598,
+  "date": "2026-12-25T14:07:10",
+  "seconds": 180.6,
+  "budget": "model-benchmark",
+  "note": "benchmark talk rich_tariq omni15 take 1",
+  "request_id": "01a2ae96-d5dd-7261-85b6-36a8d55d76e0"
+}

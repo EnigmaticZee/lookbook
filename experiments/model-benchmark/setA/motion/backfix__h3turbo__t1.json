@@ -1,0 +1,23 @@
+{
+  "file": "backfix__h3turbo__t1.mp4",
+  "service": "fal.ai",
+  "model": "minimax/h3-max-turbo/image-to-video",
+  "request": {
+    "prompt": "The man takes the green cloth bundle off the shelf with both hands and lowers it straight down in front of his own chest. He keeps his back turned to us the whole time: we only ever see the back of his head and the back of his coat, his head never turns to the side. The bundle stays the same size, shape and color. The room, the lamp and the light stay the same. Locked camera, no zoom. His head stays solid black.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa8/Ecqrt7632OD2uIAuGZGIS_start_reach.jpg",
+    "resolution": "768P",
+    "duration": 5,
+    "generate_audio": false,
+    "prompt_expansion_mode": "disabled"
+  },
+  "local_inputs": {
+    "start": "setA/pictures/reach__gpt26__t2.png"
+  },
+  "seed": null,
+  "cost_usd_est": 0.228,
+  "date": "2026-12-25T14:08:20",
+  "seconds": 6.9,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion reach, back to us h3turbo take 1",
+  "request_id": "01a2ae9a-8ab8-7d03-8b44-236a3b606933"
+}

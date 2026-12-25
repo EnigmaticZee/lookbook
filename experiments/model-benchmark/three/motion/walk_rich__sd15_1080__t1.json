@@ -1,0 +1,24 @@
+{
+  "file": "walk_rich__sd15_1080__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us with natural steps, coat hem moving a little. He never turns his head: only the back of his head shows. Reflections shimmer on the wet ground. The air stays dry, no rain. Steam rises softly from the grate.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7e238/DYqYi9XcYwoI6JheZugFq_start_walk_rich.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "5",
+    "camera_fixed": false,
+    "generate_audio": false
+  },
+  "local_inputs": {
+    "start": "three/pictures/walk__rich__t2_fix.png"
+  },
+  "seed": 1880957979,
+  "cost_usd_est": 0.2916,
+  "date": "2026-12-25T15:46:59",
+  "seconds": 13.5,
+  "budget": "model-benchmark",
+  "note": "three-way motion walk_rich sd15_1080",
+  "request_id": "01a2aef4-c1b5-78f0-860b-a8a9523596f9"
+}

@@ -1,0 +1,34 @@
+{
+  "file": "reach__gpt26__t3.png",
+  "service": "fal.ai",
+  "model": "openai/gpt-image-2.6/flare/edit",
+  "request": {
+    "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm sodium-amber lamplight, heavy black ink shadows, cinematic composition, rich detail, present day. The FIRST reference is a rough 3D sketch: use it only as the exact layout, camera angle, poses and positions, and replace its plain dolls and boxes completely with fully drawn people and a real room. The second reference is the man, the third is the kitchen. Picture: high camera near the ceiling looking down along a wooden wall shelf. the man from the reference in the long black overcoat (collar turned up, white shirt, slim black tie, short dark hair, full neat dark beard, charcoal trousers) stands below at the right, seen from behind and above, his face turned fully away from us, both arms stretched up toward a book wrapped in plain green cloth tied with thin string that lies on the highest shelf at the upper left. His two hands are just about to touch it. the same small old kitchen as in the reference, at night: teal walls, worn wooden cabinets, one warm hanging lamp. The green bundle and his hands catch the warm lamplight and are the brightest things in the picture. Exactly one man, exactly two hands with five fingers each. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7df8c/hxe_cArITHz4jtZXJmsRU_lay_reach.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/NXsWMovOamjVa7kpeqC31_foxback.jpg",
+      "https://v3b.fal.media/files/b/0ab7df8c/QgLnNaP-SpbHyJX8elm_c_kitchen.jpg"
+    ],
+    "num_images": 1,
+    "image_size": {
+      "width": 1152,
+      "height": 2048
+    },
+    "quality": "medium",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "refs": [
+      "lay_reach",
+      "foxback",
+      "kitchen"
+    ]
+  },
+  "seed": null,
+  "cost_usd_est": 0.12,
+  "date": "2026-12-25T14:08:28",
+  "seconds": 15.8,
+  "budget": "model-benchmark",
+  "note": "benchmark A picture reach gpt26 take 3",
+  "request_id": "01a2ae9a-8ae3-71d0-a191-6cca5ed8e48a"
+}

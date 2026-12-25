@@ -1,0 +1,70 @@
+{
+ "text": "When will you open yours?",
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "words": [
+  {
+   "text": "When",
+   "start": 0.24,
+   "end": 0.36,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.36,
+   "end": 0.42,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "will",
+   "start": 0.42,
+   "end": 0.54,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.64,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "you",
+   "start": 0.66,
+   "end": 0.76,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.84,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "open",
+   "start": 0.84,
+   "end": 1.06,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.12,
+   "type": "spacing",
+   "speaker_id": "speaker_0"
+  },
+  {
+   "text": "yours?",
+   "start": 1.12,
+   "end": 1.42,
+   "type": "word",
+   "speaker_id": "speaker_0"
+  }
+ ]
+}

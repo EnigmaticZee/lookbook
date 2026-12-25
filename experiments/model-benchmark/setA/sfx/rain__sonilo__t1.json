@@ -1,0 +1,17 @@
+{
+  "file": "rain__sonilo__t1.m4a",
+  "service": "fal.ai",
+  "model": "sonilo/v1.1/text-to-sound-effects",
+  "request": {
+    "prompt": "Steady rain on a kitchen window at night, heard from inside a quiet room, no thunder, no voices, no music",
+    "duration": 8
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.0144,
+  "date": "2026-12-25T14:03:21",
+  "seconds": 6.8,
+  "budget": "model-benchmark",
+  "note": "rain__sonilo__t1",
+  "request_id": "01a2ae95-fbeb-7341-b8be-e404929d7015"
+}

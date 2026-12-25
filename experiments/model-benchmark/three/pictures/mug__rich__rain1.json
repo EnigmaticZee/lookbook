@@ -1,0 +1,23 @@
+{
+  "file": "mug__rich__rain1.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "Change only the glass of the window: outside it is a dark deep-blue night with clear heavy rain falling, many fine pale slanted rain streaks and small drops running down the glass, faint teal glow. The plant stays on the sill in front of the glass. Keep everything else exactly the same: the man and his cap, the back of his head, his hand and mug, the lamp, the shelf, the pans, the steam, the newspaper, the furniture, the light, the framing and the painted ink style. No rain inside the room. No letters.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e3c2/nZuDwUqY0QD5PsrGwjuot_mug__rich__t2_fix.png"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T16:52:54",
+  "seconds": 31.8,
+  "budget": "model-benchmark",
+  "note": "mug__rich__rain1",
+  "request_id": "01a2af30-d5ff-70e0-90f9-114c04e0aa92"
+}

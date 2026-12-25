@@ -1,0 +1,17 @@
+{
+  "file": "unwrap__v2__t1.mp3",
+  "service": "fal.ai",
+  "model": "fal-ai/elevenlabs/sound-effects/v2",
+  "request": {
+    "text": "Thin string pulled loose, then soft cotton cloth folded open around a hardback book on a wooden table, close and quiet, no voices, no music",
+    "duration_seconds": 4
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.008,
+  "date": "2026-12-25T14:03:10",
+  "seconds": 3.7,
+  "budget": "model-benchmark",
+  "note": "unwrap__v2__t1",
+  "request_id": "01a2ae95-df27-7100-be45-493cbdf6434b"
+}

@@ -1,0 +1,25 @@
+{
+  "file": "walk__rich__t2_fix.png",
+  "service": "fal.ai",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "request": {
+    "prompt": "Change only the head of the man in the coat: he now looks straight ahead, directly away from us, so we see only the back of his head: short dark hair, neck hidden by the raised collar, symmetrical, no face, no nose, no beard, no profile at all. Keep everything else in the picture exactly the same: his body, hands, clothes, the room or street, the light, the ink style and the framing. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0ab7e233/uHVwNT5G3p-A3A_7LMeR8_walk__rich__t2.png"
+    ],
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "local_inputs": {
+    "from": "walk__rich__t2"
+  },
+  "seed": null,
+  "cost_usd_est": 0.15,
+  "date": "2026-12-25T15:46:27",
+  "seconds": 30.0,
+  "budget": "model-benchmark",
+  "note": "three-way head turned away walk__rich__t2",
+  "request_id": "01a2aef4-0425-7b83-b862-1777efd04078"
+}

@@ -1,0 +1,23 @@
+{
+  "file": "tariq__mischief2__t1.mp4",
+  "service": "fal.ai",
+  "model": "tbc/mischief/mischief-2/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The seated man breathes quietly, his thumb slowly rubs the side of the mug, and he lowers his head a little. The lamp stays steady. Nothing else moves.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa9/ksfZNvMGe77Kg9XZGM06h_start_tariq.jpg",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "audio": false,
+    "prompt_processing": "original"
+  },
+  "local_inputs": {
+    "start": "setA/pictures/tariq__gpt26__t1.png"
+  },
+  "seed": 598737952,
+  "cost_usd_est": 0.1,
+  "date": "2026-12-25T13:57:45",
+  "seconds": 13.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion tariq mischief2 take 1",
+  "request_id": "01a2ae90-c295-7631-a0d9-42edc0617ce0"
+}

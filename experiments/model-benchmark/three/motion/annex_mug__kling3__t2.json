@@ -1,0 +1,21 @@
+{
+  "file": "annex_mug__kling3__t2.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/kling-video/v3/standard/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. The man seen from behind sits with his head bowed and completely still, looking down and away from us: only the back of his cap and his hair show, his head never turns, lifts or moves. The mug stays on the table; his hand slowly turns it a little by the handle, then his fingers tighten around it. His shoulders rise and fall with one heavy breath. Steam drifts from the kettle. Static camera, very slow push in.",
+    "start_image_url": "https://v3b.fal.media/files/b/0ab7e261/ojtO01pujXjtjhm5uTfyc_start_annex_mug.jpg",
+    "duration": "5",
+    "generate_audio": false,
+    "negative_prompt": "morphing, warped face, extra fingers, extra hands, extra people, text, letters, captions, rain streaks indoors, smile, turning head, face, profile",
+    "cfg_scale": 0.5
+  },
+  "local_inputs": {},
+  "seed": null,
+  "cost_usd_est": 0.42,
+  "date": "2026-12-25T16:01:23",
+  "seconds": 103.2,
+  "budget": "model-benchmark",
+  "note": "three-way mug remake, head still: annex_mug__kling3__t2",
+  "request_id": "01a2af00-92ac-7bd0-812f-587254ab30de"
+}

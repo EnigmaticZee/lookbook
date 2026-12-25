@@ -1,0 +1,23 @@
+{
+  "file": "tariq__sd1fast__t1.mp4",
+  "service": "fal.ai",
+  "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+  "request": {
+    "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The seated man breathes quietly, his thumb slowly rubs the side of the mug, and he lowers his head a little. The lamp stays steady. Nothing else moves.",
+    "image_url": "https://v3b.fal.media/files/b/0ab7dfa9/ksfZNvMGe77Kg9XZGM06h_start_tariq.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": "3",
+    "camera_fixed": true
+  },
+  "local_inputs": {
+    "start": "setA/pictures/tariq__gpt26__t1.png"
+  },
+  "seed": 1917104196,
+  "cost_usd_est": 0.0648,
+  "date": "2026-12-25T13:58:01",
+  "seconds": 29.3,
+  "budget": "model-benchmark",
+  "note": "benchmark A motion tariq sd1fast take 1",
+  "request_id": "01a2ae90-c256-76e2-b72a-e1916d43beaa"
+}
