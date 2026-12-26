@@ -48,3 +48,5 @@ https://enigmaticzee.github.io/lookbook/ : homepage, looks and benchmark. He ask
 **Added 26 Dec 2026 (creator):** the night city comparison (https://enigmaticzee.github.io/lookbook/night-city/), its block at the bottom of the homepage (the rest of the homepage stays as it was), and a download for every look so a visitor's agent can make it with the exact settings.
 
 **To publish a change:** 1. `python3 looks/build_packs.py`, `python3 looks/night-city/page.py`, `python3 looks/make_pages.py looks benchmark`. 2. Clone the repository's `gh-pages` branch and run `python3 looks/site/build.py CLONE`, then push it: that is the website. 3. Copy `looks/` into `main` without the zips (they are only on `gh-pages`), with `site/readme/README.md` as the README. 4. Take Mac folder paths out, search for keys and emails, and commit under his name with no Claude line.
+
+**Homepage walks (creator, 26 Dec 2026):** the Night city block moves like the top four, with his whole body in view. The three loops are made free by `site/walk_loops.py`. Browsers pause silent videos that leave the screen, so the page restarts them itself.

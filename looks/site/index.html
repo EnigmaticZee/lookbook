@@ -31,14 +31,16 @@ h1{font-weight:700;font-size:clamp(76px,15.5vw,260px);line-height:.84;letter-spa
 .room div{position:absolute;inset:auto 0 0;padding:120px 24px 26px;background:linear-gradient(transparent,rgba(10,13,15,.92) 62%)}
 .room h2{font-weight:600;font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.01em;margin-bottom:10px}
 .room p{max-width:42ch;text-wrap:pretty}
-.wide{grid-column:1/-1}.wide .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;position:static;padding:0;background:none;height:100%}.wide img{object-position:50% 68%;min-width:0}
+.wide{grid-column:1/-1;height:auto;min-height:0}.wide .trio{position:static;padding:0;background:none;display:flex;gap:3px;aspect-ratio:27/16;max-height:calc(100svh - 150px);width:100%}
+.wide .trio span{flex:1 1 0;min-width:0;position:relative;overflow:hidden}.wide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 88%}
+.wide .txt{position:static;padding:22px 24px 34px;background:none}
 .room:hover h2,.room:focus-visible h2{color:var(--lamp)}.room:focus-visible{outline:3px solid var(--lamp);outline-offset:-3px}
 @media(max-width:760px){
 .stage{height:92svh}.look[aria-pressed=true]{flex-grow:4.2}
 .name{top:20px;left:50%;writing-mode:vertical-rl;transform:translateX(-50%);font-size:17px}
 .look[aria-pressed=true] .name{writing-mode:initial;left:16px;transform:none;font-size:21px}
 .foot{padding:120px 16px 20px}h1{font-size:21.4vw}.row{gap:14px}.info{width:100%;min-height:124px}
-.rooms{grid-template-columns:1fr}.room{height:440px}.room div{padding:120px 16px 22px}}
+.rooms{grid-template-columns:1fr}.room{height:440px}.wide{height:auto}.wide .trio{aspect-ratio:auto;height:500px}.wide .txt{padding:18px 16px 28px}.room div{padding:120px 16px 22px}}
 @media(prefers-reduced-motion:reduce){.look,.look video,.room img{transition:none}}
 </style></head><body>
 <main>
@@ -52,13 +54,19 @@ h1{font-weight:700;font-size:clamp(76px,15.5vw,260px);line-height:.84;letter-spa
 <nav class="rooms" aria-label="Pages">
 <a class="room" href="looks.html"><img src="a/kitchen.jpg" alt=""><div><h2>Compare the looks</h2><p>Pictures, motion, voices and the cost of an episode, side by side.</p></div></a>
 <a class="room" href="benchmark.html"><img src="a/speaking.jpg" alt=""><div><h2>See the benchmark</h2><p>Every tool tested on the same shots, with its price and what went wrong.</p></div></a>
-<a class="room wide" href="night-city/"><div class="trio"><img src="a/night-painted.jpg" alt=""><img src="a/night-deco.jpg" alt=""><img src="a/night-roto.jpg" alt=""></div><div><h2>Night city</h2><p>A hacker story in three drawn styles, compared shot by shot.</p></div></a>
+<a class="room wide" href="night-city/"><div class="trio"><span><video src="a/night-painted.mp4" poster="a/night-painted.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/night-deco.mp4" poster="a/night-deco.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/night-roto.mp4" poster="a/night-roto.jpg" muted loop playsinline autoplay preload="metadata"></video></span></div><div class="txt"><h2>Night city</h2><p>A hacker story in three drawn styles, compared shot by shot.</p></div></a>
 </nav>
 </main>
 <script>
 const L=[...document.querySelectorAll('.look')],V=L.map(l=>l.firstElementChild),I=document.querySelector('.info');
 const pick=l=>{L.forEach(x=>x.setAttribute('aria-pressed',x===l));I.children[0].textContent=l.dataset.t;I.children[1].innerHTML=l.dataset.p+'<span>an episode</span>'};
 L.forEach(l=>{l.onclick=()=>pick(l);l.onpointerenter=e=>{if(e.pointerType==='mouse')pick(l)};l.onfocus=()=>pick(l)});pick(L[1]);
-if(matchMedia('(prefers-reduced-motion:reduce)').matches)V.forEach(v=>{v.removeAttribute('autoplay');v.pause()});
-else{V.forEach(v=>v.play().catch(()=>{}));setInterval(()=>V.slice(1).forEach(v=>{const d=Math.abs(v.currentTime-V[0].currentTime);if(d>.15&&d<3.5&&!V[0].paused)v.currentTime=V[0].currentTime}),2500)}
+const A=[...document.querySelectorAll('video')],seen=new Set();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)A.forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+else{
+// browsers pause silent videos that leave the screen; start them again whenever they are back
+const go=()=>{if(!document.hidden)seen.forEach(v=>{if(v.paused)v.play().catch(()=>{})})};
+const eye=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)seen.add(x.target);else{seen.delete(x.target);x.target.pause()}});go()});A.forEach(v=>eye.observe(v));
+addEventListener('visibilitychange',go);['pageshow','focus','pointerdown','touchstart'].forEach(n=>addEventListener(n,go,{passive:true}));setInterval(go,2000);
+setInterval(()=>V.slice(1).forEach(v=>{const d=Math.abs(v.currentTime-V[0].currentTime);if(d>.15&&d<3.5&&!V[0].paused)v.currentTime=V[0].currentTime}),2500)}
 </script></body></html>
