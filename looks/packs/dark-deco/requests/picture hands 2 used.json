@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Three pictures are attached. The FIRST is only a rough blocking guide: copy exactly its camera angle, framing and where every thing sits and how big it is, but none of its texture or drawing. The SECOND shows the finished art style to match exactly: flat cel colour, one hard black shadow, few thin clean lines, pure black areas. The THIRD shows who the man is. A single finished frame from a classic hand-drawn cel animated crime series of the early 1990s in the dark deco style. HOW IT IS DRAWN: every character is a few big, simple, angular shapes, straight edges meeting sharp corners, broad square shoulders tapering down. Each area is ONE flat solid colour of cel paint with ONE hard-edged black shadow shape. Outlines are thin, clean, even and few. A black coat is one flat black shape with only one or two plain slate-grey highlight shapes to show its edge. Absolutely no hatching, no crosshatching, no ink texture, no brush strokes, no gradients on characters, no leather shine, no wrinkles, no stitching, no realistic detail. BACKGROUND: pure black. COLOURS: very limited: black, slate grey, deep cold blue, and one strong deep red. No yellow, no orange, no brown, no purple, no green. This is an interior: no buildings, no skyline, no city anywhere. THE SCENE: one man sits facing us, cropped from chest to desk, his head out of frame. There are exactly TWO hands in the picture and no more, one on the left, one on the right, coming down from his two sleeves at the upper left and upper right, fingers curved onto the black keyboard below them. Each hand has four fingers and one thumb, thumbs toward the middle, simple angular shapes, flat pale ice blue-grey with one hard shadow, a few clean knuckle lines. White cuffs, a plain black smartwatch on the wrist at the right. Open black coat with wide angular lapels edged in slate, white shirt wedge, straight black tie. Keyboard keys are flat dark blocks with thin blue top edges, blank. Lower third is empty black desk. Original character, not any existing cartoon hero: no cape, no mask, no emblem. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark, no signature. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/layout hands.jpg",
+   "inputs/d02 alley.jpg",
+   "inputs/character front.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

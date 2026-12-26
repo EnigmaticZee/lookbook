@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The man seen from behind sits with his head bowed and completely still, looking down and away from us: only the back of his cap and his hair show, his head never turns, lifts or moves. The mug stays where it is; his hand slowly turns it a little by the handle, then his fingers tighten around it. His shoulders rise and fall with one heavy breath. Steam drifts softly from the mug. The lamp stays steady.",
+  "image_url": "inputs/start mug now.jpg",
+  "end_image_url": "inputs/start mug now.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": "5",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 1842815463,
+ "made_on": "2026-12-25"
+}

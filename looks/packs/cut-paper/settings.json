@@ -1,0 +1,29 @@
+{
+ "look": "Cut Paper",
+ "price": "about C$0.21 a picture. Only still pictures were tested",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "Redraw this scene completely from scratch in a very different ANIMATION STYLE. Use the attached picture only for what is in it and where. {scene}{things} Do NOT copy its drawing style, its ink lines, its hatching or its texture. Colours: deep blue-black night, cold steel blue, strong red neon; no yellow, no orange, no purple, no green. Moody hacker thriller. Clearly a cartoon, never a photograph or realistic. Finest feature film quality, rich detail, beautiful light. No eyes, no nose, no face visible. No readable text, no logos. THE STYLE: cut paper noir animation. Everything built from layered pieces of cut coloured paper and card with crisp scissor edges, visible paper fibre, each layer casting a real soft shadow on the one behind, deep diorama of stacked layers lit from behind by red and blue light, bold minimal silhouettes, no drawn lines at all.",
+  "who": "",
+  "things": " Real worn things: {things}.",
+  "faces": "",
+  "needs_ref": true,
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  }
+ }
+}

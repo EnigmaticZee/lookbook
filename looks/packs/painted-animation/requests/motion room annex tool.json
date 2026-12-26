@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Hand painted animated film, the painting style, colours, light and every object stay exactly as in the first frame. Locked camera on a tripod, no zoom, no pan. No new people, no new objects, no text. The man at the desk types quickly on the keyboard, his fingers and hands moving, shoulders shifting slightly with it, head staying turned away from us. Steam rises from the tea. The red neon light in the window flickers and rain runs down the glass outside. The two monitors and their blank screens stay perfectly still and evenly lit.",
+  "start_image_url": "inputs/in p04 room v2.jpg",
+  "duration": "5",
+  "generate_audio": false,
+  "cfg_scale": 0.5,
+  "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+ },
+ "made_on": "2026-12-25"
+}

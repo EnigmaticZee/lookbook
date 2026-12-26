@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "The man in the first images is Fox. Reproduce him exactly, nothing redesigned: thick dark hair short at the sides and swept back, full dense neatly trimmed dark beard, average build, black overcoat with the collar turned up worn open, white shirt, slim black tie, charcoal trousers with a flat hem just above the ankle, black leather shoes. Take only the man, not their orange light or background. Very wide high-angle shot of a small dark apartment room at night. Fox sits at a desk, small, low in the bottom right corner of the frame, seen strictly from behind, only the back of his head visible, both hands on the keyboard. Three quarters of the picture is the huge dark wall and ceiling above him: cracked plaster, pipes, taped cables, long shadows. On the desk two large monitors stand side by side facing us and him, both screens completely blank, one flat even ice blue, clearly visible to the left of and above his head. A wet window on the far left lets in a strong red neon glow broken by blinds. Hard drives, cables, circuit boards, a glass of tea, a folded prayer rug on a shelf.  Style: exactly the painting style of the LAST image: soft painterly animated film art, visible brushwork, fine dark outlines, thick atmosphere. Take only its style and colours, never its composition. Colours: cold steel blue, ice blue screen light, deep true black, and one accent of strong red neon. No purple, no magenta, no teal green, no yellow, no amber, no orange, no warm light, no brown. Framed like a tense modern hacker drama: off balance, a lot of empty dark space, one clear subject. No readable letters anywhere, all screens and signs blank or abstract. Full-bleed picture, no borders. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "image_urls": [
+   "inputs/character front.jpg",
+   "inputs/character back.jpg",
+   "inputs/style frame.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

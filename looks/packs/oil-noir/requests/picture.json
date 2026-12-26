@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Remake this exact picture in a different art style. Keep the same composition, camera, man, plain charcoal cap, beard, weathered black leather trench coat, hand, thumb, phone, elevated train, street and people, everything in the same place and the same size. The phone screen stays blank, one flat even ice blue. Colours: deep blue-black night, cold steel blue and strong red neon only; no yellow, no orange, no purple, no green. Moody hacker thriller lighting, deep shadows. The man is seen from behind; no eyes, no nose, no face visible. No readable text, no logos. New style: realistic oil painting, like the finest cinematic concept art for a thriller. True human proportions, true light, skin, leather and wet asphalt painted convincingly with visible confident brush strokes, soft lost edges, rich shadows and glowing neon haze. Absolutely no ink outlines, no comic hatching, no cartoon. Clearly a painting, not a photograph.",
+  "image_urls": [
+   "inputs/picture to redraw.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

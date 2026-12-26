@@ -1,0 +1,30 @@
+{
+ "look": "Dark Neon Ink",
+ "price": "about C$0.21 a picture. Only still pictures were tested",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "{who}Scene: {scene}{things} Light only from neon and screens: cold teal rim light on one side, magenta on the other, deep true blacks over almost half the frame. No yellow, no amber, no orange, no warm light. Style: exactly the drawing style of the LAST image, a hand-inked modern noir graphic novel: confident black ink linework, cross-hatching where light meets shadow, dry-brush blacks, painterly digital colour inside the lines. Take only the style from it, not its room or its man. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "who": "The first images show the same man: he is the character. Reproduce him exactly, the same person with nothing redesigned: {who}. Take only the man from those images, not their light or their background. ",
+  "things": " Real worn things: {things}.",
+  "faces": "",
+  "needs_ref": false,
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  },
+  "style_ref": "inputs/style frame.jpg"
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  }
+ }
+}

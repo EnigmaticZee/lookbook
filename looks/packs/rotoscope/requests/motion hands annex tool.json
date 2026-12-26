@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Adult rotoscoped animated thriller, real footage hand traced frame by frame. The drawing style stays exactly as in the first frame for the whole clip: flat interlocking shapes of tone with hard, slightly wobbling hand traced edges and thin loose lines that shiver a little from frame to frame. The movement itself is completely real, natural human movement, as if filmed. No photographic texture, no gradients, no text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. Both hands type fast and naturally on the keyboard: fingers rise and press different keys one after another in quick, light, irregular strokes, wrists almost still. The coat, tie and smartwatch stay still.",
+  "start_image_url": "inputs/in r03 hands final.jpg",
+  "duration": "5",
+  "generate_audio": false,
+  "cfg_scale": 0.5,
+  "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+ },
+ "made_on": "2026-12-26"
+}

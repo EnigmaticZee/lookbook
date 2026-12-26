@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Edit the first image. Keep everything exactly the same: room, desk, camera, light, coat, chair, hands. Change only his head: it is now seen strictly from behind, turned fully away from us toward the monitors, no cheek, no ear front, no face. His hair is exactly the hair of the man in the second and third images: thick dark hair of normal length at the sides and back, tapering softly at the neck, swept back on top, never shaved, never an undercut. Take only the hair from those images, not their light. Also make the right monitor's screen glow the same flat even ice blue as the left one. ",
+  "image_urls": [
+   "inputs/p04 room.jpg",
+   "inputs/character back.jpg",
+   "inputs/character close.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

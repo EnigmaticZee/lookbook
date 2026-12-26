@@ -1,0 +1,118 @@
+{
+ "look": "Dark Deco",
+ "price": "about C$7.50 a minute at 720p, C$8.50 with 1080p on key shots, C$11 all 1080p, C$15 with Kling, normal redos included",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "The LAST attached picture shows the finished art style to match exactly: flat cel colour, one hard black shadow, few thin clean lines, pure black areas. Take only its style, never its man, its place or its composition. A single finished frame from a classic hand-drawn cel animated crime series of the early 1990s in the dark deco style. HOW IT IS DRAWN: every character is a few big, simple, angular shapes, straight edges meeting sharp corners, broad square shoulders tapering down. Each area is ONE flat solid colour of cel paint with ONE hard-edged black shadow shape. Outlines are thin, clean, even and few. A black coat is one flat black shape with only one or two plain slate-grey highlight shapes to show its edge. Absolutely no hatching, no crosshatching, no ink texture, no brush strokes, no gradients on characters, no leather shine, no wrinkles, no stitching, no realistic detail. BACKGROUND: airbrushed on black board, so buildings and walls grow softly out of pure black, tall geometric art deco forms with stepped tops and strong vertical lines, only a few details picked out in light, large areas left completely black. COLOURS: very limited: black, slate grey, deep cold blue, and one strong deep red. No yellow, no orange, no brown, no purple, no green. {who}THE SCENE: {scene}{things} Original character, not any existing cartoon hero: no cape, no mask, no emblem. {faces}No readable text, no letters, no logos, no watermark, no signature. Vertical 9:16, full bleed, no border.",
+  "who": "The other attached pictures show only WHO the man is: {who}. Do not copy their drawing style, their hatching, their light, their colours or their backgrounds; redraw him completely in the simple flat style described. ",
+  "layout": "The FIRST attached picture is only an out of focus blocking guide: copy its camera angle, framing and where every thing sits and how big it is, nothing of its blur; every thing you draw is sharp. ",
+  "things": " Real worn things: {things}.",
+  "faces": "No eyes, no nose, no face visible. ",
+  "indoor": {
+   "so buildings and walls grow softly out of pure black, tall geometric art deco forms with stepped tops and strong vertical lines, only": "so the walls grow softly out of pure black, only",
+   "THE SCENE: ": "This is an interior: no buildings, no skyline, no city anywhere. THE SCENE: "
+  },
+  "style_ref": "inputs/style frame.jpg",
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "motion": {
+  "default": "720p",
+  "quality": {
+   "720p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "720p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "1080p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "1080p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "annex": {
+    "model": "fal-ai/kling-video/v3/standard/image-to-video",
+    "start_field": "start_image_url",
+    "min_seconds": 3,
+    "settings": {
+     "generate_audio": false,
+     "cfg_scale": 0.5,
+     "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+    }
+   }
+  },
+  "locked": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. {action}",
+  "moving": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. {action}"
+ },
+ "finish": {
+  "plain": {
+   "fps": 24,
+   "push": [
+    1,
+    1
+   ]
+  },
+  "indoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.012,
+   "soft_grain": true
+  },
+  "outdoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.012,
+   "soft_grain": true,
+   "weather": "rain",
+   "weather_strength": 1.0
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 720p": {
+   "usd": 0.0259,
+   "per": "second"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 1080p": {
+   "usd": 0.0583,
+   "per": "second"
+  },
+  "fal-ai/kling-video/v3/standard/image-to-video": {
+   "usd": 0.084,
+   "per": "second"
+  }
+ }
+}

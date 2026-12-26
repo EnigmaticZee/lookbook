@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Close shot from very low on a desk, looking over the far edge of a black mechanical keyboard toward two hands typing, facing us. Natural adult male hands, five fingers on each, light olive skin, white shirt cuffs and black overcoat sleeves, a slim black smartwatch with a blank dark screen on the left wrist. Fingers curved in the middle of fast typing, some raised, some pressing. Behind the hands only the black coat, white shirt and black tie, cropped at the chest, no head in frame. Ice blue screen light falls on the knuckles and keycaps, a thin red rim from the side. Keycaps blank. Shallow depth, dust in the light.  Style: exactly the painting style of the LAST image: soft painterly animated film art, visible brushwork, fine dark outlines, thick atmosphere. Take only its style and colours, never its composition. Colours: cold steel blue, ice blue screen light, deep true black, and one accent of strong red neon. No purple, no magenta, no teal green, no yellow, no amber, no orange, no warm light, no brown. Framed like a tense modern hacker drama: off balance, a lot of empty dark space, one clear subject. No readable letters anywhere, all screens and signs blank or abstract. Full-bleed picture, no borders. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "image_urls": [
+   "inputs/character front.jpg",
+   "inputs/style frame.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

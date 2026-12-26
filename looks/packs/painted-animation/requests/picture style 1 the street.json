@@ -1,0 +1,11 @@
+{
+ "model": "fal-ai/nano-banana-pro",
+ "request": {
+  "prompt": "frame from a high-end adult animated film, hand-painted textures over realistic three-dimensional forms, thick visible brush strokes, sculpted light, bold neon rim light, volumetric haze, cinematic lens depth, rich detail, present day, A neon city at night after rain, the world of a lone hacker. Seen from low behind him, very wide lens, tall vertical depth. He is small, low and left of centre, walking away from us, strictly from behind: short dark wavy hair, long black overcoat with the collar up, hands in his pockets, dark trousers with a clean hem just above the ankle, black shoes. Around him a narrow canyon of old worn buildings climbs out of the frame: rusted fire escapes, tangled overhead cables, dripping air conditioners, shuttered shops, stacked glowing tube lights and light panels in teal and magenta, all abstract shapes with no letters. High above, an elevated train crosses the street, a line of cold lit windows with tiny bowed silhouettes inside. On the pavement a few adult men in dark coats stand apart from each other, seen from behind or as silhouettes, heads bowed over small cold phone lights; nobody looks at anybody. Fox is the only one with his head up. The wet street mirrors everything, broken by puddles, steam low over a grate, a crushed paper cup, a parked bicycle, bundled cables. The air is clear, no falling rain. Between the rooftops a narrow strip of black sky. Light only from neon and screens: cold teal, deep magenta, hints of sickly green, true black shadows filling almost half the frame. No yellow, no amber, no orange, no warm light. Lonely, watched, beautiful. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

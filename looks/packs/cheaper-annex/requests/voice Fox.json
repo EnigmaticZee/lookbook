@@ -1,0 +1,10 @@
+{
+ "model": "fal-ai/elevenlabs/tts/eleven-v3",
+ "request": {
+  "text": "[dry, unhurried, across a table] Let him look. الله told him to. What are you scared of?",
+  "voice": "Chris",
+  "stability": 0.5,
+  "output_format": "mp3_44100_192"
+ },
+ "made_on": "2026-12-25"
+}

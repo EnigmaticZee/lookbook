@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. The camera follows slowly and smoothly behind the man at the same distance as he walks away from us with natural steps, coat hem moving a little. He never turns his head: only the back of his head shows. Reflections shimmer on the wet ground. Steam rises softly from the grate. The air stays dry, no rain.",
+  "image_url": "inputs/start up walk.jpg",
+  "camera_fixed": false,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": "5",
+  "generate_audio": false
+ },
+ "seed_that_came_back": 39167767,
+ "made_on": "2026-12-25"
+}

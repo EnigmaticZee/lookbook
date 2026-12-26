@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "The first two images show the same man: he is the character. Reproduce him exactly, the same person with nothing redesigned: the same thick dark hair, short at the sides and swept up and back; the same full, dense, neatly trimmed dark beard; the same lean tall build and broad shoulders; the same knee-length black overcoat with the collar turned up, worn open; white shirt with an open spread collar, slim black tie hanging straight, black belt; slim charcoal grey trousers ending in a clean straight hem just above the ankle, never cuffed or rolled, with dark socks showing between hem and shoe; plain black leather lace-up shoes. His face is exactly as in the first two images: from the hairline down to the moustache it is one solid black shadow, with no eyes, no eyebrows, no nose and no glint; only the beard, the edge of the jaw and the ears catch a little light. Take only the man from those images, not their orange light or their background. Scene: his world, a neon city at night just after rain. He walks toward us down the middle of a narrow wet street, full body in frame from hair to shoes, both shoes and both trouser hems clearly visible, standing about half the height of the picture, slightly below centre. Mid-stride, upright, head up, arms relaxed at his sides, five fingers on each hand. Old worn buildings climb out of the frame on both sides: rusted fire escapes, tangled overhead cables, dripping air conditioners, shuttered shops, glowing teal and magenta light panels showing only abstract bars and shapes. Above and behind him an elevated train crosses the street, its cold lit windows full of tiny dark bowed silhouettes. Along both pavements six adult men in dark coats stand apart from each other, plain dark silhouettes seen from behind or fully turned away, each with his head bowed over a small phone held in his hand, a small cold glow on his chest. Only phones, no terminals, no kiosks. He is the only one with his head up. Puddles mirror the neon, steam over a grate, a parked bicycle, bundled cables, a crushed plain paper cup. The air is clear, no falling rain. Light only from neon and phones: cold teal rim light on one side of him, magenta on the other, deep true blacks over almost half the frame. No yellow, no amber, no orange, no warm light. Style: exactly the painting style, colours and street of the third image, soft painterly animated film art with visible brushwork and thick atmosphere. Take only its style and its city; ignore the man in it, he is wrong. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "image_urls": [
+   "inputs/character front.jpg",
+   "inputs/character close.jpg",
+   "inputs/first street, before the colors were changed.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

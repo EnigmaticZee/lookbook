@@ -1,0 +1,9 @@
+{
+ "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+ "request": {
+  "image_url": "inputs/talk v4speak now.jpg",
+  "audio_url": "inputs/talk v4speak now.wav",
+  "prompt": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. His free hand lifts slightly off the table in a small tired gesture, then rests again. The other hand stays on the mug."
+ },
+ "made_on": "2026-12-25"
+}

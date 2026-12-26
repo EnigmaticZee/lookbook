@@ -1,0 +1,9 @@
+{
+ "model": "fal-ai/kling-video/ai-avatar/v2/standard",
+ "request": {
+  "image_url": "inputs/start annex speak.jpg",
+  "audio_url": "inputs/talk v4speak now.wav",
+  "prompt": "a tired older man quietly asks someone across the table for help, worried, his free hand lifting slightly off the table, natural small head movement, hands stay low, grave, no smile, no camera movement, clear dry air, no captions. The upper half of his face stays solid black shadow: no eyes, no nose"
+ },
+ "made_on": "2026-12-25"
+}

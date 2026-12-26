@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Keep the painted ink graphic novel style exactly. The man in the long coat, seen from behind, walks slowly away down the wet street with natural steps, coat hem moving, reflections shimmering on the stone. He never turns around. Static camera, very slow push in. Clear air.",
+  "image_url": "inputs/start annex walk.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "1080p",
+  "duration": "5",
+  "camera_fixed": false,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 307455498,
+ "made_on": "2026-12-25"
+}

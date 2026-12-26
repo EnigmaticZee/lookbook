@@ -58,6 +58,23 @@ For any agent the creator asks "which look are we on?", "what does an episode co
 
 The tests cost US$40.03 (about C$57).
 
+## The night city styles (that story only)
+
+Made in the chat about the Lens theme music, 25 and 26 December 2026. **The creator picked Painted Animation.** Dark Deco and Rotoscope cost the same. Estimates a minute, normal redos included:
+
+| Level | Motion | A minute |
+| --- | --- | --- |
+| 720p | Seedance 1.5 Pro 720p, no finish | C$7.50 |
+| Mix | 1080p on key shots, with finish | C$8.50 |
+| All 1080p | Seedance 1.5 Pro 1080p, with finish | C$11 |
+| Annex tool | Kling v3 Standard, with finish | C$15 |
+
+Kling showed his mouth and beard for the whole walk. Also tried as one still each: Dark Neon Ink, Oil Noir, Cut Paper. Serious anime, soft painted and painted 3D came out almost the same as Painted Animation. Talking and voices were not tested in any of them.
+
+## Downloads
+
+Every look has one zip in `packs/`, also on the website. They are for visitors and their agents. Details: `README.md`.
+
 ## Where the proof is
 
 - **See and hear it:** `LOOKS.html` and `../experiments/model-benchmark/BENCHMARK.html` (double click), or online: https://enigmaticzee.github.io/lookbook/

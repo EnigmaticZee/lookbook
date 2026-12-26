@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. Both hands type fast and naturally on the keyboard: fingers rise and press different keys one after another in quick, light, irregular strokes, wrists almost still. The coat, tie and smartwatch stay still.",
+  "image_url": "inputs/in d03 hands final.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "1080p",
+  "duration": "5",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 2042738052,
+ "made_on": "2026-12-25"
+}

@@ -1,0 +1,29 @@
+{
+ "look": "Oil Noir",
+ "price": "about C$0.21 a picture. Only still pictures were tested",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "Remake this exact picture in a different art style. Keep the same composition, camera, people, clothes, objects and place, everything in the same place and the same size. {scene}{things} Colours: deep blue-black night, cold steel blue and strong red neon only; no yellow, no orange, no purple, no green. Moody thriller lighting, deep shadows. No eyes, no nose, no face visible. No readable text, no logos. New style: realistic oil painting, like the finest cinematic concept art for a thriller. True human proportions, true light, skin, leather and wet asphalt painted convincingly with visible confident brush strokes, soft lost edges, rich shadows and glowing neon haze. Absolutely no ink outlines, no comic hatching, no cartoon. Clearly a painting, not a photograph.",
+  "who": "",
+  "things": " Real worn things: {things}.",
+  "faces": "",
+  "needs_ref": true,
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  }
+ }
+}

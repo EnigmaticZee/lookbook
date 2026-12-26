@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Edit the first image. Change only the clothes and headwear of the man walking in the middle. Outdoor outfit, the look of a lone street vigilante hacker: a plain dark charcoal baseball cap pulled low, no logo, its curved brim putting his whole upper face in black shadow, dark hair showing at the sides under it; a long weathered black leather trench coat to the knees, heavy, worn at the seams, big collar turned up, belt hanging loose; under it a dark grey zip sweater and a thin dark scarf loose around the neck instead of the shirt and tie; the same charcoal trousers with the flat hem just above the ankle and the same black leather shoes. From the brim down to the moustache his face stays one solid black shadow, no eyes, no nose; only his beard and jaw edge catch light, the beard exactly like the man in the second image. Keep the place, camera, light, colours, painting style and every other person exactly the same. It is the same man: same height, build, stride and same full dark beard. No brown, no yellow, no readable letters.",
+  "image_urls": [
+   "inputs/style frame.jpg",
+   "inputs/character close.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

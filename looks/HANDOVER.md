@@ -44,3 +44,7 @@ https://enigmaticzee.github.io/lookbook/ : homepage, looks and benchmark. He ask
 - **`gh-pages`:** the website. Rebuild with `python3 looks/make_pages.py looks benchmark`, then `python3 looks/site/build.py <clone of gh-pages>`. If a price or look changes, change `site/index.html` and the README too.
 - **No Claude co-author line in its commits (creator).** Only open-license fonts: the brand font is paid and must not be uploaded.
 - It does not update by itself.
+
+**Added 26 Dec 2026 (creator):** the night city comparison (https://enigmaticzee.github.io/lookbook/night-city/), its block at the bottom of the homepage (the rest of the homepage stays as it was), and a download for every look so a visitor's agent can make it with the exact settings.
+
+**To publish a change:** 1. `python3 looks/build_packs.py`, `python3 looks/night-city/page.py`, `python3 looks/make_pages.py looks benchmark`. 2. Clone the repository's `gh-pages` branch and run `python3 looks/site/build.py CLONE`, then push it: that is the website. 3. Copy `looks/` into `main` without the zips (they are only on `gh-pages`), with `site/readme/README.md` as the README. 4. Take Mac folder paths out, search for keys and emails, and commit under his name with no Claude line.

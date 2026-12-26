@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Keep the painted ink graphic novel style exactly. The man in the long coat, seen from behind, walks slowly away down the wet street with natural steps, coat hem moving, reflections shimmering on the stone. He never turns around. Static camera, very slow push in. Clear air.",
+  "start_image_url": "inputs/start annex walk.jpg",
+  "duration": "5",
+  "generate_audio": false,
+  "negative_prompt": "morphing, warped face, extra fingers, extra hands, extra people, text, letters, captions, rain streaks indoors, smile",
+  "cfg_scale": 0.5
+ },
+ "made_on": "2026-12-25"
+}

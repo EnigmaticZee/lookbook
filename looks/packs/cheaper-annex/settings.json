@@ -1,0 +1,130 @@
+{
+ "look": "Cheaper Annex",
+ "price": "about C$13.47 for an 83-second episode of 17 shots, normal redos included",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue night shadows, warm sodium-amber lamplight, wet glistening surfaces with glowing reflections, cinematic composition, rich detail, present day, {scene}{things}{faces} Completely clear air: no painted rain streaks. vertical 9:16 frame, full-bleed artwork edge to edge, no text, no letters, no numbers, no signs, no logos, no watermark, no border, no panel frame, no speech bubbles",
+  "things": " Real things everywhere: {things}.",
+  "needs_things": true,
+  "faces": " Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all.",
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "motion": {
+  "default": "1080p",
+  "quality": {
+   "1080p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "keep_camera": true,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "1080p",
+     "camera_fixed": false,
+     "generate_audio": false
+    }
+   }
+  },
+  "locked": "Keep the painted ink graphic novel style exactly. {action} Static camera, very slow push in. Clear air.",
+  "moving": "Keep the painted ink graphic novel style exactly. {action} Static camera, very slow push in. Clear air."
+ },
+ "talk": {
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "prompt_field": "motion_prompt",
+  "template": "{action}, natural small head movement, hands stay low, grave, no smile, no camera movement, clear dry air, no captions. The upper half of his face stays solid black shadow: no eyes, no nose",
+  "settings": {
+   "motion_expressiveness": "less",
+   "resolution": "1080p"
+  }
+ },
+ "voice": {
+  "models": {
+   "Chris": "fal-ai/elevenlabs/tts/eleven-v3",
+   "*": "elevenlabs/tts/eleven-v4"
+  },
+  "default_voice": "Bill",
+  "settings": {
+   "stability": 0.5,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ "finish": {
+  "indoor": {
+   "fps": 30,
+   "speed": 0.8,
+   "push": [
+    1,
+    1.03
+   ],
+   "ease": true,
+   "grain": 0.0196078431372549,
+   "grade": "day"
+  },
+  "outdoor": {
+   "fps": 30,
+   "speed": 0.8,
+   "push": [
+    1,
+    1.03
+   ],
+   "ease": true,
+   "grain": 0.0196078431372549,
+   "grade": "night",
+   "weather": "drizzle"
+  },
+  "talking": {
+   "fps": 30,
+   "push": [
+    1,
+    1.03
+   ],
+   "ease": true,
+   "grain": 0.0196078431372549,
+   "grade": "day"
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 720p": {
+   "usd": 0.0259,
+   "per": "second"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 1080p": {
+   "usd": 0.0583,
+   "per": "second"
+  },
+  "fal-ai/kling-video/v3/standard/image-to-video": {
+   "usd": 0.084,
+   "per": "second"
+  },
+  "heygen/avatar-6/turbo/image-to-video": {
+   "usd": 0.05,
+   "per": "second"
+  },
+  "fal-ai/kling-video/ai-avatar/v2/standard": {
+   "usd": 0.0562,
+   "per": "second"
+  },
+  "fal-ai/elevenlabs/tts/eleven-v3": {
+   "usd": 0.1,
+   "per": "1,000 letters"
+  },
+  "elevenlabs/tts/eleven-v4": {
+   "usd": 0.1,
+   "per": "1,000 letters"
+  }
+ }
+}

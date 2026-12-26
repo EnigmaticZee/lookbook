@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. The man seen from behind sits with his head completely still, looking away from us: only the back of his cap and his hair show, his head never turns or moves. The mug stays where it is; his fingers slowly tighten around it. His shoulders rise and fall with one heavy breath. Steam drifts softly from the pot and the mug. The lamp stays steady. Outside the window heavy rain keeps falling fast and drops run down the glass. No rain inside the room.",
+  "image_url": "inputs/start dark mug.jpg",
+  "end_image_url": "inputs/start dark mug.jpg",
+  "camera_fixed": true,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": "5",
+  "generate_audio": false
+ },
+ "seed_that_came_back": 1696619381,
+ "made_on": "2026-12-25"
+}

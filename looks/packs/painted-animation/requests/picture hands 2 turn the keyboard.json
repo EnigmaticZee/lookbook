@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Edit this image. Keep the camera, the man, his coat, shirt, tie, the smartwatch, both hands and their finger pose and the painting style exactly. Change two things. First, turn the keyboard around so that he is the one typing on it properly: the long space bar row lies on the far side, right under his thumbs and wrists, and the top row of small function keys is the edge nearest to us; blank keycaps. Second, the desk is cold black, not brown wood, and the skin is lit by cold ice blue screen light, not yellow. No warm colours. ",
+  "image_urls": [
+   "inputs/p03 hands.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

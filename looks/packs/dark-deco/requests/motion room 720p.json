@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. The man at the desk types quickly on the keyboard, his fingers and hands moving, shoulders shifting slightly with it, his head staying turned away from us. Steam curls up from the tea. The red light in the window flickers and its red shape on the floor flickers with it. The two monitors and their blank screens stay perfectly still and evenly lit.",
+  "image_url": "inputs/in d04 room final.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": "5",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 1242190723,
+ "made_on": "2026-12-25"
+}

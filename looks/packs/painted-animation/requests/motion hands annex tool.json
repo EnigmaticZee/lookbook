@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Hand painted animated film, the painting style, colours, light and every object stay exactly as in the first frame. Locked camera on a tripod, no zoom, no pan. No new people, no new objects, no text. Both hands type fast and naturally on the keyboard: fingers rise and press different keys one after another in quick, light, irregular strokes, wrists almost still, keys dip under the fingertips. The coat and the smartwatch stay still. Dust drifts in the light.",
+  "start_image_url": "inputs/in p03 hands v2.jpg",
+  "duration": "5",
+  "generate_audio": false,
+  "cfg_scale": 0.5,
+  "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+ },
+ "made_on": "2026-12-25"
+}

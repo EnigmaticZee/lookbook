@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. The man at the desk types quickly on the keyboard, his fingers and hands moving, shoulders shifting slightly with it, his head staying turned away from us. Steam curls up from the tea. The red light in the window flickers and its red shape on the floor flickers with it. The two monitors and their blank screens stay perfectly still and evenly lit.",
+  "start_image_url": "inputs/in d04 room final.jpg",
+  "duration": "5",
+  "generate_audio": false,
+  "cfg_scale": 0.5,
+  "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+ },
+ "made_on": "2026-12-25"
+}

@@ -1,0 +1,111 @@
+{
+ "look": "Upgraded",
+ "price": "about C$10.76 for an 83-second episode of 17 shots, normal redos included",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, warm amber lamplight, cinematic composition, extremely rich painted detail and depth, present day. {scene}{things}{faces} No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+  "things": " The place is full of real things: {things}. Muted colors: olive, walnut brown, brick red, ochre, deep teal. Clothes show their weave, folds and seams. The lamp light fades softly across the surfaces; very little solid black except the faces.",
+  "needs_things": true,
+  "faces": " Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all.",
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "motion": {
+  "default": "720p",
+  "quality": {
+   "720p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "keep_camera": false,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "720p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   }
+  },
+  "locked": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. Locked camera. {action} ",
+  "moving": "Keep the painted ink graphic novel style exactly. Hidden faces stay solid black shadow. No new people, no text. {action} "
+ },
+ "talk": {
+  "model": "heygen/avatar-6/turbo/image-to-video",
+  "prompt_field": "motion_prompt",
+  "template": "He speaks calmly and quietly, serious, never smiling. His face above the mouth stays in complete black shadow: no eyes, no nose. Only his lips and beard move, lips dim, dark mouth, no teeth. His body is alive: his shoulders shift a little. Hands keep five normal fingers and stay low, near the table, never near his face. Locked camera, painted ink style kept exactly. No text, no letters, no subtitles, no caption bar, no black bar. {action}",
+  "settings": {
+   "motion_expressiveness": "less",
+   "resolution": "1080p"
+  }
+ },
+ "voice": {
+  "models": {
+   "Chris": "fal-ai/elevenlabs/tts/eleven-v3",
+   "*": "elevenlabs/tts/eleven-v4"
+  },
+  "default_voice": "Bill",
+  "settings": {
+   "stability": 0.5,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ "finish": {
+  "indoor": {
+   "fps": 30,
+   "push": [
+    1,
+    1.05
+   ]
+  },
+  "outdoor": {
+   "fps": 30,
+   "push": [
+    1,
+    1.05
+   ]
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 720p": {
+   "usd": 0.0259,
+   "per": "second"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 1080p": {
+   "usd": 0.0583,
+   "per": "second"
+  },
+  "fal-ai/kling-video/v3/standard/image-to-video": {
+   "usd": 0.084,
+   "per": "second"
+  },
+  "heygen/avatar-6/turbo/image-to-video": {
+   "usd": 0.05,
+   "per": "second"
+  },
+  "fal-ai/kling-video/ai-avatar/v2/standard": {
+   "usd": 0.0562,
+   "per": "second"
+  },
+  "fal-ai/elevenlabs/tts/eleven-v3": {
+   "usd": 0.1,
+   "per": "1,000 letters"
+  },
+  "elevenlabs/tts/eleven-v4": {
+   "usd": 0.1,
+   "per": "1,000 letters"
+  }
+ }
+}

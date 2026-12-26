@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Hand drawn cel animated crime series of the early 1990s. The drawing style stays exactly as in the first frame for the whole clip: flat solid colours, hard-edged black shadows, thin clean lines, pure black areas, no added texture, no added shading, no gradients on people. No text, no letters, no new objects. The man in the cap and long black trench coat walks steadily toward us at a calm natural pace, coat tails swinging, his face under the brim stays one solid black shadow. The camera glides backward in front of him at the same speed, so he keeps the same size. The city is alive: the elevated train behind him runs steadily from left to right, its lit windows gliding past; the two men at the sides scroll with their thumbs, heads bowed; the steam curls upward; the signs flicker softly and the streaks of light shimmer on the wet road.",
+  "image_url": "inputs/in d02 alley final.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": "4",
+  "camera_fixed": false,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 681807858,
+ "made_on": "2026-12-25"
+}

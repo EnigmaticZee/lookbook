@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "A single finished frame from a classic hand-drawn cel animated crime series of the early 1990s in the dark deco style. HOW IT IS DRAWN: every character is a few big, simple, angular shapes, straight edges meeting sharp corners, broad square shoulders tapering down. Each area is ONE flat solid colour of cel paint with ONE hard-edged black shadow shape. Outlines are thin, clean, even and few. A black coat is one flat black shape with only one or two plain slate-grey highlight shapes to show its edge. Absolutely no hatching, no crosshatching, no ink texture, no brush strokes, no gradients on characters, no leather shine, no wrinkles, no stitching, no realistic detail. BACKGROUND: airbrushed on black board, so buildings and walls grow softly out of pure black, tall geometric art deco forms with stepped tops and strong vertical lines, only a few details picked out in light, large areas left completely black. COLOURS: very limited: black, slate grey, deep cold blue, and one strong deep red. No yellow, no orange, no brown, no purple, no green. The attached pictures show only WHO the man is: his build, thick dark swept-back hair of normal length, full short dark beard, and slim charcoal trousers that end just above the ankle bone over black shoes. Do not copy their drawing style, their hatching, their light, their colours or their backgrounds; redraw him completely in the simple flat style described. THE SCENE: a narrow city street at night, wide full-length view, tall and symmetrical. The man walks straight toward us down the middle of the wet street, full body from cap to shoes, feet near the bottom, about half the height of the frame. He wears a plain charcoal cap, flat in two tones, and a long black trench coat to below the knee with a big turned up angular collar. Everything under the cap brim is one solid black shadow; only the simple edge of his beard shape shows. Towering deco buildings on both sides lean up into a deep red night sky, fire escapes as simple black zigzag silhouettes, an elevated railway bridge crosses high behind him with one train, its row of lit pale blue windows. Two blank red signs and two blank ice-blue signs, plain glowing shapes. On each side one man in a long coat stands still as a flat black silhouette, head bowed over a small glowing pale blue phone. The wet ground is black with a few simple hard-edged streaks of red and blue. One simple curl of steam. Original character, not any existing cartoon hero: no cape, no mask, no emblem. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark, no signature. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/character front.jpg",
+   "inputs/character close.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

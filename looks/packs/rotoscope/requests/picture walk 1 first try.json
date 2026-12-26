@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "The FIRST attached picture is only a rough blocking guide: copy its camera angle, framing and where every thing sits and how big it is, nothing of its texture. The LAST attached picture shows only who the man is (build, thick dark swept-back hair, short dark full beard, clothes); do not copy its drawing style, its hatching or its warm light. THE STYLE: a frame from an adult rotoscoped animated thriller, made by filming real actors on a digital camera and then hand tracing every frame on a computer. Proportions, posture, cloth folds, lens perspective and light are those of real footage, completely natural and human, never heroic or stylised. But every surface is broken into many interlocking FLAT vector shapes, like a paint-by-numbers map or a poster made of cut shapes: five or six clear steps of flat tone per material, each step with a hard, slightly wobbly, hand traced edge, floating slightly out of register with its neighbours. Contour lines are thin, loose, uneven, broken, dark blue-black, not black comic ink. Skin and leather are flat puzzle pieces of cool tone. Backgrounds are traced photographs simplified into large flat patches. No hatching, no crosshatching, no brush strokes, no airbrush, no gradients, no paper texture, no photograph. Uneasy, sleepless, slightly drifting feeling. COLOURS: muted cold steel blues, grey-blue skin, washed-out slate, deep blue-black, with sharp patches of red neon. No yellow, no orange, no brown, no purple, no green. THE SCENE: a narrow wet city alley at night after rain. The man walks straight toward us down the middle, full body, plain charcoal baseball cap pulled low with a curved brim, long black leather trench coat with turned up collar, slim charcoal trousers ending just above the ankle, black shoes. Everything under the brim is one flat blue-black shadow shape; only the edge of his beard shows. Fire escapes on both sides, an elevated train with lit windows crossing behind, blank red and ice-blue neon signs, two or three men in dark coats at the sides, heads bowed over glowing phones, steam from a grate, puddles as flat broken patches of reflected colour. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/layout street.jpg",
+   "inputs/character front.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-26"
+}

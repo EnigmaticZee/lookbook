@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "modern noir graphic novel illustration, detailed ink linework with fine cross-hatching and textured brushwork, painterly digital colour, dramatic chiaroscuro, deep teal-blue shadows, one warm amber light source, heavy black ink shadows around the figure and the edges of the frame, cinematic composition, extremely rich painted detail and depth, present day. Repaint this exact picture with darker, more dramatic light. Same composition, same framing, same person, same pose, same clothes, same hands and the same objects in the same places. The man walks away from us down the wet street, seen only from behind. The street lamp ahead is the one warm light: it rims his shoulders and lies in a warm path on the wet stone. The walls and doorways at both sides of the frame sink into deep black. The place is full of real things: chipped brick, iron railings, drainpipes, a parked bicycle, steps, plants in pots, a striped shop awning, loose leaves on the wet stone, steam from a grate. Muted colors: olive, walnut brown, brick red, ochre, deep teal. Clothes show their weave, folds and seams. One warm light falls on the people and what matters; it fades into deep black toward the edges, and the real things stay readable in the half light. Every face is in complete black ink shadow: no eyes, no nose, no brows, no profile line, no features at all. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png",
+  "image_urls": [
+   "inputs/walk  rich  t2 fix.jpg"
+  ]
+ },
+ "made_on": "2026-12-25"
+}

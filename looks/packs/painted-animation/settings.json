@@ -1,0 +1,118 @@
+{
+ "look": "Painted Animation",
+ "price": "about C$7.50 a minute at 720p, C$8.50 with 1080p on key shots, C$11 all 1080p, C$15 with Kling, normal redos included",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "{who}{faces}{scene}{things} Style: exactly the painting style of the LAST image: soft painterly animated film art, visible brushwork, fine dark outlines, thick atmosphere. Take only its style and colours, never its composition. Colours: cold steel blue, ice blue screen light, deep true black, and one accent of strong red neon. No purple, no magenta, no teal green, no yellow, no amber, no orange, no warm light, no brown. Framed like a tense modern hacker drama: off balance, a lot of empty dark space, one clear subject. No readable letters anywhere, all screens and signs blank or abstract. Full-bleed picture, no borders. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "who": "The man in the first images is the character. Reproduce him exactly, nothing redesigned: {who}. Take only the man, not their light or background. ",
+  "layout": "The FIRST attached picture is only an out of focus blocking guide: copy its camera angle, framing and where every thing sits and how big it is, nothing of its blur; every thing you draw is sharp. ",
+  "things": " Real worn things: {things}.",
+  "faces": "His face from hairline to moustache is one solid black shadow: no eyes, no brows, no nose, no glint; only beard, jaw edge and ear catch light. ",
+  "indoor": {},
+  "style_ref": "inputs/style frame.jpg",
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "motion": {
+  "default": "720p",
+  "quality": {
+   "720p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "720p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "1080p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "1080p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "annex": {
+    "model": "fal-ai/kling-video/v3/standard/image-to-video",
+    "start_field": "start_image_url",
+    "min_seconds": 3,
+    "settings": {
+     "generate_audio": false,
+     "cfg_scale": 0.5,
+     "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+    }
+   }
+  },
+  "locked": "Hand painted animated film, the painting style, colours, light and every object stay exactly as in the first frame. Locked camera on a tripod, no zoom, no pan. No new people, no new objects, no text. {action}",
+  "moving": "Hand painted animated film, the painting style and colours stay exactly as in the first frame. No text, no letters. {action}"
+ },
+ "finish": {
+  "plain": {
+   "fps": 24,
+   "push": [
+    1,
+    1
+   ],
+   "cube": "red and blue.cube"
+  },
+  "indoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.024,
+   "soft_grain": true,
+   "cube": "red and blue.cube"
+  },
+  "outdoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.024,
+   "soft_grain": true,
+   "cube": "red and blue.cube",
+   "weather": "rain",
+   "weather_strength": 0.8
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 720p": {
+   "usd": 0.0259,
+   "per": "second"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 1080p": {
+   "usd": 0.0583,
+   "per": "second"
+  },
+  "fal-ai/kling-video/v3/standard/image-to-video": {
+   "usd": 0.084,
+   "per": "second"
+  }
+ }
+}

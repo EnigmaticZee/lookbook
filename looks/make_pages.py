@@ -3,6 +3,7 @@ import sys, json, csv, base64, subprocess, io, math, html, collections
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
+import downloads as DL   # build_packs.py first
 HERE = Path(__file__).resolve().parent; B = HERE.parent / 'experiments/model-benchmark'; TMP = B / 'review/tmp/pages'; TMP.mkdir(parents=True, exist_ok=True)
 D = json.loads((HERE / 'looks.json').read_text()); USE = (HERE / 'IN USE.txt').read_text().split()[0]
 MEDIA = {}; JOBS = []
@@ -58,7 +59,7 @@ const tip=document.getElementById('tip');document.querySelectorAll('.bar i').for
 '''
 def page(out, title, nav, body):
     with ThreadPoolExecutor(6) as x: list(x.map(enc, JOBS))
-    t = f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><style>{CSS}</style><nav>' + ''.join(f'<a href="#{a}">{b}</a>' for a, b in nav) + f'</nav><main>{body}</main><dialog aria-label="Large picture"><div class="lb"><img alt=""><div class="tabs"></div><div><button class="x">Close</button></div></div></dialog><div id="tip"></div><script type="application/json" id="media">{json.dumps(MEDIA)}</script><script>{JS}</script></html>'
+    t = f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><style>{CSS}{DL.CSS}</style><nav>' + ''.join(f'<a href="#{a}">{b}</a>' for a, b in nav) + f'</nav><main>{body}</main><dialog aria-label="Large picture"><div class="lb"><img alt=""><div class="tabs"></div><div><button class="x">Close</button></div></div></dialog><div id="tip"></div><script type="application/json" id="media">{json.dumps(MEDIA)}</script><script>{JS}{DL.JS}</script></html>'
     Path(out).write_text(t); print(out, round(len(t) / 1e6, 1), 'MB'); MEDIA.clear(); JOBS.clear()
 fig = lambda inner, name, note='', use=False: f'<figure class="{"use" if use else ""}">{inner}<figcaption><b>{e(name)}{"<span class=tag>In use now</span>" if use else ""}</b><span>{note}</span></figcaption></figure>'
 shot = lambda p, name, w=900: f'<button class="shot" data-n="{e(name)}" aria-label="Enlarge {e(name)}"><img loading="lazy" src="{pic(p, w)}" alt="{e(name)}"></button>'
@@ -82,10 +83,12 @@ def looks():
     O = ['ink', 'rich-ink', 'dark', 'cheaper-annex', 'annex']; N = {k: SAY[k] for k in O}; T = {k: sum(cost(k)) for k in O}; mx = max(T.values())
     F = {'ink': 'today', 'rich-ink': 'up', 'dark': 'dark'}
     seg = lambda k, s: B / f'three/edit/{F[k]}/{s}.mp4' if k in F else sorted((B / f'three/edit/{"cheaper" if k == "cheaper-annex" else "annex"}/cache').glob(f'{s}_*.mp4'), key=lambda p: p.stat().st_mtime)[-1]
+    PK = {'ink': 'ink', 'rich-ink': 'upgraded', 'dark': 'upgraded-dark', 'cheaper-annex': 'cheaper-annex', 'annex': 'annex'}
     WHAT = {'ink': 'Your look until 25 Dec 2026. Strong black ink shadows and simple rooms, as in the Episode 2 remake.', 'rich-ink': 'Every place is full of real, worn things, with warm light. Still clearly The Lens.', 'dark': 'The upgraded look with deep black at the edges and one warm light. Kept as a reference.', 'cheaper-annex': 'The Annex’s pictures and finish, with cheaper and steadier motion.', 'annex': 'Top tier. Made the way The Annex itself is shot and produced.'}
     g = lambda f, cls='g4': f'<div class="g {cls}">' + ''.join(f(k) for k in O) + '</div>'
-    b = '<h1>The looks</h1><p class="lead">Your four looks, plus a dark version of the upgraded one. The same three moments in each. Say a look’s name and any agent can switch to it.</p><br>'
-    b += g(lambda k: f'<div class="card {"use" if k == USE else ""}"><h3>{N[k]}{"<span class=tag>In use now</span>" if k == USE else ""}</h3><p>{WHAT[k]}</p>{small("Saved as " + D[k]["name"]) if k == "rich-ink" else small("Not in use") if k == "dark" else ""}<div class="price">{C(T[k])}</div><span class="dim">an episode, normal redos included</span></div>', 'g4 stack')
+    b = '<h1>The looks</h1><p class="lead">Four looks, plus a dark version of the upgraded one. The same three moments in each. Download any of them and give it to your agent.</p><br>'
+    b += g(lambda k: f'<div class="card {"use" if k == USE else ""}"><h3>{N[k]}{"<span class=tag>In use now</span>" if k == USE else ""}</h3><p>{WHAT[k]}</p>{small("Saved as " + D[k]["name"]) if k == "rich-ink" else small("Not in use") if k == "dark" else ""}<div class="price">{C(T[k])}</div><span class="dim">an episode, normal redos included</span>{DL.buttons(PK[k], N[k])}</div>', 'g4 stack')
+    b += '<h2 id="use">Use a look yourself</h2>' + DL.HOW
     b += '<h2 id="pictures">Pictures</h2><p class="dim">Click a picture to enlarge it, then use the arrow keys to flip between looks. Cheaper Annex and Annex share the same pictures, so only their motion and talking differ. These are the raw paintings, before the color grade.</p>'
     for s, t in (('walk', 'Walking at night'), ('kitchen', 'In the kitchen'), ('speaking', 'Speaking')): b += f'<h3>{t}</h3>' + g(lambda k: fig(shot(HERE / 'rich-ink/samples/dark' / f'{s}.jpg' if k == 'dark' else HERE / k / f'samples/{s}.jpg', N[k]), N[k], '', k == USE))
     b += '<h2 id="motion">Motion</h2><p class="dim">Finished clips. The Annex pair have its slower speed, color grade, rain and grain.</p>'
@@ -109,7 +112,7 @@ def looks():
     b += '<p class="dim">These are estimates from tested prices, not from finished episodes. Across Episodes 1 to 5, the clips paid for cost 2.3 times the clips used on average, so a hard episode can cost more.</p>'
     b += '<h2 id="made">How each one is made</h2>' + table(['', *N.values()], [['Pictures', 'Nano Banana Pro, simple rooms', 'Nano Banana Pro, plus 8 to 10 real things in every place', 'Same, plus words for deep black and one warm light', 'Nano Banana Pro, The Annex’s own style words', 'Same as Cheaper Annex'], ['Motion', *[MM[k] for k in O]], ['Talking', *[TM[k] for k in O]], ['Finish', 'No color grade or grain', 'No color grade or grain', 'No color grade or grain', 'Annex grade, rain, grain, slower clips', 'Same as Cheaper Annex'], ['Watch out for', 'Kling Avatar’s fake captions, cleaned free', 'An odd hand from HeyGen now and then, which means a remake', 'Going too dark for a phone. Check each picture small', 'The night grade is dark on a phone', 'Kling can shrink a walking man and loosen his shadow']])
     b += '<h2 id="switch">How to switch</h2><p>Say: <b>“Switch to the Ink look.”</b> Or cheaper Annex, or Annex. The upgraded look is in use now. The Ink look is the one you had before, and you can call it back any time. The agent reads that look’s recipe in the <b>looks</b> folder, which holds the exact models, settings, wording and samples.</p><p>Fox’s design, his hidden face and his inner-voice look stay the same in every look. <b>Not tested yet</b> in the three richer looks: Fox speaking, and his inner-voice look.</p>'
-    page(HERE / 'LOOKS.html', 'The looks', [('pictures', 'Pictures'), ('motion', 'Motion'), ('talking', 'Talking'), ('voice', 'Voice'), ('cost', 'Cost'), ('made', 'How each is made'), ('switch', 'How to switch')], b); return T
+    page(HERE / 'LOOKS.html', 'The looks', [('use', 'Use a look'), ('pictures', 'Pictures'), ('motion', 'Motion'), ('talking', 'Talking'), ('voice', 'Voice'), ('cost', 'Cost'), ('made', 'How each is made'), ('switch', 'How to switch')], b); return T
 def benchmark():
     c = lambda u, d=2: f'C${u * CAD:.{d}f}'
     P_ = lambda s, k, t=1, S='A': next(p for p in (B / f'set{S}/pictures').glob(f'{s}__{k}__t{t}.*') if p.suffix != '.json'); M = lambda s, k, t=1, S='A': B / f'set{S}/motion/{s}__{k}__t{t}.mp4'; K = lambda s, k, t=1, S='A': B / f'set{S}/talk/{s}__{k}__t{t}.mp4'

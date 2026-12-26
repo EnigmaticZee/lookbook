@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Edit this picture. Change only his head: he now wears a plain charcoal baseball cap with a rounded crown and a curved brim pulled low, seen from the front, drawn in the same flat two-tone cel style. Everything under the brim, from the brim down to the beard, is one single flat pure black shadow shape: no nose, no cheek, no eyes, no mouth, no grey patches; only a thin straight edge of light along each side of the jaw and beard. Keep everything else exactly the same: coat, body, pose, street, towers, train, signs, people, steam, colours and line style.",
+  "image_urls": [
+   "inputs/d02 alley.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Three pictures are attached. The FIRST is only a rough blocking guide: copy exactly its camera angle, framing and where every thing sits and how big it is, but none of its texture or drawing. The SECOND shows the finished art style to match exactly: flat cel colour, one hard black shadow, few thin clean lines, pure black areas. The THIRD shows who the man is. A single finished frame from a classic hand-drawn cel animated crime series of the early 1990s in the dark deco style. HOW IT IS DRAWN: every character is a few big, simple, angular shapes, straight edges meeting sharp corners, broad square shoulders tapering down. Each area is ONE flat solid colour of cel paint with ONE hard-edged black shadow shape. Outlines are thin, clean, even and few. A black coat is one flat black shape with only one or two plain slate-grey highlight shapes to show its edge. Absolutely no hatching, no crosshatching, no ink texture, no brush strokes, no gradients on characters, no leather shine, no wrinkles, no stitching, no realistic detail. BACKGROUND: airbrushed on black board, so the walls grow softly out of pure black, only a few details picked out in light, large areas left completely black. COLOURS: very limited: black, slate grey, deep cold blue, and one strong deep red. No yellow, no orange, no brown, no purple, no green. This is an interior: no buildings, no skyline, no city anywhere. THE SCENE: a bare high room seen from high up behind the man, with a tall empty near-black wall above the desk, a few plain pipes near the ceiling. A corner desk with two large monitors side by side exactly where the guide has them, both complete and uncropped, screens blank, one flat even pale ice blue. The man sits at the lower right with his back to us, head turned fully away toward the monitors: only the back of his head, thick dark hair of normal length, both ears hidden or barely seen, no cheek, no nose, no beard, no profile. Long black coat with a big angular collar as one flat black shape with one slate edge, simple office chair, hands on the keyboard. Small glass of dark red tea with one simple curl of steam, one hard drive, a few clean cable lines. Tall window with straight blinds on the left wall glowing deep red, throwing one hard-edged red shape on the floor. Original character, not any existing cartoon hero: no cape, no mask, no emblem. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark, no signature. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/layout room.jpg",
+   "inputs/d02 alley.jpg",
+   "inputs/character close.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

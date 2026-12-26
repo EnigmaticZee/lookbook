@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Hand painted animated film, the painting style, colours, light and every object stay exactly as in the first frame. Locked camera on a tripod, no zoom, no pan. No new people, no new objects, no text. The man at the desk types quickly on the keyboard, his fingers and hands moving, shoulders shifting slightly with it, head staying turned away from us. Steam rises from the tea. The red neon light in the window flickers and rain runs down the glass outside. The two monitors and their blank screens stay perfectly still and evenly lit.",
+  "image_url": "inputs/in p04 room v2.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "1080p",
+  "duration": "5",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 2074665248,
+ "made_on": "2026-12-25"
+}

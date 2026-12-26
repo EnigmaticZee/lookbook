@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Change only the head of the man in the cap: he now looks away from us toward the far back wall, so we see only the back of his knitted cap, a little short grey hair under it and his collar: no ear side, no face, no nose, no beard, no profile at all. Keep everything else in the picture exactly the same: his body, hands, clothes, the room or street, the light, the ink style and the framing. No readable text, no letters, no signs, no logos, no Arabic writing, no calligraphy. One single continuous picture filling the vertical 9:16 frame edge to edge, no border, no panel, no watermark, no speech bubbles.",
+  "image_urls": [
+   "inputs/mug  rich  t2.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

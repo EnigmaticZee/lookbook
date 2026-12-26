@@ -1,0 +1,117 @@
+{
+ "look": "Rotoscope",
+ "price": "about C$7.50 a minute at 720p, C$8.50 with 1080p on key shots, C$11 all 1080p, C$15 with Kling, normal redos included",
+ "picture": {
+  "model_with_refs": "fal-ai/nano-banana-pro/edit",
+  "model_text_only": "fal-ai/nano-banana-pro",
+  "template": "The LAST attached picture is the finished art style: match its flat traced shapes, loose broken lines and colours exactly. Take only its style, never its man, its place or its composition. {who}THE STYLE: a frame from an adult rotoscoped animated thriller, made by filming real actors on a digital camera and then hand tracing every frame on a computer. Proportions, posture, cloth folds, lens perspective and light are those of real footage, completely natural and human, never heroic or stylised. But every surface is broken into many interlocking FLAT vector shapes, like a paint-by-numbers map or a poster made of cut shapes: five or six clear steps of flat tone per material, each step with a hard, slightly wobbly, hand traced edge, floating slightly out of register with its neighbours. Contour lines are thin, loose, uneven, broken, dark blue-black, not black comic ink. Skin and leather are flat puzzle pieces of cool tone. Backgrounds are traced photographs too: real bricks, doors, pipes and windows with straight real edges, each simplified into a few flat tones that follow the true light and the true shape of the object, never random blobs, never camouflage. Very dark overall, low key night, at least half of the picture near black. No hatching, no crosshatching, no brush strokes, no airbrush, no gradients, no paper texture, no photograph. Uneasy, sleepless, slightly drifting feeling. COLOURS: muted cold steel blues, grey-blue skin, washed-out slate, deep blue-black, with sharp patches of red neon. No yellow, no orange, no brown, no purple, no green. THE SCENE: {scene}{things} {faces}No readable text, no letters, no logos, no watermark. Vertical 9:16, full bleed, no border.",
+  "who": "The other attached pictures show only who the man is ({who}); do not copy their drawing style, their hatching or their warm light. ",
+  "layout": "The FIRST attached picture is only an out of focus blocking guide: copy its camera angle, framing and where every thing sits and how big it is, nothing of its blur; every thing you draw is sharp. ",
+  "things": " Real worn things: {things}.",
+  "faces": "No eyes, no nose, no face visible. ",
+  "indoor": {
+   "THE SCENE: ": "Interior only, no city. THE SCENE: "
+  },
+  "style_ref": "inputs/style frame.jpg",
+  "settings": {
+   "num_images": 1,
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "output_format": "png"
+  }
+ },
+ "motion": {
+  "default": "720p",
+  "quality": {
+   "720p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "720p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "1080p": {
+    "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+    "start_field": "image_url",
+    "min_seconds": 4,
+    "settings": {
+     "aspect_ratio": "9:16",
+     "resolution": "1080p",
+     "camera_fixed": true,
+     "generate_audio": false
+    }
+   },
+   "annex": {
+    "model": "fal-ai/kling-video/v3/standard/image-to-video",
+    "start_field": "start_image_url",
+    "min_seconds": 3,
+    "settings": {
+     "generate_audio": false,
+     "cfg_scale": 0.5,
+     "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+    }
+   }
+  },
+  "locked": "Adult rotoscoped animated thriller, real footage hand traced frame by frame. The drawing style stays exactly as in the first frame for the whole clip: flat interlocking shapes of tone with hard, slightly wobbling hand traced edges and thin loose lines that shiver a little from frame to frame. The movement itself is completely real, natural human movement, as if filmed. No photographic texture, no gradients, no text, no letters, no new objects. Locked camera on a tripod, no zoom, no pan. No new people. {action}",
+  "moving": "Adult rotoscoped animated thriller, real footage hand traced frame by frame. The drawing style stays exactly as in the first frame for the whole clip: flat interlocking shapes of tone with hard, slightly wobbling hand traced edges and thin loose lines that shiver a little from frame to frame. The movement itself is completely real, natural human movement, as if filmed. No photographic texture, no gradients, no text, no letters, no new objects. {action}"
+ },
+ "finish": {
+  "plain": {
+   "fps": 24,
+   "push": [
+    1,
+    1
+   ]
+  },
+  "indoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.012,
+   "soft_grain": true
+  },
+  "outdoor": {
+   "fps": 24,
+   "push": [
+    1,
+    1.03
+   ],
+   "flicker": true,
+   "glow": 0.55,
+   "grain": 0.012,
+   "soft_grain": true,
+   "weather": "rain",
+   "weather_strength": 1.0
+  }
+ },
+ "prices_usd": {
+  "fal-ai/nano-banana-pro": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "usd": 0.15,
+   "per": "picture"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 720p": {
+   "usd": 0.0259,
+   "per": "second"
+  },
+  "fal-ai/bytedance/seedance/v1.5/pro/image-to-video 1080p": {
+   "usd": 0.0583,
+   "per": "second"
+  },
+  "fal-ai/kling-video/v3/standard/image-to-video": {
+   "usd": 0.084,
+   "per": "second"
+  }
+ }
+}

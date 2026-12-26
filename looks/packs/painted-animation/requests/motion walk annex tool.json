@@ -1,0 +1,12 @@
+{
+ "model": "fal-ai/kling-video/v3/standard/image-to-video",
+ "request": {
+  "prompt": "Hand painted animated film, the painting style and colours stay exactly as in the first frame. No text, no letters. The man in the cap and long black trench coat walks steadily toward us at a calm natural pace, coat tails moving, the light on him stays exactly the same, his face under the brim stays one solid black shadow. The camera glides backward in front of him at the same speed, so he keeps the same size. The whole city is alive: the elevated train in the background runs steadily across the bridge from left to right the whole time, its lit windows gliding past; the men on the pavements shift their weight and scroll with their thumbs, heads still bowed; far down the street a small dark figure walks slowly across; steam drifts, cables sway, neon buzzes and flickers, reflections ripple in the puddles. ",
+  "start_image_url": "inputs/in p02 cap v2.jpg",
+  "duration": "4",
+  "generate_audio": false,
+  "cfg_scale": 0.5,
+  "negative_prompt": "visible face, eyes, nose, lips, turning toward the camera, extra fingers, extra people, new people, text, letters, captions, blur, distortion, morphing, camera shake, sudden cuts, running, duplicate person, disappearing"
+ },
+ "made_on": "2026-12-25"
+}

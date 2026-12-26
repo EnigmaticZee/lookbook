@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Hand painted animated film, the painting style, colours, light and every object stay exactly as in the first frame. Locked camera on a tripod, no zoom, no pan. No new people, no new objects, no text. Both hands type fast and naturally on the keyboard: fingers rise and press different keys one after another in quick, light, irregular strokes, wrists almost still, keys dip under the fingertips. The coat and the smartwatch stay still. Dust drifts in the light.",
+  "image_url": "inputs/in p03 hands v2.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "1080p",
+  "duration": "5",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 1040788022,
+ "made_on": "2026-12-25"
+}

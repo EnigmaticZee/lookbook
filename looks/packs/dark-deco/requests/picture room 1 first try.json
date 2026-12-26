@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "A single finished frame from a classic hand-drawn cel animated crime series of the early 1990s in the dark deco style. HOW IT IS DRAWN: every character is a few big, simple, angular shapes, straight edges meeting sharp corners, broad square shoulders tapering down. Each area is ONE flat solid colour of cel paint with ONE hard-edged black shadow shape. Outlines are thin, clean, even and few. A black coat is one flat black shape with only one or two plain slate-grey highlight shapes to show its edge. Absolutely no hatching, no crosshatching, no ink texture, no brush strokes, no gradients on characters, no leather shine, no wrinkles, no stitching, no realistic detail. BACKGROUND: airbrushed on black board, so buildings and walls grow softly out of pure black, tall geometric art deco forms with stepped tops and strong vertical lines, only a few details picked out in light, large areas left completely black. COLOURS: very limited: black, slate grey, deep cold blue, and one strong deep red. No yellow, no orange, no brown, no purple, no green. The attached pictures show only WHO the man is: his build, thick dark swept-back hair of normal length, full short dark beard, and slim charcoal trousers that end just above the ankle bone over black shoes. Do not copy their drawing style, their hatching, their light, their colours or their backgrounds; redraw him completely in the simple flat style described. THE SCENE: a hacker's bare high room at night, seen from high up in the corner behind him, tall view with a great height of empty black wall above. In the lower part a corner desk with two large flat monitors side by side, both fully visible and facing us, their screens completely blank, one flat even pale ice blue, nothing drawn on them, nothing covering them. The man sits at the desk in the lower right, seen strictly from behind: back of the head with thick dark swept-back hair, big turned up angular collar, long black coat, one flat black shape with a single slate edge, both hands forward on a keyboard, simple angular office chair. A small glass of dark tea with one simple curl of steam, one hard drive, a few cables as clean lines. On the left wall a tall narrow deco window with straight blinds, glowing deep red from outside and throwing one hard-edged slanted red shape across the floor and wall. A few simple pipes near the ceiling. Original character, not any existing cartoon hero: no cape, no mask, no emblem. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark, no signature. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/character front.jpg",
+   "inputs/character close.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

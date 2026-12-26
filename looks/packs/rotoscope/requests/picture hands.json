@@ -1,0 +1,16 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "The FIRST attached picture is only an out of focus blocking guide: copy its camera angle, framing and where every thing sits and how big it is, nothing of its blur; every thing you draw is sharp. The SECOND picture is the finished art style: match its flat traced shapes, loose broken lines and colours exactly. The LAST attached picture shows only who the man is (build, thick dark swept-back hair, short dark full beard, clothes); do not copy its drawing style, its hatching or its warm light. THE STYLE: a frame from an adult rotoscoped animated thriller, made by filming real actors on a digital camera and then hand tracing every frame on a computer. Proportions, posture, cloth folds, lens perspective and light are those of real footage, completely natural and human, never heroic or stylised. But every surface is broken into many interlocking FLAT vector shapes, like a paint-by-numbers map or a poster made of cut shapes: five or six clear steps of flat tone per material, each step with a hard, slightly wobbly, hand traced edge, floating slightly out of register with its neighbours. Contour lines are thin, loose, uneven, broken, dark blue-black, not black comic ink. Skin and leather are flat puzzle pieces of cool tone. Backgrounds are traced photographs too: real bricks, doors, pipes and windows with straight real edges, each simplified into a few flat tones that follow the true light and the true shape of the object, never random blobs, never camouflage. Very dark overall, low key night, at least half of the picture near black. No hatching, no crosshatching, no brush strokes, no airbrush, no gradients, no paper texture, no photograph. Uneasy, sleepless, slightly drifting feeling. COLOURS: muted cold steel blues, grey-blue skin, washed-out slate, deep blue-black, with sharp patches of red neon. No yellow, no orange, no brown, no purple, no green. THE SCENE: one man sits facing us, cropped from chest to desk, head out of frame. Exactly TWO hands, one left, one right, coming down from his two sleeves, fingers curved on a black keyboard, four fingers and a thumb each, thumbs toward the middle, anatomically real. White cuffs, plain black smartwatch on the wrist at the right, open black coat, white shirt, thin black tie. Blank keys. Cold blue screen light on the skin in flat steps. Empty dark desk in the lower third. No eyes, no nose, no face visible. No readable text, no letters, no logos, no watermark. Vertical 9:16, full bleed, no border.",
+  "image_urls": [
+   "inputs/layout hands.jpg",
+   "inputs/r02 alley v2.jpg",
+   "inputs/character front.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-26"
+}

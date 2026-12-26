@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Redraw this scene completely from scratch in a very different ANIMATION STYLE. Use the attached picture only for what is in it and where: the same man seen from behind over his right shoulder at the left edge, plain charcoal cap, short dark hair, dark full beard, weathered black leather trench coat with turned up collar; his right hand at the lower right holding the phone at exactly the same angle, the thumb on the glass; the alley with fire escapes, the elevated train, neon signs, wet ground and a few people bowed over their phones. Do NOT copy its drawing style, its ink lines, its hatching or its texture. The phone screen stays blank, one flat even ice blue. Colours: deep blue-black night, cold steel blue, strong red neon; no yellow, no orange, no purple, no green. Moody hacker thriller. Clearly a cartoon, never a photograph or realistic. Finest feature film quality, rich detail, beautiful light. No eyes, no nose, no face visible. No readable text, no logos. THE STYLE: cut paper noir animation. Everything built from layered pieces of cut coloured paper and card with crisp scissor edges, visible paper fibre, each layer casting a real soft shadow on the one behind, deep diorama of stacked layers lit from behind by red and blue light, bold minimal silhouettes, no drawn lines at all.",
+  "image_urls": [
+   "inputs/picture to redraw.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}

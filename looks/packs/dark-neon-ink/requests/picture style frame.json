@@ -1,0 +1,15 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Redraw the first image as a hand-inked modern noir graphic novel illustration. Keep its exact composition, camera angle, framing, objects and its very dark mood; take only the ink line quality from the second image. Confident black ink linework, fine cross-hatching only where light meets shadow, textured dry-brush blacks, painterly digital colour inside the lines. Clearly a drawing, never a photograph. More than half of the frame falls into deep ink black: the upper left walls and ceiling dissolve into solid shadow, with only a few peeling plaster edges catching light. Fewer lines, quieter surfaces, detail gathered around the desk and the hands. The man sits low in the bottom left, small under the darkness, seen from behind: only the back of his short dark wavy hair and one ear show, his head turned fully away from us toward the screens. Long black overcoat with the collar up, edged by a thin cold cyan rim of screen light and a faint magenta rim from the window. Both hands on the keyboard, natural relaxed fingers in the middle of typing, five fingers on each hand. Both monitors keep exactly the same place and shape, their screens completely blank, one flat even pale cyan. Light only from the screens and the neon outside the wet window: cold cyan, deep teal, muted magenta. The neon outside is only soft glowing bars and shapes, with no letters. The desk is cold blue-grey, worn and scratched. No brown, no yellow, no orange, no warm light. No writing on cups or any object. Fill the whole frame, no empty black shape cut into the ceiling. vertical 9:16 frame, full-bleed edge to edge, no text, no letters, no numbers, no logos, no watermark, no border, no panel frame.",
+  "image_urls": [
+   "inputs/B film room.jpg",
+   "inputs/A ink room.jpg"
+  ],
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}
