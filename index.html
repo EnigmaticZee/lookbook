@@ -33,6 +33,7 @@ h1{font-weight:700;font-size:clamp(76px,15.5vw,260px);line-height:.84;letter-spa
 .room p{max-width:42ch;text-wrap:pretty}
 .wide{grid-column:1/-1;height:auto;min-height:0}.wide .trio{position:static;padding:0;background:none;display:flex;gap:3px;aspect-ratio:27/16;max-height:calc(100svh - 150px);width:100%}
 .wide .trio span{flex:1 1 0;min-width:0;position:relative;overflow:hidden}.wide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 88%}
+.story video{object-position:50% 62%}
 .wide .txt{position:static;padding:22px 24px 34px;background:none}
 .room:hover h2,.room:focus-visible h2{color:var(--lamp)}.room:focus-visible{outline:3px solid var(--lamp);outline-offset:-3px}
 @media(max-width:760px){
@@ -55,6 +56,7 @@ h1{font-weight:700;font-size:clamp(76px,15.5vw,260px);line-height:.84;letter-spa
 <a class="room" href="looks.html"><img src="a/kitchen.jpg" alt=""><div><h2>Compare the looks</h2><p>Pictures, motion, voices and the cost of an episode, side by side.</p></div></a>
 <a class="room" href="benchmark.html"><img src="a/speaking.jpg" alt=""><div><h2>See the benchmark</h2><p>Every tool tested on the same shots, with its price and what went wrong.</p></div></a>
 <a class="room wide" href="night-city/"><div class="trio"><span><video src="a/night-painted.mp4" poster="a/night-painted.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/night-deco.mp4" poster="a/night-deco.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/night-roto.mp4" poster="a/night-roto.jpg" muted loop playsinline autoplay preload="metadata"></video></span></div><div class="txt"><h2>Night city</h2><p>A hacker story in three drawn styles, compared shot by shot.</p></div></a>
+<a class="room wide story" href="storybook/"><div class="trio"><span><video src="a/story-rich.mp4" poster="a/story-rich.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/story-pick.mp4" poster="a/story-pick.jpg" muted loop playsinline autoplay preload="metadata"></video></span><span><video src="a/story-cheap.mp4" poster="a/story-cheap.jpg" muted loop playsinline autoplay preload="metadata"></video></span></div><div class="txt"><h2>Storybook</h2><p>A hand-painted story with a narrator, made at four prices.</p></div></a>
 </nav>
 </main>
 <script>
