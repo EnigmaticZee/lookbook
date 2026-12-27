@@ -7,6 +7,7 @@ V4, FX = 'elevenlabs/tts/eleven-v4', 'fal-ai/elevenlabs/sound-effects/v2'
 USD = {NB: (.15, 'picture'), N2: (.065, 'picture'), SDR: (.04, 'picture'), S15 + ' 480p': (.01153, 'second'), S15 + ' 720p': (.0259, 'second'), S1F + ' 480p': (.0096, 'second'), V4: (.08, '1,000 letters'), FX: (.002, 'second of sound')}
 SCENES = {'walk': 'The mountain walk', 'crowd': 'Faces by the fire', 'desert': 'The desert light', 'camp': 'Under the stars'}
 PICK = 'C'
+LABEL = {'C': 'Recommended', 'D': 'Alternative', 'A': 'Second choice'}  # creator, 26 Dec 2026
 # price: a new 5 to 6 minute film with normal redos, in Canadian dollars: pictures, motion, voice and sound
 OPT = {
  'A': {'title': 'Richest', 'price': 12.50, 'parts': (7.45, 4.05, 1.00), 'painter': 'Nano Banana Pro', 'mover': 'Seedance 1.5 Pro', 'pic': NB, 'mot': S15, 'reqs': 'A', 'what': 'The deepest places and light.', 'saw': 'Followed the scene best: a real mountain path, a deep canyon, a full night sky.'},
@@ -29,7 +30,7 @@ def guide(o):
 
 A hand-painted storybook look: gouache landscapes, soft light and gentle 1970s animation, with a narrator and no talking on screen. {p["what"]}
 
-**This download is one of four price options.** The others are on https://enigmaticzee.github.io/lookbook/storybook/
+**This download is one of four price options{", and our label for it is " + LABEL[o] if o in LABEL else ""}.** The others are on https://enigmaticzee.github.io/lookbook/storybook/
 
 **Price:** {s["price"]}. Prices were checked in December 2026, so look again before a big job.
 

@@ -4,6 +4,7 @@ Newest first. Add, never rewrite: if something changes, add a new line that says
 
 | Date | Decision | Why, and what was turned down |
 | --- | --- | --- |
+| 26 Dec 2026 | **Storybook: C recommended, D alternative, A second choice** | His words: "C recommended, D alternative and A second choice". B has no label |
 | 26 Dec 2026 | **The storytelling test goes on the website and the homepage,** as Storybook, with its own page and four downloads | He asked. The name is ours: the show it was inspired by is a real brand, so the site only says "in the spirit of 1970s television animation" |
 | 26 Dec 2026 | **Night city uses 720p,** and every quality level has its own Copy prompt and Download | He uses 720p now, and wanted the levels accessible separately. Before, one download held all four, and the page didn't say so |
 | 26 Dec 2026 | **Ask him before removing anything, and tell him** | A line was taken out of a report without asking |

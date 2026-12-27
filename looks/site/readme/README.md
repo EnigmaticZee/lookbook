@@ -39,7 +39,7 @@ All three cost the same: about **C$7.50 a minute** at 720p, up to **C$15** with 
 
 A hand-painted story in the spirit of 1970s television animation, with a narrator. The same four scenes, made at four prices. **[See and hear them →](https://enigmaticzee.github.io/lookbook/storybook/)**
 
-| A. Richest | C. Cheaper motion too (our pick) | D. Cheapest |
+| A. Richest (second choice) | C. Cheaper motion too (recommended) | D. Cheapest (alternative) |
 |:---:|:---:|:---:|
 | <img src="looks/site/a/story-rich.jpg" alt="A father and daughter walk a mountain path, richest option"> | <img src="looks/site/a/story-pick.jpg" alt="The same walk with the cheaper painter and motion"> | <img src="looks/site/a/story-cheap.jpg" alt="The same walk with the cheapest tools"> |
 | **C$12.50** | **C$7.60** | **C$6.40** |

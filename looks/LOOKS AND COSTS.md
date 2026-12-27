@@ -77,10 +77,10 @@ Made in the storytelling chat, 25 December 2026. Hand-painted, a narrator, nobod
 
 | Option | Pictures | Motion, 480p | A film |
 | --- | --- | --- | --- |
-| A. Richest | Nano Banana Pro | Seedance 1.5 Pro | C$12.50 |
+| A. Richest: second choice | Nano Banana Pro | Seedance 1.5 Pro | C$12.50 |
 | B. Cheaper painter | Nano Banana 2.1 | Seedance 1.5 Pro | C$8.30 |
-| **C. Cheaper motion too: our pick** | Nano Banana 2.1 | Seedance 1 Pro Fast | C$7.60 |
-| D. Cheapest | Seedream 4.5 | Seedance 1 Pro Fast | C$6.40 |
+| **C. Cheaper motion too: recommended** | Nano Banana 2.1 | Seedance 1 Pro Fast | C$7.60 |
+| D. Cheapest: alternative | Seedream 4.5 | Seedance 1 Pro Fast | C$6.40 |
 
 Finished films exist for A (5:23) and C (5:59) only. C's film cost C$7.43 with its narration mostly reused; from scratch, that length is about C$8.40. That chat called all four 480p, but two of A's sample clips, the walk and the desert, were made at 720p. Sharper motion (720p, 1080p) was priced there, never tested. Words and requests: `storybook/`.
 

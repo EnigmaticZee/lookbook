@@ -11,7 +11,7 @@ Last updated: 2026-12-26
 Nothing is waiting to be built. When he asks "what is better out there now?", follow `looks/RUN THE BENCHMARK AGAIN.md`.
 
 ## Waiting on him
-- Whether "Storybook" is the right name, and whether C is his pick. It is marked that way because he chose C for the full film.
+- Whether "Storybook" is the right name.
 - Whether the character reference pictures stay in the public downloads. They are there now.
 
 ## Checked
