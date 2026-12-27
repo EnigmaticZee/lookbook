@@ -1,0 +1,9 @@
+{
+ "model": "elevenlabs/tts/eleven-v4",
+ "request": {
+  "text": "[deep, warm, calm] And الله took إبراهيم as an intimate friend. خليل الله. A love that fills the heart, until nothing is left to rival Him.",
+  "voice": "Brian",
+  "stability": 0.5
+ },
+ "made_on": "2026-12-25"
+}

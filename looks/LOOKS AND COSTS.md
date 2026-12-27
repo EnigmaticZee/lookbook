@@ -71,9 +71,22 @@ Made in the chat about the Lens theme music, 25 and 26 December 2026. **The crea
 
 Kling showed his mouth and beard for the whole walk. Also tried as one still each: Dark Neon Ink, Oil Noir, Cut Paper. Serious anime, soft painted and painted 3D came out almost the same as Painted Animation. Talking and voices were not tested in any of them.
 
+## Storybook (narrated stories, not The Lens)
+
+Made in the storytelling chat, 25 December 2026. Hand-painted, a narrator, nobody talks on screen. Estimates for a new 5 to 6 minute film, normal redos included:
+
+| Option | Pictures | Motion, 480p | A film |
+| --- | --- | --- | --- |
+| A. Richest | Nano Banana Pro | Seedance 1.5 Pro | C$12.50 |
+| B. Cheaper painter | Nano Banana 2.1 | Seedance 1.5 Pro | C$8.30 |
+| **C. Cheaper motion too: our pick** | Nano Banana 2.1 | Seedance 1 Pro Fast | C$7.60 |
+| D. Cheapest | Seedream 4.5 | Seedance 1 Pro Fast | C$6.40 |
+
+Finished films exist for A (5:23) and C (5:59) only. C's film cost C$7.43 with its narration mostly reused; from scratch, that length is about C$8.40. That chat called all four 480p, but two of A's sample clips, the walk and the desert, were made at 720p. Sharper motion (720p, 1080p) was priced there, never tested. Words and requests: `storybook/`.
+
 ## Downloads
 
-Every look has one zip in `packs/`, also on the website. Each night city quality level also has its own (`STYLE-720p`, `-mix`, `-1080p`, `-annex`). They are for visitors and their agents. Details: `README.md`.
+Every look has one zip in `packs/`, also on the website. Each night city quality level also has its own (`STYLE-720p`, `-mix`, `-1080p`, `-annex`), and so does each Storybook option (`storybook-a` to `-d`). They are for visitors and their agents. Details: `README.md`.
 
 ## Where the proof is
 

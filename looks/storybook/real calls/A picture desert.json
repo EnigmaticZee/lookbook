@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Use the FIRST attached picture (the man by the window) as the exact art standard: the same painted gouache rendering, the same way the person sits inside the scene's light and color, soft shading on skin and cloth, thin colored outlines that melt into the shading, contact shadows, muted color. Copy its art and blending only, not its man, room or night. Gentle classic 1970s Japanese television anime feeling. The figures share the light, haze, texture and color of the place and never look like cut-outs on top. Vertical 9:16 upright, full-bleed, no text, no border.\n\nThe bare valley floor running from close to us toward a far gap between two dark rock hills, one line of footprints in dry gravel and dust leading away. It is dry ground, not a road and not a river. Merciless Arabian desert: absolutely no tree, bush, grass, plant or dead wood anywhere; cracked pale earth, gravel, sharp broken stones, scorched dark rock hills with hard edges, bleached white-hot sky, heat haze, thin dust. No people, no figures, no animals, no glowing shapes, no sun disc, no buildings.",
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png",
+  "image_urls": [
+   "inputs/style frame.jpg"
+  ]
+ },
+ "made_on": "2026-12-25"
+}

@@ -1,0 +1,9 @@
+{
+ "model": "elevenlabs/tts/eleven-v4",
+ "request": {
+  "text": "[deep, warm old grandfather telling a story, unhurried, warm, gentle storyteller, unhurried] The stories in the قرآن are so full of light, that we have to walk through them slowly. Step by step.",
+  "voice": "Brian",
+  "stability": 0.5
+ },
+ "made_on": "2026-12-25"
+}

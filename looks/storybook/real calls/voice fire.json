@@ -1,0 +1,9 @@
+{
+ "model": "elevenlabs/tts/eleven-v4",
+ "request": {
+  "text": "[deep, warm, calm] His people built a great fire, and threw him in. And he said, الله is sufficient for us, and He is the best Disposer of affairs.",
+  "voice": "Brian",
+  "stability": 0.5
+ },
+ "made_on": "2026-12-25"
+}

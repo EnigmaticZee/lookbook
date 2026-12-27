@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/nano-banana-pro/edit",
+ "request": {
+  "prompt": "Use the FIRST attached picture (the man by the window) as the exact art standard: the same painted gouache rendering, the same way the person sits inside the scene's light and color, soft shading on skin and cloth, thin colored outlines that melt into the shading, contact shadows, muted color. Copy its art and blending only, not its man, room or night. Gentle classic 1970s Japanese television anime feeling. The figures share the light, haze, texture and color of the place and never look like cut-outs on top. Vertical 9:16 upright, full-bleed, no text, no border.\n\nNight: a crowd of ancient townspeople in simple robes, clear faces lit orange from the front by a huge fire that is out of the picture, some hard and angry, some afraid, one boy among them wide-eyed. Mud-brick walls behind. No glowing shapes, no sun disc, no text.",
+  "num_images": 1,
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png",
+  "image_urls": [
+   "inputs/style frame.jpg"
+  ]
+ },
+ "made_on": "2026-12-25"
+}

@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Gentle hand-painted 1970s television anime motion. The painted art, light and colors stay exactly the same. The camera is completely still. No new people, animals or objects appear. Only air moves: very thin, nearly transparent dust drifts low and slowly over the ground, faint heat haze trembles far away. No thick clouds of dust, no puffs, no smoke. Rocks and ground stay perfectly still.",
+  "image_url": "inputs/start desert BC.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "480p",
+  "duration": "4",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 313847005,
+ "made_on": "2026-12-25"
+}

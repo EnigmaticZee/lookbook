@@ -1,0 +1,13 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+ "request": {
+  "prompt": "Gentle hand-painted 1970s television anime motion. The painted art, light and colors stay exactly the same. The camera is completely still. No new people, animals or objects appear. Firelight flickers strongly over the crowd's faces. The people breathe, blink and shift; the woman presses her hands together, the boy's eyes widen. Mouths closed.",
+  "image_url": "inputs/start crowd D.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "480p",
+  "duration": "4",
+  "camera_fixed": true
+ },
+ "seed_that_came_back": 39274947,
+ "made_on": "2026-12-25"
+}

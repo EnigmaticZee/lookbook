@@ -1,0 +1,9 @@
+{
+ "model": "fal-ai/elevenlabs/sound-effects/v2",
+ "request": {
+  "text": "Large bonfire crackling and roaring softly, steady, no music, no voices",
+  "duration_seconds": 14,
+  "prompt_influence": 0.5
+ },
+ "made_on": "2026-12-25"
+}

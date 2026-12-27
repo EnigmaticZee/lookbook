@@ -1,0 +1,14 @@
+{
+ "model": "fal-ai/bytedance/seedance/v1.5/pro/image-to-video",
+ "request": {
+  "prompt": "Gentle hand-painted 1970s television anime motion. The painted art, light and colors stay exactly the same. The camera is completely still. No new people, animals or objects appear. The girl and her father walk slowly toward us hand in hand with real small steps, robes swaying. She looks up at him, blinks and smiles; he looks down at her and smiles softly with his mouth closed. Grass and flowers sway in a light wind.",
+  "image_url": "inputs/start walk BC.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "480p",
+  "duration": "4",
+  "camera_fixed": true,
+  "generate_audio": false
+ },
+ "seed_that_came_back": 1815648213,
+ "made_on": "2026-12-25"
+}

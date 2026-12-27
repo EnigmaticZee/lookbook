@@ -1,0 +1,9 @@
+{
+ "model": "fal-ai/elevenlabs/sound-effects/v2",
+ "request": {
+  "text": "Soft low desert wind over open sand, steady, very gentle, distant, no music",
+  "duration_seconds": 20,
+  "prompt_influence": 0.5
+ },
+ "made_on": "2026-12-25"
+}

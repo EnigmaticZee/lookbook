@@ -1,0 +1,9 @@
+{
+ "model": "elevenlabs/tts/eleven-v4",
+ "request": {
+  "text": "[deep, warm old grandfather telling a story, unhurried, soft, slow] He brought هاجر and the baby to an empty valley. No people. No water. He settled them under a tree, with some dates, and a little water. Then he turned, and walked away.",
+  "voice": "Brian",
+  "stability": 0.5
+ },
+ "made_on": "2026-12-25"
+}

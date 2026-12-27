@@ -6,7 +6,7 @@ One painted noir world, made four ways. Every look gets the same shots, so you c
 
 ### [Open the Lookbook →](https://enigmaticzee.github.io/lookbook/)
 
-[Compare the looks](https://enigmaticzee.github.io/lookbook/looks.html) · [Night city](https://enigmaticzee.github.io/lookbook/night-city/) · [See the benchmark](https://enigmaticzee.github.io/lookbook/benchmark.html)
+[Compare the looks](https://enigmaticzee.github.io/lookbook/looks.html) · [Night city](https://enigmaticzee.github.io/lookbook/night-city/) · [Storybook](https://enigmaticzee.github.io/lookbook/storybook/) · [See the benchmark](https://enigmaticzee.github.io/lookbook/benchmark.html)
 
 ## The four looks
 
@@ -35,6 +35,18 @@ A second world: a lone hacker in red and blue neon. The same three shots in thre
 
 All three cost the same: about **C$7.50 a minute** at 720p, up to **C$15** with the top motion tool. Three more styles were tried as still pictures: [Dark Neon Ink](https://enigmaticzee.github.io/lookbook/packs/dark-neon-ink.zip), [Oil Noir](https://enigmaticzee.github.io/lookbook/packs/oil-noir.zip) and [Cut Paper](https://enigmaticzee.github.io/lookbook/packs/cut-paper.zip).
 
+## Storybook
+
+A hand-painted story in the spirit of 1970s television animation, with a narrator. The same four scenes, made at four prices. **[See and hear them →](https://enigmaticzee.github.io/lookbook/storybook/)**
+
+| A. Richest | C. Cheaper motion too (our pick) | D. Cheapest |
+|:---:|:---:|:---:|
+| <img src="looks/site/a/story-rich.jpg" alt="A father and daughter walk a mountain path, richest option"> | <img src="looks/site/a/story-pick.jpg" alt="The same walk with the cheaper painter and motion"> | <img src="looks/site/a/story-cheap.jpg" alt="The same walk with the cheapest tools"> |
+| **C$12.50** | **C$7.60** | **C$6.40** |
+| [Download](https://enigmaticzee.github.io/lookbook/packs/storybook-a.zip) | [Download](https://enigmaticzee.github.io/lookbook/packs/storybook-c.zip) | [Download](https://enigmaticzee.github.io/lookbook/packs/storybook-d.zip) |
+
+Prices are estimates for a 5 to 6 minute film. [B](https://enigmaticzee.github.io/lookbook/packs/storybook-b.zip) has C's pictures with A's motion tool, at **C$8.30**.
+
 ## What the tests showed
 
 | Job | Chosen | Why |
@@ -54,6 +66,7 @@ All three cost the same: about **C$7.50 a minute** at 720p, up to **C$15** with 
 | [`looks/`](looks/) | Recipes, samples and the exact requests behind each look |
 | [`looks/packs/`](looks/packs/) | What's inside each download, open to browse |
 | [`looks/night-city/`](looks/night-city/) | The night city comparison and its exact words |
+| [`looks/storybook/`](looks/storybook/) | The Storybook comparison, its exact words and requests |
 | [The Annex plan](looks/annex/FUTURE%20PLAN.md) | What makes the top tier so rich, and how to get there |
 | [Benchmark report](experiments/model-benchmark/REPORT.md) | How the test was done, and what is still uncertain |
 | [`experiments/model-benchmark/`](experiments/model-benchmark/) | Every test, failures included |

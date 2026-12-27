@@ -28,7 +28,7 @@ Run these from this folder. All of it is free. It needs `ffmpeg` and the Python 
 
 1. Make the change in the right place (table below).
 2. `python3 looks/build_json.py`, then `python3 looks/look.py check`. For any look whose words, settings or price changed: `python3 looks/build_packs.py NAME`.
-3. `python3 looks/night-city/page.py`, then `python3 looks/make_pages.py looks benchmark`.
+3. `python3 looks/night-city/page.py`, `python3 looks/storybook/build.py`, then `python3 looks/make_pages.py looks benchmark`.
 4. In a separate temporary folder: `git clone --single-branch -b gh-pages https://github.com/EnigmaticZee/lookbook.git site-copy`. Then, from here: `python3 looks/site/build.py PATH-TO/site-copy`.
 5. Go through the checklist, commit in `site-copy`, and push it to `gh-pages`. GitHub takes a minute or two to show it.
 6. Copy `looks/site/readme/README.md` over `README.md` if it changed. Then run `python3 check.py`, commit and push `main`.
@@ -39,6 +39,7 @@ Run these from this folder. All of it is free. It needs `ffmpeg` and the Python 
 | --- | --- |
 | An episode in each look | The rates in `looks/make_pages.py` (the page adds them up), `cost_cad` in `looks/build_json.py`, and by hand in `looks/site/index.html` |
 | A minute of night city | `looks/night-city/page.py`, `looks/build_packs.py`, `looks/site/index.html` |
+| A Storybook film | `looks/storybook/words.py`; by hand in `looks/site/readme/README.md` and `looks/LOOKS AND COSTS.md` |
 | A tool's own price | `PRICES` in `looks/build_packs.py`, and the rates in `looks/make_pages.py` |
 | The written notes | `looks/LOOKS AND COSTS.md`, `looks/README.md`, the look's recipe, `looks/site/readme/README.md`, `STATUS.md`, and a new row in `looks/HISTORY.md` |
 

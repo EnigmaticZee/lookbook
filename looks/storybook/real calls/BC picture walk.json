@@ -1,0 +1,14 @@
+{
+ "model": "google/nano-banana-2.1/edit",
+ "request": {
+  "prompt": "Use the FIRST attached picture (the man by the window) as the exact art standard: the same painted gouache rendering, the same way the person sits inside the scene's light and color, soft shading on skin and cloth, thin colored outlines that melt into the shading, contact shadows, muted color. Copy its art and blending only, not its man, room or night. Gentle classic 1970s Japanese television anime feeling. The figures share the light, haze, texture and color of the place and never look like cut-outs on top. Vertical 9:16 upright, full-bleed, no text, no border.\n\nEarly morning on a green mountain path. a small girl of about seven with warm brown skin, rosy cheeks, a loose cream headscarf, a long mustard-yellow dress with long sleeves and simple brown sandals walks hand in hand with her father, a man of about 33 with warm brown skin, a smooth young face without wrinkles, short dark brown beard, dark hair under a plain white knitted cap, strong shoulders, a long pale blue robe. Seen from the front, mid-step, she looks up at him, he looks down at her smiling softly. Grass overlaps their feet.",
+  "num_images": 1,
+  "image_urls": [
+   "inputs/style frame.jpg"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "made_on": "2026-12-25"
+}
