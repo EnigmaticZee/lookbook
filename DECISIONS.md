@@ -4,6 +4,7 @@ Newest first. Add, never rewrite: if something changes, add a new line that says
 
 | Date | Decision | Why, and what was turned down |
 | --- | --- | --- |
+| 26 Dec 2026 | **Night city uses 720p,** and every quality level has its own Copy prompt and Download | He uses 720p now, and wanted the levels accessible separately. Before, one download held all four, and the page didn't say so |
 | 26 Dec 2026 | **Ask him before removing anything, and tell him** | A line was taken out of a report without asking |
 | 26 Dec 2026 | **The monthly fal.ai limit (US$250) stays in the public report** | He was asked and wants it shown |
 | 26 Dec 2026 | **One public repository, notes included** | He doesn't want two. Turned down: a private repository for the notes. Condition: nothing secret, private or personal in it |

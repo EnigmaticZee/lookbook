@@ -34,7 +34,7 @@ Open `LOOKS.html` (the four looks side by side, with sound and costs) and `../ex
 ## The night city styles and the downloads
 
 - **`night-city/`**: Painted Animation (the creator's pick for that story), Dark Deco and Rotoscope, each at four quality levels. They are for that story only; The Lens stays on the looks above. Exact words: `night-city/words.py`. Page: `night-city/index.html`, built by `night-city/page.py`.
-- **`packs/`**: one download per look, for anyone. Each has `START HERE.md`, `settings.json`, the real requests, inputs, samples, `make.py` and `finish.py`. Rebuild with `python3 looks/build_packs.py [NAME]` after any change to a look; never edit a pack by hand.
+- **`packs/`**: one download per look, for anyone, and one zip for each quality level of the three night city styles. Each has `START HERE.md`, `settings.json`, the real requests, inputs, samples, `make.py` and `finish.py`. Rebuild with `python3 looks/build_packs.py [NAME]` after any change to a look; never edit a pack by hand.
 - **To add a new look to the website:** add it to `build_packs.py` (and `night-city/words.py` if it belongs there), build the pack, then the pages, then `site/build.py`. Steps to publish: `../HOW WE WORK.md`.
 
 ## When better or cheaper models come out

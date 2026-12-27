@@ -2,7 +2,7 @@
 """Builds one download per look: looks/packs/NAME/ and looks/packs/NAME.zip. Free. Run from anywhere: python3 looks/build_packs.py [NAME ...]
 A pack holds the exact requests, their input pictures, samples, settings.json, START HERE.md, and the two tools in pack-tools/.
 The Lens looks come from looks.json; the night city looks keep the requests, inputs and samples already in packs/, and get fresh settings, guide, tools and zip."""
-import json, re, shutil, subprocess, sys, zipfile
+import json, re, shutil, subprocess, sys, tempfile, zipfile
 from pathlib import Path
 from PIL import Image
 HERE = Path(__file__).resolve().parent; R = HERE.parent; B = R / 'experiments/model-benchmark'; T3 = B / 'three'; OUT = HERE / 'packs'; CLIPS = HERE / 'night-city/clips'
@@ -96,5 +96,33 @@ for key, k, dk, title in (('ink', 'ink', 0, 'Ink'), ('upgraded', 'rich-ink', 0, 
     PACKS[key] = {'title': title, 'price': ep(D[k]['cost_cad']), 'settings': lens(k, dk), 'requests': lens_requests(k, dk), 'samples': lens_pics(k, dk) | lens_clips(k, dk), 'kind': 'lens'}
 for k, w in N.STYLES.items(): PACKS[k] = {'title': w['title'], 'price': mi, 'settings': city(k), 'requests': {}, 'samples': {}, 'kind': 'city', 'words': w}
 for k, w in N.STILLS.items(): PACKS[k] = {'title': w['title'], 'price': 'about C$0.21 a picture. Only still pictures were tested', 'settings': still(k), 'requests': {}, 'samples': {}, 'kind': 'still', 'words': w}
+def levels(style):
+    """One zip for each quality level of a night city style, cut from the finished pack in packs/STYLE. Free."""
+    src, p = OUT / style, PACKS[style]; full = json.loads((src / 'settings.json').read_text())
+    for key, L in N.LEVELS.items():
+        with tempfile.TemporaryDirectory() as tmp:
+            w = Path(tmp) / f'{style}-{key}'; (w / 'requests').mkdir(parents=True); (w / 'samples').mkdir(); (w / 'inputs').mkdir(); s = json.loads(json.dumps(full))
+            q = {k: s['motion']['quality'][k] for k in L['quality']}; s['motion'] |= {'quality': q, 'default': L['quality'][0]}; s['look'] = f"{p['title']}, {L['title']}"; s['price'] = f"about {L['price']} a minute, normal redos included"
+            if key == '720p': s['finish'] = {'plain': s['finish']['plain']}
+            keep = [src / 'requests' / f'motion {a} {b}.json' for a, b in zip(N.SHOTS, L['motion'])] + sorted((src / 'requests').glob('picture *.json')); used = {NB, NB + '/edit'}
+            for f in keep:
+                r = json.loads(f.read_text()); shutil.copy(f, w / 'requests'); used.add(r['model'] + (' ' + r['request']['resolution'] if r['model'] == SD else ''))
+                for v in r['request'].values():
+                    for x in v if isinstance(v, list) else [v]:
+                        if isinstance(x, str) and x.startswith('inputs/'): shutil.copy(src / x, w / 'inputs')
+            shutil.copy(src / 'inputs/style frame.jpg', w / 'inputs'); s['prices_usd'] = {k: v for k, v in full['prices_usd'].items() if k in used}; assert len(s['prices_usd']) == 2 + len(q), (key, list(s['prices_usd']))
+            for a, c in zip(N.SHOTS, L['clips']): shutil.copy(src / 'samples' / f'{a}.jpg', w / 'samples'); shutil.copy(CLIPS / f'{style}_{a}_{c}.mp4', w / 'samples' / f'{a}.mp4')
+            if 'cube' in json.dumps(s['finish']): shutil.copy(HERE / 'night-city/red and blue.cube', w)
+            for t in ('make.py', 'finish.py'): shutil.copy(HERE / 'pack-tools' / t, w)
+            (w / 'settings.json').write_text(json.dumps(s, indent=1, ensure_ascii=False)); (w / 'START HERE.md').write_text(N.guide(p | {'title': s['look'], 'price': s['price'], 'level': L}, s, w))
+            bad = [f for f in w.rglob('*') if f.suffix in ('.json', '.md', '.py') and re.search(r'/Users/|fal\.media|FAL_KEY=|@gmail', f.read_text())]
+            if bad: raise SystemExit(f'private text in {bad}')
+            z = OUT / f'{w.name}.zip'; z.unlink(missing_ok=True)
+            with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
+                for x in sorted(w.rglob('*')):
+                    if x.is_file(): f.write(x, f'{w.name}/{x.relative_to(w)}')
+            print(f'{w.name:26s} {len(keep):2d} requests  {z.stat().st_size / 1e6:5.1f} MB')
 if __name__ == '__main__':
-    for k in sys.argv[1:] or PACKS: pack(k)
+    for k in sys.argv[1:] or PACKS:
+        pack(k)
+        if PACKS[k]['kind'] == 'city': levels(k)

@@ -64,7 +64,7 @@ Made in the chat about the Lens theme music, 25 and 26 December 2026. **The crea
 
 | Level | Motion | A minute |
 | --- | --- | --- |
-| 720p | Seedance 1.5 Pro 720p, no finish | C$7.50 |
+| **720p: in use now** (creator, 26 Dec 2026) | Seedance 1.5 Pro 720p, no finish | C$7.50 |
 | Mix | 1080p on key shots, with finish | C$8.50 |
 | All 1080p | Seedance 1.5 Pro 1080p, with finish | C$11 |
 | Annex tool | Kling v3 Standard, with finish | C$15 |
@@ -73,7 +73,7 @@ Kling showed his mouth and beard for the whole walk. Also tried as one still eac
 
 ## Downloads
 
-Every look has one zip in `packs/`, also on the website. They are for visitors and their agents. Details: `README.md`.
+Every look has one zip in `packs/`, also on the website. Each night city quality level also has its own (`STYLE-720p`, `-mix`, `-1080p`, `-annex`). They are for visitors and their agents. Details: `README.md`.
 
 ## Where the proof is
 
