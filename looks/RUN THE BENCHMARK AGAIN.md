@@ -3,7 +3,7 @@
 For when the creator asks "what is better out there now?" Round 1 (25 Dec 2026, `experiments/model-benchmark/`) is the baseline. Never overwrite it: make `experiments/model-benchmark-<date>/`.
 
 1. **Research, free.** Look at fal.ai's current pictures, video, talking and voice models. Read each price from its own fal.ai page that day; old prices are in round 1's `bench.py`. List only models that could beat today's on quality or cost.
-2. **Price it** and get the creator's approval before any paid call (rule 11). Round 1's "no cap" was for round 1 only.
+2. **Price it** and get the creator's approval before any paid call. Round 1's "no cap" was for round 1 only.
 3. **Use the same test shots** so results compare: `setA/` in round 1 holds the pictures, motion, talking and voice tests, each with the exact request beside it. Also remake the three moments in `looks/<look>/samples/` (walking, kitchen, speaking).
 4. **Test fairly.** Same wording and references for every model. Always run the model in use today again beside the new ones. At least 3 tries for any model that might win; round 1 had too few for some.
 5. **Judge blind.** Shuffle and hide the names. Look at many frames of each clip, zoomed in on faces, hands and lettering. Ask the creator to judge flicker, lip match and sound.

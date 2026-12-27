@@ -1,6 +1,6 @@
 # Model benchmark: how low can an episode of The Lens cost?
 
-25 December 2026. Prices in Canadian dollars at 1.42 (fal.ai bills in US dollars). **Decided after this study (creator, 25 Dec 2026):** the Upgraded look, HeyGen for talking shots with Kling Avatar as the backup, ElevenLabs V4 for everyone except Fox, who stays on V3. Nano Banana Pro and Seedance 1.5 Pro 720p stay. Short version: `../../looks/LOOKS AND COSTS.md`. Where the text below says "today" or "current look", it means the Ink look.
+25 December 2026. Prices in Canadian dollars at 1.42 (fal.ai bills in US dollars). **Decided after this study (creator, 25 Dec 2026):** the Upgraded look, HeyGen for talking shots with Kling Avatar as the backup, ElevenLabs V4 for everyone except Fox, who stays on V3. Nano Banana Pro and Seedance 1.5 Pro 720p stay. Short version: `../../looks/LOOKS AND COSTS.md`. **Its prices are the final ones; the ones below are from during the study and differ slightly.** Total spent, follow-ups included: US$40.03. Where the text below says "today" or "current look", it means the Ink look.
 
 ## Latest: the creator's decision and the three-way test (25 Dec 2026, evening)
 

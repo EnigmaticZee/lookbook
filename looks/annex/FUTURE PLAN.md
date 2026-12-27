@@ -52,6 +52,6 @@ Bring it up when **he** says money is no longer tight, or asks for the Annex loo
 3. Remake the three sample moments (walking, kitchen, speaking), plus **Fox speaking and Fox's inner voice.** Top tier beside Cheaper Annex and the look in use.
 4. Make the lighter `night` grade and check everything at phone size.
 5. He chooses by watching. Then make one full episode before switching for good.
-6. If he switches: `python3 looks/look.py switch annex`, then update `HISTORY.md`, `LOOKS AND COSTS.md`, `CLAUDE.md` and `CONTEXT.md`.
+6. If he switches: `python3 looks/look.py switch annex`, then update `HISTORY.md`, `LOOKS AND COSTS.md`, and the notes of the project that uses it.
 
 **The Lens's rules still win:** no visible faces, no music, present day, Fox's design and inner-voice look unchanged, and nothing from The Annex's story, characters or places. Never The Annex's night vignette, because the vignette belongs to Fox's thoughts.

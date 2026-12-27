@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Builds one download per look: looks/packs/NAME/ and looks/packs/NAME.zip. Free. Run from anywhere: python3 looks/build_packs.py [NAME ...]
 A pack holds the exact requests, their input pictures, samples, settings.json, START HERE.md, and the two tools in pack-tools/.
-The Lens looks come from looks.json; the night city looks from episodes/the-feed (words copied from shots.py, deco.py, roto.py, styles.py)."""
+The Lens looks come from looks.json; the night city looks keep the requests, inputs and samples already in packs/, and get fresh settings, guide, tools and zip."""
 import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 from PIL import Image
-HERE = Path(__file__).resolve().parent; R = HERE.parent; B = R / 'experiments/model-benchmark'; T3 = B / 'three'; FEED = R / 'episodes/the-feed'; OUT = HERE / 'packs'; CLIPS = HERE / 'night-city/clips'
+HERE = Path(__file__).resolve().parent; R = HERE.parent; B = R / 'experiments/model-benchmark'; T3 = B / 'three'; OUT = HERE / 'packs'; CLIPS = HERE / 'night-city/clips'
 D = json.loads((HERE / 'looks.json').read_text()); NB = 'fal-ai/nano-banana-pro'; SD = 'fal-ai/bytedance/seedance/v1.5/pro/image-to-video'; KL = 'fal-ai/kling-video/v3/standard/image-to-video'
 PRICES = {NB: {'usd': .15, 'per': 'picture'}, NB + '/edit': {'usd': .15, 'per': 'picture'}, SD + ' 720p': {'usd': .0259, 'per': 'second'}, SD + ' 1080p': {'usd': .0583, 'per': 'second'}, KL: {'usd': .084, 'per': 'second'},
           'heygen/avatar-6/turbo/image-to-video': {'usd': .05, 'per': 'second'}, 'fal-ai/kling-video/ai-avatar/v2/standard': {'usd': .0562, 'per': 'second'}, 'fal-ai/elevenlabs/tts/eleven-v3': {'usd': .1, 'per': '1,000 letters'}, 'elevenlabs/tts/eleven-v4': {'usd': .1, 'per': '1,000 letters'}}
@@ -47,16 +47,10 @@ def city(style):
     return {'picture': {'model_with_refs': NB + '/edit', 'model_text_only': NB, 'template': w['template'], 'who': w['who'], 'layout': N.LAYOUT, 'things': ' Real worn things: {things}.', 'faces': w['faces'], 'indoor': w['indoor'], 'style_ref': 'inputs/style frame.jpg', 'settings': PSET},
             'motion': {'default': '720p', 'quality': {'720p': sd('720p'), '1080p': sd('1080p'), 'annex': q(KL, 'start_image_url', 3, {'generate_audio': False, 'cfg_scale': .5, 'negative_prompt': N.AVOID})}, 'locked': w['locked'] + '{action}', 'moving': w['moving'] + '{action}'},
             'finish': {'plain': {'fps': 24, 'push': [1, 1]} | cube, 'indoor': base | cube, 'outdoor': base | cube | {'weather': 'rain', 'weather_strength': w['rain']}}}
-def city_requests(style):
-    w = N.STYLES[style]; o = {k: FEED / v for k, v in w['requests'].items()}
-    for s, n in zip(('walk', 'hands', 'room'), w['shots']):
-        for q, x in (('720p', 's720'), ('1080p', 's1080'), ('annex tool', 'kling')):
-            o[f'motion {s} {q}'] = FEED / (f'clips/{n}.json' if style == 'painted-animation' and x == 's720' else f'{w["dir"]}/{n}__{x}.json')
-    return o
 def still(k): w = N.STILLS[k]; return {'picture': {'model_with_refs': NB + '/edit', 'model_text_only': NB, 'template': w['template'], 'who': w.get('who', ''), 'things': ' Real worn things: {things}.', 'faces': '', 'needs_ref': w.get('needs_ref', False), 'settings': PSET} | ({'style_ref': 'inputs/style frame.jpg'} if w.get('style') else {})}
 # ---------- writing a pack ----------
 def find(name):
-    for p in (B / 'refs' / name, T3 / 'pictures' / name, FEED / 'clips' / name, B / 'setA/voice' / name):
+    for p in (B / 'refs' / name, T3 / 'pictures' / name, B / 'setA/voice' / name):
         if p.is_file(): return p
     raise SystemExit(f'input not found: {name}')
 def put(src, dst):
@@ -67,19 +61,19 @@ def put(src, dst):
     else: shutil.copy(src, dst)
 def inputs(j, r, w):
     """the request with every web address swapped for a file in inputs/"""
-    q = dict(r['request']); refs = r['local_inputs'].get('refs') or []; made = {}
+    q = dict(r['request']); made = {}
     def one(u, i):
-        n = u.split('?')[0].rsplit('/', 1)[1][22:] if u.startswith('http') else ''; feed = FEED in j.parents
-        if feed and refs: s = Path(refs[i]); s = s if s.is_absolute() else (FEED / s).resolve()
-        else: s = find(n)
+        n = u.split('?')[0].rsplit('/', 1)[1][22:] if u.startswith('http') else ''; s = find(n)
         nm = N.INPUT_NAMES.get(s.name, s.stem.replace('_', ' ').strip()) + ('.jpg' if s.suffix == '.png' else s.suffix); put(s, w / 'inputs' / nm); made[nm] = str(s); return 'inputs/' + nm
     for k in list(q):
         if k == 'image_urls': q[k] = [one(u, i) for i, u in enumerate(q[k])]
         elif k.endswith('_url'): q[k] = one(q[k], 0)
     return q
 def pack(key):
-    p = PACKS[key]; w = OUT / key; shutil.rmtree(w, ignore_errors=True); (w / 'requests').mkdir(parents=True); used = []
-    if p.get('style_frame'): put(p['style_frame'], w / 'inputs/style frame.jpg')
+    p = PACKS[key]; w = OUT / key; used = []; keep = p['kind'] != 'lens'
+    if not keep: shutil.rmtree(w, ignore_errors=True); (w / 'requests').mkdir(parents=True)
+    if keep: used = [(j.stem, json.loads(j.read_text())['model']) for j in sorted((w / 'requests').glob('*.json'))]
+    if keep and not used: raise SystemExit(f'{key}: packs/{key}/requests is missing. Get it back from the public repository, looks/packs/{key}')
     for n, j in sorted(p['requests'].items()):
         r = json.loads(j.read_text()); q = inputs(j, r, w); used.append((n, r['model']))
         (w / 'requests' / f'{n}.json').write_text(json.dumps({'model': r['model'], 'request': q} | ({'seed_that_came_back': r['seed']} if r.get('seed') else {}) | {'made_on': r['date'][:10]}, indent=1, ensure_ascii=False))
@@ -95,14 +89,12 @@ def pack(key):
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
         for x in sorted(w.rglob('*')):
             if x.is_file(): f.write(x, f'{key}/{x.relative_to(w)}')
-    print(f'{key:20s} {len(p["requests"]):2d} requests  {z.stat().st_size / 1e6:5.1f} MB')
+    print(f'{key:20s} {len(used):2d} requests  {z.stat().st_size / 1e6:5.1f} MB')
 ep = lambda c: f'about C${c:.2f} for an 83-second episode of 17 shots, normal redos included'; mi = 'about C$7.50 a minute at 720p, C$8.50 with 1080p on key shots, C$11 all 1080p, C$15 with Kling, normal redos included'
 PACKS = {}
 for key, k, dk, title in (('ink', 'ink', 0, 'Ink'), ('upgraded', 'rich-ink', 0, 'Upgraded'), ('upgraded-dark', 'rich-ink', 1, 'Upgraded, dark version'), ('cheaper-annex', 'cheaper-annex', 0, 'Cheaper Annex'), ('annex', 'annex', 0, 'Annex')):
     PACKS[key] = {'title': title, 'price': ep(D[k]['cost_cad']), 'settings': lens(k, dk), 'requests': lens_requests(k, dk), 'samples': lens_pics(k, dk) | lens_clips(k, dk), 'kind': 'lens'}
-for k, w in N.STYLES.items():
-    PACKS[k] = {'title': w['title'], 'price': mi, 'settings': city(k), 'requests': city_requests(k), 'style_frame': FEED / w['frame'], 'kind': 'city', 'words': w,
-                'samples': {f'{s}.jpg': FEED / f for s, f in zip(('walk', 'hands', 'room'), w['pictures'])} | {f'{s} {q}.mp4': CLIPS / f'{k}_{s}_{x}.mp4' for s in ('walk', 'hands', 'room') for q, x in (('720p', '720p'), ('1080p with finish', '1080p'), ('annex tool with finish', 'annex'))}}
-for k, w in N.STILLS.items(): PACKS[k] = {'title': w['title'], 'price': 'about C$0.21 a picture. Only still pictures were tested', 'settings': still(k), 'requests': {n: FEED / f for n, f in w['requests'].items()}, 'samples': {'picture.jpg': FEED / w['picture']}, 'kind': 'still', 'words': w} | ({'style_frame': FEED / w['style']} if w.get('style') else {})
+for k, w in N.STYLES.items(): PACKS[k] = {'title': w['title'], 'price': mi, 'settings': city(k), 'requests': {}, 'samples': {}, 'kind': 'city', 'words': w}
+for k, w in N.STILLS.items(): PACKS[k] = {'title': w['title'], 'price': 'about C$0.21 a picture. Only still pictures were tested', 'settings': still(k), 'requests': {}, 'samples': {}, 'kind': 'still', 'words': w}
 if __name__ == '__main__':
     for k in sys.argv[1:] or PACKS: pack(k)

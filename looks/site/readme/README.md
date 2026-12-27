@@ -57,6 +57,7 @@ All three cost the same: about **C$7.50 a minute** at 720p, up to **C$15** with 
 | [The Annex plan](looks/annex/FUTURE%20PLAN.md) | What makes the top tier so rich, and how to get there |
 | [Benchmark report](experiments/model-benchmark/REPORT.md) | How the test was done, and what is still uncertain |
 | [`experiments/model-benchmark/`](experiments/model-benchmark/) | Every test, failures included |
+| [Status](STATUS.md), [decisions](DECISIONS.md), [how we work](HOW%20WE%20WORK.md) and [history](history/) | Where the project stands, what was chosen and why. Agents start at [AGENTS.md](AGENTS.md) |
 | [Run it again](looks/RUN%20THE%20BENCHMARK%20AGAIN.md) | Steps for the next round, when tools and prices have changed |
 
 Tested on 25 and 26 December 2026, in Canadian dollars. Everyone shown is fictional. The pictures, clips and voices were made with AI tools.

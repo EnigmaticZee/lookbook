@@ -1,6 +1,6 @@
 # The four looks
 
-**New here?** `LOOKS AND COSTS.md`: every look, price and test result. `HANDOVER.md`: what was decided and what is still open. `annex/FUTURE PLAN.md`: the parked goal.
+**New here?** `LOOKS AND COSTS.md`: every look, price and test result. `../DECISIONS.md` and `../STATUS.md`: what was decided and what is still open. `annex/FUTURE PLAN.md`: the parked goal.
 
 Saved 25 December 2026 so nothing is lost. The creator calls them by these names:
 
@@ -20,10 +20,10 @@ Saved 25 December 2026 so nothing is lost. The creator calls them by these names
 1. Run `python3 looks/look.py switch "cheaper annex"` (or ink, "rich ink", annex).
 2. Read that look's `RECIPE.md` and look at its `samples/`.
 3. Build every request with `look.py` (see the top of the file). It fills in the models, settings and fixed words. You write only the scene, the things in the room and the action.
-4. Add a line to the decisions log in `CLAUDE.md`.
-5. Price the episode and get his approval before paying, as always (rule 11).
+4. Add a line to the decisions log of the project that uses the look, and to `../DECISIONS.md`.
+5. Price the episode and get his approval before paying, as always.
 
-A look never changes these: no visible faces (rule 13), Fox's design, his inner-voice look and sound (`bible/05-shot-rules.md`), no music, no kids or women's faces, and a Qur'an verse is never drawn by a model. **Never mix two looks inside one episode.**
+A look never changes these: no visible faces, Fox's design, his inner-voice look and sound (kept in The Lens's own project), no music, no kids or women's faces, and a Qur'an verse is never drawn by a model. **Never mix two looks inside one episode.**
 
 **Voices, in every look: Fox is ElevenLabs V3, everyone else is V4** (`voices/README.md`).
 
@@ -35,7 +35,7 @@ Open `LOOKS.html` (the four looks side by side, with sound and costs) and `../ex
 
 - **`night-city/`**: Painted Animation (the creator's pick for that story), Dark Deco and Rotoscope, each at four quality levels. They are for that story only; The Lens stays on the looks above. Exact words: `night-city/words.py`. Page: `night-city/index.html`, built by `night-city/page.py`.
 - **`packs/`**: one download per look, for anyone. Each has `START HERE.md`, `settings.json`, the real requests, inputs, samples, `make.py` and `finish.py`. Rebuild with `python3 looks/build_packs.py [NAME]` after any change to a look; never edit a pack by hand.
-- **To add a new look to the website:** add it to `build_packs.py` (and `night-city/words.py` if it belongs there), build the pack, then the pages, then `site/build.py`. Steps to publish: `HANDOVER.md`.
+- **To add a new look to the website:** add it to `build_packs.py` (and `night-city/words.py` if it belongs there), build the pack, then the pages, then `site/build.py`. Steps to publish: `../HOW WE WORK.md`.
 
 ## When better or cheaper models come out
 

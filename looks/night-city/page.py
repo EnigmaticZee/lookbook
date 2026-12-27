@@ -1,7 +1,7 @@
 """Builds looks/night-city/index.html, the night city comparison. Free. python3 looks/night-city/page.py"""
 import sys, subprocess; from pathlib import Path; from PIL import Image
 H = Path(__file__).resolve().parent; sys.path[:0] = [str(H), str(H.parent)]; import words as N, downloads as DL, make_pages as MP
-F = H.parents[1] / 'episodes/the-feed'; PIC = H / 'pictures'; PIC.mkdir(exist_ok=True); e = MP.e; ST = list(N.STYLES)
+PIC = H / 'pictures'; PIC.mkdir(exist_ok=True); e = MP.e; ST = list(N.STYLES)
 SH = {'walk': 'Walking in the street', 'hands': 'Hands at the keyboard', 'room': 'The room'}
 LV = [('720p', '720p', 'C$7.50', 'Seedance 1.5 Pro, 720p. No finish'), ('Mix', None, 'C$8.50', '1080p for the walk, 720p for the rest. With finish'), ('All 1080p', '1080p', 'C$11', 'Seedance 1.5 Pro, 1080p. With finish'), ('Annex tool', 'annex', 'C$15', 'Kling v3 Standard. With finish')]
 f = lambda st, s, l: f'{st}_{s}_{l or ("1080p" if s == "walk" else "720p-finish")}'
@@ -9,7 +9,7 @@ def poster(n):
     o = PIC / f'{n}.jpg'; c = H / 'clips' / f'{n}.mp4'
     if not o.exists() or o.stat().st_mtime < c.stat().st_mtime: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '1', '-i', str(c), '-frames:v', '1', '-vf', 'scale=540:-2', '-q:v', '4', str(o)], check=True)
 def vid(n, name): poster(n); return f'<video src="clips/{n}.mp4" poster="pictures/{n}.jpg" controls muted loop playsinline preload="none" aria-label="{e(name)}"></video>'
-def still(src, n): Image.open(src).convert('RGB').resize((900, 1613), Image.LANCZOS).save(PIC / f'{n}.jpg', quality=85); return f'<button class="shot" data-n="{e(n)}" aria-label="Enlarge {e(n)}"><img loading="lazy" src="pictures/{n}.jpg" alt="{e(n)}"></button>'
+def still(n): return f'<button class="shot" data-n="{e(n)}" aria-label="Enlarge {e(n)}"><img loading="lazy" src="pictures/{n}.jpg" alt="{e(n)}"></button>'
 row = lambda title, cells, cls, n: f'<section><h3>{title}</h3><button class="play">Play all {n} together</button><div class="g {cls}">{"".join(cells)}</div></section>'
 T = {k: N.STYLES[k]['title'] for k in ST}
 b = '<h1>Night city</h1><p class="lead">A different world: a lone hacker in a city of red and blue neon. The same three shots in three drawn styles, each at four quality levels.</p><br><div class="g g3">'
@@ -23,7 +23,7 @@ for k in ST:
     for s in SH: b += row(SH[s], [MP.fig(vid(f(k, s, l), f'{T[k]}, {n}'), n, f'{c} a minute' + MP.small(w)) for n, l, c, w in LV], 'g3 four scroll', 'four')
 b += '<h2 id="cost">What a minute costs</h2>' + MP.table(['Level', 'Motion', 'Price a minute'], [[n, w, c] for n, _, c, w in LV], (2,)) + '<p class="dim">Estimates for any of the three styles, normal redos included. Pictures are always Nano Banana Pro at 2K, C$0.21 each.</p>'
 b += '<h2 id="more">Also tried, as still pictures</h2><p class="dim">One picture each, never animated.</p><div class="g g3">'
-for k, w in N.STILLS.items(): b += f'<figure>{still(F / w["picture"], w["title"])}<figcaption><b>{w["title"]}</b><span>{w["what"]}</span>{DL.buttons(k, w["title"], "../")}</figcaption></figure>'
+for k, w in N.STILLS.items(): b += f'<figure>{still(w["title"])}<figcaption><b>{w["title"]}</b><span>{w["what"]}</span>{DL.buttons(k, w["title"], "../")}</figcaption></figure>'
 b += '</div><p class="dim" style="margin-top:14px">We also asked for serious anime, soft hand-painted and painted 3D. All three came out almost the same as Painted Animation, so they are left out.</p>'
 b += '<h2 id="made">How each one is made</h2>' + MP.table(['', *T.values()], [['Pictures', 'Nano Banana Pro, from a style frame and our character', 'Nano Banana Pro, from a long style description, then a finished frame', 'Nano Banana Pro, from a blurred layout and a long style description'], ['Motion', *['Seedance 1.5 Pro, or Kling v3 Standard at the top level'] * 3], ['Color', 'Changed to red and blue in the finish', 'As painted', 'As painted'], ['Screens', *['Painted blank. The live programs were added in the edit'] * 3], ['Not tested', *['Talking and voices'] * 3]])
 CSS = MP.CSS + DL.CSS + '.four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:820px){.g3.scroll>*{flex:0 0 62%}}'

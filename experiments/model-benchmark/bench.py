@@ -3,8 +3,9 @@ the extra models' prices, a lock so parallel calls cannot pass the cap together,
 import sys,os,json,threading,time,csv
 from pathlib import Path
 B=Path(__file__).resolve().parent; os.chdir(B); sys.dont_write_bytecode=True
-sys.path.insert(0,'../StudioKit/tools'); import studio
-os.environ['FAL_KEY']=studio.api_key(B.parents[1])          # from the project's own .env, never printed
+R=next((p for p in Path(__file__).resolve().parents if (p/'.env').exists()),None) or sys.exit('No .env with FAL_KEY in any folder above')
+sys.path.insert(0,str(R.parent/'StudioKit/tools')); import studio
+os.environ['FAL_KEY']=studio.api_key(R)          # from the project's own .env, never printed
 sec=lambda b,d=5: float(str(b.get('duration',d)).rstrip('s'))
 refs=lambda b: len(b.get('image_urls',[]))
 P=studio.PRICES

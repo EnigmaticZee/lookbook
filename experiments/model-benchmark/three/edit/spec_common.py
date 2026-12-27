@@ -1,6 +1,6 @@
 from pathlib import Path
-B=Path('experiments/model-benchmark/three'); ROOT=B
-FONTS=sorted(p.parent for p in Path('../TheAnnex').rglob('IBMPlexSans.woff2'))[0]
+B=Path(__file__).resolve().parents[1]; ROOT=B
+FONTS=next((f.parent for d in B.parents if (d/'TheAnnex').is_dir() for f in sorted((d/'TheAnnex').rglob('IBMPlexSans.woff2'))),None)
 def make(m,t):
     S=[dict(n='walk',kind='clip',src=B/f'motion/annex_walk__{m}__t1.mp4',d=5.0,speed=.8,grade='night',wx='drizzle',move=(1.0,1.03,0,0)),
        dict(n='mug',kind='clip',src=B/f'motion/annex_mug__{m}__t2.mp4',d=5.0,speed=.8,grade='day',move=(1.0,1.03,0,0)),

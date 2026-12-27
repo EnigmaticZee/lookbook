@@ -1,8 +1,9 @@
 """Free: read fal.ai's own model list and unit prices (nothing is generated). Key is read from .env, never printed."""
 import sys,json,urllib.request,urllib.parse
 from pathlib import Path
-sys.path.insert(0,'../StudioKit/tools'); import studio
-R=Path(__file__).resolve().parents[3]; K=studio.api_key(R)
+R=next((p for p in Path(__file__).resolve().parents if (p/'.env').exists()),None) or sys.exit('No .env with FAL_KEY in any folder above')
+sys.path.insert(0,str(R.parent/'StudioKit/tools')); import studio
+K=studio.api_key(R)
 def get(u):
     try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'Authorization':'Key '+K}),timeout=60))
     except urllib.error.HTTPError as e: return {'error':e.code,'body':e.read().decode()[:300]}

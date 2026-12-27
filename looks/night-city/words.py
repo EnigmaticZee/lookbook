@@ -1,4 +1,4 @@
-"""The night city looks: their exact words (from episodes/the-feed: shots.py, clips.py, deco.py, roto.py, styles.py) and the guide text for every pack."""
+"""The night city looks: their exact words (first written for another film: shots.py, clips.py, deco.py, roto.py, styles.py) and the guide text for every pack."""
 INPUT_NAMES = {'ref_v01.png': 'character front', 'ref_back_v01.png': 'character back', 'car_passenger_close_v01.png': 'character close', "Fox's world, red and blue.png": 'style frame',
                'fox.jpg': 'character front', 'foxback.jpg': 'character back', 'tariq.jpg': 'older man', 'street.jpg': 'street', 'kitchen.jpg': 'kitchen', 'D_dark_ink_room.png': 'style frame',
                'g_alley.png': 'layout street', 'g_hands.png': 'layout hands', 'g_room.png': 'layout room', 'p18_shoulder_v2.png': 'picture to redraw', 'C_painted_world.png': 'first street, before the colors were changed'}

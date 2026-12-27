@@ -1,7 +1,7 @@
 """Collects the blind reviewers' CSVs from this session's log, joins them with the key, writes blind_reviews.csv."""
 import json,re,csv; from pathlib import Path
 K=json.load(open('blind_KEY.json')); R={}
-log=next(Path.home().glob('.claude/projects/-Users-zee-Documents-Building-IslamSeries/f5b3ceb9*.jsonl'))
+import sys; log=sys.argv[1]  # the chat log to read
 for l in open(log):
     if 'Subagent hand-back' not in l or 'tag/letter' not in l: continue
     for t in re.findall(r'<agent-message from=\\"(\w+)\\">(.*?)</agent-message>',l,re.S):

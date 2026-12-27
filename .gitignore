@@ -4,3 +4,10 @@ __pycache__/
 .DS_Store
 experiments/model-benchmark/review/
 experiments/model-benchmark/research/pages/
+
+# Local only
+.private-words
+CLAUDE.md
+GEMINI.md
+looks/packs/*.zip
+experiments/model-benchmark/FOR REVIEW/8 QURAN HANDOVER - all looks/
